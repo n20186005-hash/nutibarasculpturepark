@@ -5,21 +5,24 @@
       "access": "Consulta horarios y condiciones de entrada en la ficha del lugar.",
       "route": [
         "Usa Alpujarra como referencia de transporte.",
-        "Pasa primero por el bambú, detente junto al agua y termina junto al jardín de arena."
+        "Pasa primero por el bambú, detente junto al agua y termina junto al jardín de arena.",
+        "Vuelve al lado del Edificio EPM por la explanada seca."
       ]
     },
     "en": {
       "access": "Check the attraction listing for opening hours and admission arrangements.",
       "route": [
         "Use Alpujarra as your transit reference.",
-        "Walk through the bamboo first, then pause by the water and finish beside the sand garden."
+        "Walk through the bamboo first, then pause by the water and finish beside the sand garden.",
+        "Return to the EPM side along the dry paved plaza."
       ]
     },
     "zh": {
       "access": "可通过景点参观信息查询开放时间和入场安排。",
       "route": [
         "以 Alpujarra 站为公共交通参考点。",
-        "先穿过竹林，在水景边停一会儿，再去沙地花园。"
+        "先穿过竹林，在水景边停一会儿，再去沙地花园。",
+        "离开沙地后，沿干燥铺装广场回到 EPM 大楼一侧。"
       ]
     }
   },
@@ -29,21 +32,24 @@
       "access": "Consulta horarios y condiciones de entrada en la ficha del lugar.",
       "route": [
         "Usa Exposiciones como referencia de transporte.",
-        "Empieza en Conquistadores, sigue el paseo ajardinado y cruza el puente peatonal para mirar ambas orillas."
+        "Empieza en Conquistadores, sigue el paseo ajardinado y cruza el puente peatonal para mirar ambas orillas.",
+        "En la ribera opuesta, localiza la salida antes de volver al puente o seguir hacia La Alpujarra."
       ]
     },
     "en": {
       "access": "Check the attraction listing for opening hours and admission arrangements.",
       "route": [
         "Use Exposiciones as your transit reference.",
-        "Start on the Conquistadores side, follow the planted walk and cross the pedestrian bridge to see both banks."
+        "Start on the Conquistadores side, follow the planted walk and cross the pedestrian bridge to see both banks.",
+        "On the opposite bank, locate the exit before returning to the bridge or continuing toward La Alpujarra."
       ]
     },
     "zh": {
       "access": "可通过景点参观信息查询开放时间和入场安排。",
       "route": [
         "以 Exposiciones 站为公共交通参考点。",
-        "从征服者社区一侧进入，沿花园步道前行，再过步行桥看两岸。"
+        "从征服者社区一侧进入，沿花园步道前行，再过步行桥看两岸。",
+        "到对岸先辨认出口，再决定过桥返回或接着走向阿尔普哈拉。"
       ]
     }
   },
@@ -53,21 +59,24 @@
       "access": "La hora de apertura, la puerta y el costo dependen del evento. Consulta la agenda de Plaza Mayor.",
       "route": [
         "Usa Alpujarra como referencia de transporte.",
-        "Revisa el pabellón de tu evento, llega desde el centro cívico y ubica la Caja de Madera antes de dirigirte a tu puerta."
+        "Revisa el pabellón de tu evento, llega desde el centro cívico y ubica la Caja de Madera antes de dirigirte a tu puerta.",
+        "Antes de entrar, comprueba la rotulación del pabellón junto al control de acceso."
       ]
     },
     "en": {
       "access": "Opening times, gates and admission depend on the event. Check the Plaza Mayor calendar.",
       "route": [
         "Use Alpujarra as your transit reference.",
-        "Check your event’s pavilion, approach from the civic district and identify the Caja de Madera before heading to your gate."
+        "Check your event’s pavilion, approach from the civic district and identify the Caja de Madera before heading to your gate.",
+        "Before entering, check the pavilion signs by admission control."
       ]
     },
     "zh": {
       "access": "开放时段、入口和票价按活动安排，请查会展中心日程。",
       "route": [
         "以 Alpujarra 站为公共交通参考点。",
-        "先核对活动所在展馆，从市政区走到「木盒子」，再按指示找到对应入口。"
+        "先核对活动所在展馆，从市政区走到「木盒子」，再按指示找到对应入口。",
+        "进门前在检票处核对展馆标牌。"
       ]
     }
   },
@@ -77,21 +86,24 @@
       "access": "Consulta horarios y condiciones de entrada en la ficha del lugar.",
       "route": [
         "Usa Suramericana como referencia de transporte.",
-        "Sigue el sendero ascendente señalizado, haz una pausa en un mirador y regresa por la misma ruta marcada."
+        "Sigue el sendero ascendente señalizado, haz una pausa en un mirador y regresa por la misma ruta marcada.",
+        "En el descenso, sigue los avisos hacia la carrera 65 y vuelve por el acceso junto al CAI."
       ]
     },
     "en": {
       "access": "Check the attraction listing for opening hours and admission arrangements.",
       "route": [
         "Use Suramericana as your transit reference.",
-        "Follow the signed uphill path, pause at a viewpoint and return on the same marked route."
+        "Follow the signed uphill path, pause at a viewpoint and return on the same marked route.",
+        "On the descent, follow the signs to Carrera 65 and use the gate beside the police post."
       ]
     },
     "zh": {
       "access": "可通过景点参观信息查询开放时间和入场安排。",
       "route": [
         "以 Suramericana 站为公共交通参考点。",
-        "沿有标识的上山步道行走，在观景点停留，再按原路标识返回。"
+        "沿有标识的上山步道行走，在观景点停留，再按原路标识返回。",
+        "下山沿指示回到第 65 大道，由警务站旁的入口离开。"
       ]
     }
   },
@@ -101,21 +113,24 @@
       "access": "Martes a domingo, 9:00–16:00. Entrada general gratuita. Si el lunes es festivo, abre el lunes y cierra el martes siguiente.",
       "route": [
         "Usa Universidad como referencia de transporte.",
-        "Desde la entrada frente a Universidad toma los senderos del jardín y párate bajo el Orquideorama para ver cómo se unen sus módulos."
+        "Desde la entrada frente a Universidad toma los senderos del jardín y párate bajo el Orquideorama para ver cómo se unen sus módulos.",
+        "Al salir del Orquideorama, vuelve por los senderos del jardín hacia la entrada de la calle 73."
       ]
     },
     "en": {
       "access": "Tuesday to Sunday, 9 am–4 pm. General admission is free. On Monday public holidays the garden opens on Monday and closes the following Tuesday.",
       "route": [
         "Use Universidad as your transit reference.",
-        "Walk from the Universidad entrance to the garden paths, then stand beneath the Orquideorama to see how its modules meet."
+        "Walk from the Universidad entrance to the garden paths, then stand beneath the Orquideorama to see how its modules meet.",
+        "Leave the Orquideorama via the garden paths toward the entrance on Calle 73."
       ]
     },
     "zh": {
       "access": "周二至周日 9:00–16:00，普通入园免费。遇周一法定假日则周一开放、次日周二休园。",
       "route": [
         "以 Universidad 站为公共交通参考点。",
-        "从大学站对面的入口走上园路，再站到兰花馆顶棚下，看一个个结构单元如何拼接。"
+        "从大学站对面的入口走上园路，再站到兰花馆顶棚下，看一个个结构单元如何拼接。",
+        "离开兰花馆后，沿园路走回第 73 街一侧的入口。"
       ]
     }
   },
@@ -125,21 +140,24 @@
       "access": "Consulta horarios y condiciones de entrada en la ficha del lugar.",
       "route": [
         "Usa Universidad como referencia de transporte.",
-        "Desde Universidad entra a la plaza, mira hacia el Planetario y ubica las gradas al aire libre."
+        "Desde Universidad entra a la plaza, mira hacia el Planetario y ubica las gradas al aire libre.",
+        "Desde las gradas, camina por el borde de la plaza hasta el primer acceso del Planetario."
       ]
     },
     "en": {
       "access": "Check the attraction listing for opening hours and admission arrangements.",
       "route": [
         "Use Universidad as your transit reference.",
-        "From Universidad station walk into the plaza, look back toward the Planetarium and find the outdoor viewing steps."
+        "From Universidad station walk into the plaza, look back toward the Planetarium and find the outdoor viewing steps.",
+        "From the steps, follow the edge of the plaza toward the Planetarium entrance."
       ]
     },
     "zh": {
       "access": "可通过景点参观信息查询开放时间和入场安排。",
       "route": [
         "以 Universidad 站为公共交通参考点。",
-        "从大学站走进广场，回望天文馆，再找到露天观演台阶。"
+        "从大学站走进广场，回望天文馆，再找到露天观演台阶。",
+        "从台阶沿广场边缘走向天文馆入口。"
       ]
     }
   },
@@ -149,21 +167,24 @@
       "access": "La plaza es de acceso público. Consulta a cada restaurante o bar por sus horarios y precios.",
       "route": [
         "Usa Poblado como referencia de transporte.",
-        "Usa la plaza como punto de encuentro y sigue cuesta arriba hacia Provenza para comparar sus calles y cafés."
+        "Usa la plaza como punto de encuentro y sigue cuesta arriba hacia Provenza para comparar sus calles y cafés.",
+        "Si vuelves al metro, desciende por la calle 10 después de pasar por el Parque de El Poblado."
       ]
     },
     "en": {
       "access": "The square is a public space. Restaurants and bars set their own hours and prices.",
       "route": [
         "Use Poblado as your transit reference.",
-        "Use the square as your meeting point, then continue uphill toward Provenza if you want to compare its streets and cafés."
+        "Use the square as your meeting point, then continue uphill toward Provenza if you want to compare its streets and cafés.",
+        "For the metro, walk downhill on Calle 10 via El Poblado Park."
       ]
     },
     "zh": {
       "access": "广场为公共空间，周边餐厅和酒吧各自公布营业时间与价格。",
       "route": [
         "以 Poblado 站为公共交通参考点。",
-        "把广场当作会合点，再沿坡上行到普罗文萨，看两片街区的街景和咖啡馆。"
+        "把广场当作会合点，再沿坡上行到普罗文萨，看两片街区的街景和咖啡馆。",
+        "回地铁站时先经过波夫拉多公园，再沿第 10 街下坡。"
       ]
     }
   },
@@ -173,21 +194,24 @@
       "access": "Consulta horarios y condiciones de entrada en la ficha del lugar.",
       "route": [
         "Usa San Antonio como referencia de transporte.",
-        "Entra por Carabobo, mira el patio desde la planta baja y compara los arcos desde la galería superior si está abierta."
+        "Entra por Carabobo, mira el patio desde la planta baja y compara los arcos desde la galería superior si está abierta.",
+        "Regresa por el patio a la salida de Carabobo para continuar por el paseo peatonal."
       ]
     },
     "en": {
       "access": "Check the attraction listing for opening hours and admission arrangements.",
       "route": [
         "Use San Antonio as your transit reference.",
-        "Enter from Carabobo, look across the courtyard from ground level and compare the arches from the gallery above if it is open."
+        "Enter from Carabobo, look across the courtyard from ground level and compare the arches from the gallery above if it is open.",
+        "Return through the courtyard to the Carabobo exit and continue along the pedestrian street."
       ]
     },
     "zh": {
       "access": "可通过景点参观信息查询开放时间和入场安排。",
       "route": [
         "以 San Antonio 站为公共交通参考点。",
-        "从卡拉沃沃步行街进入，先从底层看内庭，楼上回廊开放时再上去比较拱廊的构造。"
+        "从卡拉沃沃步行街进入，先从底层看内庭，楼上回廊开放时再上去比较拱廊的构造。",
+        "穿过内庭回到卡拉沃沃出口，再沿步行街往前走。"
       ]
     }
   },
@@ -197,21 +221,24 @@
       "access": "Consulta horarios y condiciones de entrada en la ficha del lugar.",
       "route": [
         "Usa Pabellón del Agua como referencia de transporte.",
-        "Llega desde Ayacucho, recorre un pasillo por vez y pide permiso antes de fotografiar un puesto."
+        "Llega desde Ayacucho, recorre un pasillo por vez y pide permiso antes de fotografiar un puesto.",
+        "Al salir, regresa a Ayacucho por la acera y cruza las vías solo por un paso marcado."
       ]
     },
     "en": {
       "access": "Check the attraction listing for opening hours and admission arrangements.",
       "route": [
         "Use Pabellón del Agua as your transit reference.",
-        "Approach from Ayacucho, walk one aisle at a time to see the produce and ask before photographing a stall."
+        "Approach from Ayacucho, walk one aisle at a time to see the produce and ask before photographing a stall.",
+        "When leaving, return to Ayacucho on the sidewalk and use a marked crossing over the tracks."
       ]
     },
     "zh": {
       "access": "可通过景点参观信息查询开放时间和入场安排。",
       "route": [
         "以 Pabellón del Agua 站为公共交通参考点。",
-        "从阿亚库乔街走来，逐条逛市场通道，拍摄摊位前先征询摊主。"
+        "从阿亚库乔街走来，逐条逛市场通道，拍摄摊位前先征询摊主。",
+        "出市场后沿人行道回到阿亚库乔街，过轨道时走标示过街点。"
       ]
     }
   },
@@ -221,21 +248,24 @@
       "access": "Consulta horarios y condiciones de entrada en la ficha del lugar.",
       "route": [
         "Usa Estadio como referencia de transporte.",
-        "Sal de la estación Estadio, recorre los pasos peatonales alrededor del estadio y localiza la puerta de tu escenario antes de hacer fila."
+        "Sal de la estación Estadio, recorre los pasos peatonales alrededor del estadio y localiza la puerta de tu escenario antes de hacer fila.",
+        "Para regresar al metro, vuelve a los corredores exteriores y sigue la señalización hacia Estadio."
       ]
     },
     "en": {
       "access": "Check the attraction listing for opening hours and admission arrangements.",
       "route": [
         "Use Estadio as your transit reference.",
-        "Start outside Estadio station, follow the pedestrian routes around the stadium and identify your venue’s gate before joining any queue."
+        "Start outside Estadio station, follow the pedestrian routes around the stadium and identify your venue’s gate before joining any queue.",
+        "To return to the metro, use the exterior paths and follow signs toward Estadio."
       ]
     },
     "zh": {
       "access": "可通过景点参观信息查询开放时间和入场安排。",
       "route": [
         "以 Estadio 站为公共交通参考点。",
-        "从体育场站出来，沿球场外围的步行通道走，排队前先找到你要去的场馆入口。"
+        "从体育场站出来，沿球场外围的步行通道走，排队前先找到你要去的场馆入口。",
+        "回地铁站时走园区外侧通道，按标识前往体育场站。"
       ]
     }
   },
@@ -245,21 +275,24 @@
       "access": "Consulta horarios y condiciones de entrada en la ficha del lugar.",
       "route": [
         "Usa Industriales como referencia de transporte.",
-        "Desde Industriales camina hacia Ciudad del Río, recorre las cocinas y elige mesa después de ver dónde se sirve tu pedido."
+        "Desde Industriales camina hacia Ciudad del Río, recorre las cocinas y elige mesa después de ver dónde se sirve tu pedido.",
+        "Recoge los pedidos en sus mostradores y vuelve a la mesa por el pasillo central."
       ]
     },
     "en": {
       "access": "Check the attraction listing for opening hours and admission arrangements.",
       "route": [
         "Use Industriales as your transit reference.",
-        "Walk from Industriales toward Ciudad del Río, make a circuit to compare the kitchens and choose a table after checking where your food is served."
+        "Walk from Industriales toward Ciudad del Río, make a circuit to compare the kitchens and choose a table after checking where your food is served.",
+        "Collect your orders from their counters and return to the table along the central aisle."
       ]
     },
     "zh": {
       "access": "可通过景点参观信息查询开放时间和入场安排。",
       "route": [
         "以 Industriales 站为公共交通参考点。",
-        "从工业站走向河畔城区，先绕一圈比较各家餐饮，再按取餐位置选座。"
+        "从工业站走向河畔城区，先绕一圈比较各家餐饮，再按取餐位置选座。",
+        "到各档口取餐后，沿中央通道回到餐桌。"
       ]
     }
   },
@@ -269,21 +302,24 @@
       "access": "Consulta horarios y condiciones de entrada en la ficha del lugar.",
       "route": [
         "Usa Buenos Aires como referencia de transporte.",
-        "Bájate en Buenos Aires y sigue las aceras de Ayacucho para mirar los murales desde el lado opuesto de cada edificio."
+        "Bájate en Buenos Aires y sigue las aceras de Ayacucho para mirar los murales desde el lado opuesto de cada edificio.",
+        "Termina junto a una parada señalizada del tranvía para el regreso hacia el centro."
       ]
     },
     "en": {
       "access": "Check the attraction listing for opening hours and admission arrangements.",
       "route": [
         "Use Buenos Aires as your transit reference.",
-        "Get off at Buenos Aires and follow the sidewalks along Ayacucho to see the murals from the opposite side of each building."
+        "Get off at Buenos Aires and follow the sidewalks along Ayacucho to see the murals from the opposite side of each building.",
+        "Finish at a signed tram stop for the ride back toward the center."
       ]
     },
     "zh": {
       "access": "可通过景点参观信息查询开放时间和入场安排。",
       "route": [
         "以 Buenos Aires 站为公共交通参考点。",
-        "在布宜诺斯艾利斯站下车，沿阿亚库乔街人行道走，留出距离才能看清整幅壁画。"
+        "在布宜诺斯艾利斯站下车，沿阿亚库乔街人行道走，留出距离才能看清整幅壁画。",
+        "把散步终点安排在有标识的电车站，再搭车返回市中心。"
       ]
     }
   },
@@ -293,21 +329,24 @@
       "access": "Consulta por separado el servicio del Metrocable y los recorridos guiados del parque antes de elegir la hora de regreso.",
       "route": [
         "Usa Arví como referencia de transporte.",
-        "En El Tambo visita el punto de información, elige una ruta señalizada y reserva tiempo para volver al cable."
+        "En El Tambo visita el punto de información, elige una ruta señalizada y reserva tiempo para volver al cable.",
+        "Vuelve al punto de información de El Tambo antes de dirigirte al embarque del cable."
       ]
     },
     "en": {
       "access": "Check Metrocable service and the park’s guided walks separately before choosing your return time.",
       "route": [
         "Use Arví as your transit reference.",
-        "At El Tambo visit the information point, choose a marked route and allow time to return to the cable station."
+        "At El Tambo visit the information point, choose a marked route and allow time to return to the cable station.",
+        "Return to the El Tambo information point before going to the cable boarding area."
       ]
     },
     "zh": {
       "access": "安排返程前，分别查询缆车运营时段和公园导览场次。",
       "route": [
         "以 Arví 站为公共交通参考点。",
-        "抵达埃尔坦博后先去咨询点，选择一条有标识的路线，预留回缆车站的时间。"
+        "抵达埃尔坦博后先去咨询点，选择一条有标识的路线，预留回缆车站的时间。",
+        "先回到埃尔坦博咨询点，再去缆车乘车区。"
       ]
     }
   },
@@ -317,21 +356,24 @@
       "access": "Consulta la cartelera del Planetario para horarios y entradas del domo digital.",
       "route": [
         "Usa Universidad como referencia de transporte.",
-        "Revisa la cartelera antes de salir, entra desde la plaza y deja tiempo para las exposiciones alrededor de la función."
+        "Revisa la cartelera antes de salir, entra desde la plaza y deja tiempo para las exposiciones alrededor de la función.",
+        "Después del domo, pasa por la sala que más interese a tu grupo antes de salir a la plaza."
       ]
     },
     "en": {
       "access": "Check the Planetarium program for digital dome screening times and tickets.",
       "route": [
         "Use Universidad as your transit reference.",
-        "Check the screening schedule before heading over, enter from the plaza and leave time for the exhibits around your dome session."
+        "Check the screening schedule before heading over, enter from the plaza and leave time for the exhibits around your dome session.",
+        "After the dome, visit the gallery that most interests your group before returning to the plaza."
       ]
     },
     "zh": {
       "access": "数字穹幕的场次和票价请查天文馆节目表。",
       "route": [
         "以 Universidad 站为公共交通参考点。",
-        "出发前查穹幕场次，从广场侧入馆，并在放映前后留时间看展。"
+        "出发前查穹幕场次，从广场侧入馆，并在放映前后留时间看展。",
+        "走出穹幕厅后，先看同行者最感兴趣的展室，再回广场。"
       ]
     }
   },
@@ -341,21 +383,24 @@
       "access": "Consulta horarios y condiciones de entrada en la ficha del lugar.",
       "route": [
         "Usa Industriales como referencia de transporte.",
-        "Entra por la avenida Guayabal, usa el plano para elegir un circuito y detente en los paneles de conservación antes de volver a la salida."
+        "Entra por la avenida Guayabal, usa el plano para elegir un circuito y detente en los paneles de conservación antes de volver a la salida.",
+        "Cierra el circuito por la ruta indicada a la salida de la avenida Guayabal."
       ]
     },
     "en": {
       "access": "Check the attraction listing for opening hours and admission arrangements.",
       "route": [
         "Use Industriales as your transit reference.",
-        "Enter from Avenida Guayabal, use the park map to choose a loop and pause at the conservation panels before returning to the exit."
+        "Enter from Avenida Guayabal, use the park map to choose a loop and pause at the conservation panels before returning to the exit.",
+        "Complete the loop by following the signed route to the Avenida Guayabal exit."
       ]
     },
     "zh": {
       "access": "可通过景点参观信息查询开放时间和入场安排。",
       "route": [
         "以 Industriales 站为公共交通参考点。",
-        "从瓜亚瓦尔大道进园，按园区图选一条环线，返回出口前留时间阅读保育说明牌。"
+        "从瓜亚瓦尔大道进园，按园区图选一条环线，返回出口前留时间阅读保育说明牌。",
+        "沿出口标识走完环线，回到瓜亚瓦尔大道一侧。"
       ]
     }
   },
@@ -365,21 +410,24 @@
       "access": "Consulta horarios y condiciones de entrada en la ficha del lugar.",
       "route": [
         "Usa Universidad como referencia de transporte.",
-        "Empieza en el centro cultural, pregunta por los recorridos comunitarios y sigue el punto de encuentro del guía hacia el barrio."
+        "Empieza en el centro cultural, pregunta por los recorridos comunitarios y sigue el punto de encuentro del guía hacia el barrio.",
+        "Al terminar el recorrido, vuelve al centro cultural como punto conocido para organizar el regreso."
       ]
     },
     "en": {
       "access": "Check the attraction listing for opening hours and admission arrangements.",
       "route": [
         "Use Universidad as your transit reference.",
-        "Begin at the cultural center, ask about local walks and follow the guide’s meeting point into the neighborhood."
+        "Begin at the cultural center, ask about local walks and follow the guide’s meeting point into the neighborhood.",
+        "End at the cultural center, a familiar meeting point for arranging the return."
       ]
     },
     "zh": {
       "access": "可通过景点参观信息查询开放时间和入场安排。",
       "route": [
         "以 Universidad 站为公共交通参考点。",
-        "先到文化发展中心询问社区导览，再按导览人员给出的会合点进入社区。"
+        "先到文化发展中心询问社区导览，再按导览人员给出的会合点进入社区。",
+        "结束导览后回文化中心，在这个熟悉的地点安排返程。"
       ]
     }
   },
@@ -389,21 +437,24 @@
       "access": "La ficha turística indica entrada libre de lunes a viernes, de 9:00 a 17:00.",
       "route": [
         "Usa Estadio como referencia de transporte.",
-        "Desde Estadio ve hacia Florida Nueva, localiza la puerta sobre la calle 44A y empieza comparando las fichas de las piezas prehispánicas."
+        "Desde Estadio ve hacia Florida Nueva, localiza la puerta sobre la calle 44A y empieza comparando las fichas de las piezas prehispánicas.",
+        "Termina en las piezas de imaginería y contrasta sus fichas con las de la primera sala."
       ]
     },
     "en": {
       "access": "The city listing gives free entry Monday to Friday, 9 am–5 pm.",
       "route": [
         "Use Estadio as your transit reference.",
-        "From Estadio head toward Florida Nueva, locate the door on Calle 44A and begin by comparing the labels on the pre-Columbian pieces."
+        "From Estadio head toward Florida Nueva, locate the door on Calle 44A and begin by comparing the labels on the pre-Columbian pieces.",
+        "Finish with the religious figures and compare their labels with those in the first gallery."
       ]
     },
     "zh": {
       "access": "市旅游指南列出的参观时段为周一至周五 9:00–17:00，免费入馆。",
       "route": [
         "以 Estadio 站为公共交通参考点。",
-        "从体育场站走到新佛罗里达社区，在第 44A 街找到入口，入馆后先对照阅读前哥伦布时期展品的说明。"
+        "从体育场站走到新佛罗里达社区，在第 44A 街找到入口，入馆后先对照阅读前哥伦布时期展品的说明。",
+        "最后看宗教造像，对照它们的展签和第一间展室的说明。"
       ]
     }
   },
@@ -413,21 +464,24 @@
       "access": "La ficha turística indica entrada libre, de 9:00 a 12:00 y de 14:00 a 17:00.",
       "route": [
         "Usa San Javier como referencia de transporte.",
-        "Desde San Javier continúa hasta Belencito, ubica la entrada del museo y compara los objetos tejidos con la cerámica de las salas."
+        "Desde San Javier continúa hasta Belencito, ubica la entrada del museo y compara los objetos tejidos con la cerámica de las salas.",
+        "Después de la cerámica, compara tamaños y materiales en la sección de cestería."
       ]
     },
     "en": {
       "access": "The city listing gives free entry from 9 am to noon and 2 to 5 pm.",
       "route": [
         "Use San Javier as your transit reference.",
-        "From San Javier continue to Belencito, find the museum entrance and compare woven objects with the ceramic pieces in the galleries."
+        "From San Javier continue to Belencito, find the museum entrance and compare woven objects with the ceramic pieces in the galleries.",
+        "After the pottery, compare sizes and materials in the basketry section."
       ]
     },
     "zh": {
       "access": "市旅游指南列出的参观时段为 9:00–12:00、14:00–17:00，免费入馆。",
       "route": [
         "以 San Javier 站为公共交通参考点。",
-        "从圣哈维尔站前往贝伦锡托，找到博物馆入口后，对照观看各展厅的编织器物与陶器。"
+        "从圣哈维尔站前往贝伦锡托，找到博物馆入口后，对照观看各展厅的编织器物与陶器。",
+        "看完陶器再去编篮区，对照器物的大小和材料。"
       ]
     }
   },
@@ -437,21 +491,24 @@
       "access": "Consulta horarios y condiciones de entrada en la ficha del lugar.",
       "route": [
         "Usa San Antonio como referencia de transporte.",
-        "Entra desde la calle 47, haz una pausa en el patio central y sigue al auditorio si vas a un concierto."
+        "Entra desde la calle 47, haz una pausa en el patio central y sigue al auditorio si vas a un concierto.",
+        "Al salir, cruza de nuevo el patio y vuelve hacia la calle 47."
       ]
     },
     "en": {
       "access": "Check the attraction listing for opening hours and admission arrangements.",
       "route": [
         "Use San Antonio as your transit reference.",
-        "Enter from Calle 47, pause in the central patio and continue to the auditorium if you are attending a concert."
+        "Enter from Calle 47, pause in the central patio and continue to the auditorium if you are attending a concert.",
+        "On the way out, cross the courtyard again to return to Calle 47."
       ]
     },
     "zh": {
       "access": "可通过景点参观信息查询开放时间和入场安排。",
       "route": [
         "以 San Antonio 站为公共交通参考点。",
-        "从第 47 街进门，在中庭停留片刻，再按场次前往演出厅。"
+        "从第 47 街进门，在中庭停留片刻，再按场次前往演出厅。",
+        "离开时再次穿过中庭，回到第 47 街。"
       ]
     }
   },
@@ -461,21 +518,24 @@
       "access": "Consulta horarios y condiciones de entrada en la ficha del lugar.",
       "route": [
         "Usa Belén como referencia de transporte.",
-        "Entra por la carrera 76, mira el patio desde la galería cubierta y sigue a las salas de lectura en horario de servicio."
+        "Entra por la carrera 76, mira el patio desde la galería cubierta y sigue a las salas de lectura en horario de servicio.",
+        "Antes de salir, completa la vuelta por el lado opuesto del patio si el paso está abierto."
       ]
     },
     "en": {
       "access": "Check the attraction listing for opening hours and admission arrangements.",
       "route": [
         "Use Belén as your transit reference.",
-        "Enter from Carrera 76, see the courtyard from the covered walk and continue to the reading rooms during library hours."
+        "Enter from Carrera 76, see the courtyard from the covered walk and continue to the reading rooms during library hours.",
+        "Before leaving, complete the loop on the opposite side of the courtyard if the passage is open."
       ]
     },
     "zh": {
       "access": "可通过景点参观信息查询开放时间和入场安排。",
       "route": [
         "以 Belén 站为公共交通参考点。",
-        "从第 76 大道进入，在有顶回廊看水庭院，图书馆开放时再到阅览室。"
+        "从第 76 大道进入，在有顶回廊看水庭院，图书馆开放时再到阅览室。",
+        "离开前如对侧通道开放，可沿水庭院另一侧走完一圈。"
       ]
     }
   },
@@ -485,45 +545,51 @@
       "access": "Consulta horarios y condiciones de entrada en la ficha del lugar.",
       "route": [
         "Usa Prado como referencia de transporte.",
-        "Llega desde Prado, cruza la plaza arbolada y mira hacia atrás desde el lado de la catedral para ver el conjunto."
+        "Llega desde Prado, cruza la plaza arbolada y mira hacia atrás desde el lado de la catedral para ver el conjunto.",
+        "Regresa por uno de los senderos laterales para comparar la perspectiva con la del eje central."
       ]
     },
     "en": {
       "access": "Check the attraction listing for opening hours and admission arrangements.",
       "route": [
         "Use Prado as your transit reference.",
-        "Walk in from Prado, cross the tree-lined square and look back from the cathedral side to see the layout as a whole."
+        "Walk in from Prado, cross the tree-lined square and look back from the cathedral side to see the layout as a whole.",
+        "Return by a side path to compare the view with the central axis."
       ]
     },
     "zh": {
       "access": "可通过景点参观信息查询开放时间和入场安排。",
       "route": [
         "以 Prado 站为公共交通参考点。",
-        "从普拉多站走来，穿过树木成荫的广场，在主教座堂一侧回望整体布局。"
+        "从普拉多站走来，穿过树木成荫的广场，在主教座堂一侧回望整体布局。",
+        "从侧边步道折返，对照与中央轴线不同的视角。"
       ]
     }
   },
   "uva-de-la-imaginacion": {
-    "location": "Villa Hermosa, sector La Ladera",
+    "location": "Carrera 40 #61-04, San Miguel, Villa Hermosa",
     "es": {
-      "access": "Consulta horarios y condiciones de entrada en la ficha del lugar.",
+      "access": "Fundación EPM publica atención de martes a sábado de 9:00 a 17:30, y domingos y festivos de 9:30 a 16:30.",
       "route": [
         "Usa Pabellón del Agua como referencia de transporte.",
-        "Usa la dirección en Villa Hermosa para llegar en vehículo, accede por la entrada pública y compara los antiguos tanques con las terrazas nuevas."
+        "Usa la dirección en Villa Hermosa para llegar en vehículo, accede por la entrada pública y compara los antiguos tanques con las terrazas nuevas.",
+        "Continúa hacia la salida por las circulaciones señalizadas de la terraza."
       ]
     },
     "en": {
-      "access": "Check the attraction listing for opening hours and admission arrangements.",
+      "access": "Fundación EPM lists opening hours of 9 am to 5:30 pm Tuesday to Saturday and 9:30 am to 4:30 pm on Sundays and public holidays.",
       "route": [
         "Use Pabellón del Agua as your transit reference.",
-        "Use the address in Villa Hermosa to arrange a ride, enter by the public access and compare the old tanks with the new terraces."
+        "Use the address in Villa Hermosa to arrange a ride, enter by the public access and compare the old tanks with the new terraces.",
+        "Follow the signed paths across the terrace to the exit."
       ]
     },
     "zh": {
-      "access": "可通过景点参观信息查询开放时间和入场安排。",
+      "access": "EPM 基金会公布的开放时段为周二至周六 9:00–17:30，周日及节假日 9:30–16:30。",
       "route": [
         "以 Pabellón del Agua 站为公共交通参考点。",
-        "按比亚埃尔莫萨区的地图位置乘车到达，从公共入口进园，对照看旧水库和新露台。"
+        "按比亚埃尔莫萨区的地图位置乘车到达，从公共入口进园，对照看旧水库和新露台。",
+        "沿露台上有标识的步道走向出口。"
       ]
     }
   },
@@ -533,21 +599,24 @@
       "access": "Consulta horarios y condiciones de entrada en la ficha del lugar.",
       "route": [
         "Usa Parque Berrío como referencia de transporte.",
-        "Sal hacia la plaza, ubica el monumento a Berrío y mira hacia la iglesia antes de continuar por Carabobo hacia el norte."
+        "Sal hacia la plaza, ubica el monumento a Berrío y mira hacia la iglesia antes de continuar por Carabobo hacia el norte.",
+        "Si continúas hasta Plaza Botero, sal por el lado de Carabobo y camina hacia el norte."
       ]
     },
     "en": {
       "access": "Check the attraction listing for opening hours and admission arrangements.",
       "route": [
         "Use Parque Berrío as your transit reference.",
-        "Exit to the square, find the Berrío monument and look across toward the church before following Carabobo north."
+        "Exit to the square, find the Berrío monument and look across toward the church before following Carabobo north.",
+        "For Plaza Botero, leave on the Carabobo side and walk north."
       ]
     },
     "zh": {
       "access": "可通过景点参观信息查询开放时间和入场安排。",
       "route": [
         "以 Parque Berrío 站为公共交通参考点。",
-        "出站走进广场，找到贝里奥纪念像，望向教堂，再沿卡拉沃沃街往北。"
+        "出站走进广场，找到贝里奥纪念像，望向教堂，再沿卡拉沃沃街往北。",
+        "接着去博特罗广场时，从卡拉沃沃街一侧离开并向北走。"
       ]
     }
   },
@@ -557,21 +626,24 @@
       "access": "Consulta horarios y condiciones de entrada en la ficha del lugar.",
       "route": [
         "Usa San Antonio como referencia de transporte.",
-        "Acércate por los cruces señalizados de San Juan, busca las dos aves juntas y lee el memorial antes de continuar por la plaza."
+        "Acércate por los cruces señalizados de San Juan, busca las dos aves juntas y lee el memorial antes de continuar por la plaza.",
+        "Regresa por la acera de San Juan y cruza solo en los pasos señalizados."
       ]
     },
     "en": {
       "access": "Check the attraction listing for opening hours and admission arrangements.",
       "route": [
         "Use San Antonio as your transit reference.",
-        "Approach using the marked crossings at San Juan, find the two birds together and read the memorial before continuing across the plaza."
+        "Approach using the marked crossings at San Juan, find the two birds together and read the memorial before continuing across the plaza.",
+        "Return along the San Juan sidewalk, using the marked crossings."
       ]
     },
     "zh": {
       "access": "可通过景点参观信息查询开放时间和入场安排。",
       "route": [
         "以 San Antonio 站为公共交通参考点。",
-        "从圣胡安街沿标示过街点抵达，在广场上找到并置的两座鸟雕，读完纪念说明再继续走。"
+        "从圣胡安街沿标示过街点抵达，在广场上找到并置的两座鸟雕，读完纪念说明再继续走。",
+        "沿圣胡安街的人行道返回，过街走有标识的通道。"
       ]
     }
   },
@@ -581,21 +653,24 @@
       "access": "Consulta horarios y condiciones de entrada en la ficha del lugar.",
       "route": [
         "Usa Prado como referencia de transporte.",
-        "Cruza el Parque de Bolívar para ver la fachada completa, luego acércate a la puerta central y comprueba si se está celebrando un oficio."
+        "Cruza el Parque de Bolívar para ver la fachada completa, luego acércate a la puerta central y comprueba si se está celebrando un oficio.",
+        "Después de la portada, vuelve por el camino central del parque para mirar de nuevo las dos torres."
       ]
     },
     "en": {
       "access": "Check the attraction listing for opening hours and admission arrangements.",
       "route": [
         "Use Prado as your transit reference.",
-        "Cross Bolívar Park to see the entire façade, then approach the central door and check whether a service is under way."
+        "Cross Bolívar Park to see the entire façade, then approach the central door and check whether a service is under way.",
+        "After looking at the portal, return along the central park path for another view of both towers."
       ]
     },
     "zh": {
       "access": "可通过景点参观信息查询开放时间和入场安排。",
       "route": [
         "以 Prado 站为公共交通参考点。",
-        "穿过玻利瓦尔公园看完整立面，再走到中央门前，留意馆内是否正在举行礼拜。"
+        "穿过玻利瓦尔公园看完整立面，再走到中央门前，留意馆内是否正在举行礼拜。",
+        "看完正门后沿公园中央步道返回，再回望一次双塔。"
       ]
     }
   },
@@ -605,21 +680,24 @@
       "access": "Consulta horarios y condiciones de entrada en la ficha del lugar.",
       "route": [
         "Usa Belén como referencia de transporte.",
-        "Dirígete al acceso de la carrera 70, consulta la entrada y la ropa exigida para piscinas y escoge la primera piscina con el plano."
+        "Dirígete al acceso de la carrera 70, consulta la entrada y la ropa exigida para piscinas y escoge la primera piscina con el plano.",
+        "Identifica el punto de reunión junto al acceso antes de separar el grupo por zonas de baño."
       ]
     },
     "en": {
       "access": "Check the attraction listing for opening hours and admission arrangements.",
       "route": [
         "Use Belén as your transit reference.",
-        "Head to the main gate on Carrera 70, check the pool ticket and swimwear requirements, then choose your first pool from the facility map."
+        "Head to the main gate on Carrera 70, check the pool ticket and swimwear requirements, then choose your first pool from the facility map.",
+        "Pick a meeting point near the entrance before your group splits up between pool areas."
       ]
     },
     "zh": {
       "access": "可通过景点参观信息查询开放时间和入场安排。",
       "route": [
         "以 Belén 站为公共交通参考点。",
-        "从第 70 大道主入口到达，先核对泳池票种和泳装要求，再按园区图选第一处泳池。"
+        "从第 70 大道主入口到达，先核对泳池票种和泳装要求，再按园区图选第一处泳池。",
+        "同行者各自去不同泳池区前，先约好入口附近的会合点。"
       ]
     }
   },
@@ -629,21 +707,24 @@
       "access": "Consulta horarios y condiciones de entrada en la ficha del lugar.",
       "route": [
         "Usa Universidad como referencia de transporte.",
-        "Llega desde Universidad, compara las atracciones en taquilla y oriéntate por el sendero del lago antes de hacer fila."
+        "Llega desde Universidad, compara las atracciones en taquilla y oriéntate por el sendero del lago antes de hacer fila.",
+        "Termina la vuelta junto al lago y orienta el regreso hacia la entrada principal."
       ]
     },
     "en": {
       "access": "Check the attraction listing for opening hours and admission arrangements.",
       "route": [
         "Use Universidad as your transit reference.",
-        "Arrive from Universidad station, compare ride options at the gate and use the lakeside path to get oriented before queuing."
+        "Arrive from Universidad station, compare ride options at the gate and use the lakeside path to get oriented before queuing.",
+        "Finish the loop by the lake and head back toward the main entrance."
       ]
     },
     "zh": {
       "access": "可通过景点参观信息查询开放时间和入场安排。",
       "route": [
         "以 Universidad 站为公共交通参考点。",
-        "从大学站走来，先在售票处比较游乐项目，沿湖边步道认清方向再排队。"
+        "从大学站走来，先在售票处比较游乐项目，沿湖边步道认清方向再排队。",
+        "沿湖走完一圈，再辨认回主入口的方向。"
       ]
     }
   },
@@ -653,21 +734,24 @@
       "access": "Consulta horarios y condiciones de entrada en la ficha del lugar.",
       "route": [
         "Usa Belén como referencia de transporte.",
-        "Marca el inicio señalizado en Loma de Los Bernal, haz pausas en la subida y regresa por el mismo sendero."
+        "Marca el inicio señalizado en Loma de Los Bernal, haz pausas en la subida y regresa por el mismo sendero.",
+        "Desde las cruces, baja por la misma traza hasta Loma de Los Bernal."
       ]
     },
     "en": {
       "access": "Check the attraction listing for opening hours and admission arrangements.",
       "route": [
         "Use Belén as your transit reference.",
-        "Set your destination to the signed trailhead in Loma de Los Bernal, take breaks on the incline and return by the same marked path."
+        "Set your destination to the signed trailhead in Loma de Los Bernal, take breaks on the incline and return by the same marked path.",
+        "From the crosses, descend along the same path to Loma de Los Bernal."
       ]
     },
     "zh": {
       "access": "可通过景点参观信息查询开放时间和入场安排。",
       "route": [
         "以 Belén 站为公共交通参考点。",
-        "导航到洛斯贝尔纳尔坡的标示登山口，爬坡途中分段休息，再沿原路标识返回。"
+        "导航到洛斯贝尔纳尔坡的标示登山口，爬坡途中分段休息，再沿原路标识返回。",
+        "从十字架处沿原来的步道下山，回到洛斯贝尔纳尔坡。"
       ]
     }
   },
@@ -677,21 +761,24 @@
       "access": "Consulta horarios y condiciones de entrada en la ficha del lugar.",
       "route": [
         "Usa San Javier como referencia de transporte.",
-        "Desde San Javier llega al tramo inferior, sube por secciones y sal de los descansos para tomar fotos sin bloquear el paso."
+        "Desde San Javier llega al tramo inferior, sube por secciones y sal de los descansos para tomar fotos sin bloquear el paso.",
+        "Para bajar, aprovecha los tramos de retorno señalizados y vuelve al punto acordado en la parte baja."
       ]
     },
     "en": {
       "access": "Check the attraction listing for opening hours and admission arrangements.",
       "route": [
         "Use San Javier as your transit reference.",
-        "From San Javier connect to the lower escalator landing, ride up in stages and step clear of the landings to take photos."
+        "From San Javier connect to the lower escalator landing, ride up in stages and step clear of the landings to take photos.",
+        "For the descent, use the marked return sections and meet at the agreed point at the bottom."
       ]
     },
     "zh": {
       "access": "可通过景点参观信息查询开放时间和入场安排。",
       "route": [
         "以 San Javier 站为公共交通参考点。",
-        "从圣哈维尔站接驳到扶梯下端，分段上行，拍照时走开几步，给上下扶梯的人留出通道。"
+        "从圣哈维尔站接驳到扶梯下端，分段上行，拍照时走开几步，给上下扶梯的人留出通道。",
+        "下行沿标示的返回通道走，在下方预先约定的位置会合。"
       ]
     }
   },
@@ -701,21 +788,24 @@
       "access": "Consulta horarios y condiciones de entrada en la ficha del lugar.",
       "route": [
         "Usa Poblado como referencia de transporte.",
-        "Sube por la calle 10 desde la estación Poblado, cruza la avenida en el semáforo y rodea la plaza antes de continuar hacia Lleras."
+        "Sube por la calle 10 desde la estación Poblado, cruza la avenida en el semáforo y rodea la plaza antes de continuar hacia Lleras.",
+        "Sal por el lado de la calle 10 y decide allí si sigues hacia Lleras o bajas al metro."
       ]
     },
     "en": {
       "access": "Check the attraction listing for opening hours and admission arrangements.",
       "route": [
         "Use Poblado as your transit reference.",
-        "Walk uphill along Calle 10 from Poblado station, cross Avenida El Poblado at the signal and circle the plaza before continuing toward Lleras."
+        "Walk uphill along Calle 10 from Poblado station, cross Avenida El Poblado at the signal and circle the plaza before continuing toward Lleras.",
+        "Leave on the Calle 10 side and decide whether to continue to Lleras or go downhill to the metro."
       ]
     },
     "zh": {
       "access": "可通过景点参观信息查询开放时间和入场安排。",
       "route": [
         "以 Poblado 站为公共交通参考点。",
-        "从波夫拉多站沿第 10 街上坡，在信号灯处跨过波夫拉多大道，绕广场一圈后可继续前往列拉斯。"
+        "从波夫拉多站沿第 10 街上坡，在信号灯处跨过波夫拉多大道，绕广场一圈后可继续前往列拉斯。",
+        "从第 10 街一侧离开，再决定去列拉斯还是下坡回地铁站。"
       ]
     }
   },
@@ -725,21 +815,24 @@
       "access": "Consulta horarios y condiciones de entrada en la ficha del lugar.",
       "route": [
         "Usa San Javier como referencia de transporte.",
-        "Desde la estación San Javier camina hasta la calle 42C, mira hacia la ladera desde la terraza y accede a las salas en el horario de atención."
+        "Desde la estación San Javier camina hasta la calle 42C, mira hacia la ladera desde la terraza y accede a las salas en el horario de atención.",
+        "Al terminar, vuelve por la calle 42C hacia San Javier para continuar en metro o Metrocable."
       ]
     },
     "en": {
       "access": "Check the attraction listing for opening hours and admission arrangements.",
       "route": [
         "Use San Javier as your transit reference.",
-        "From San Javier station walk to Calle 42C, look back from the library terrace and use the reading rooms during public service hours."
+        "From San Javier station walk to Calle 42C, look back from the library terrace and use the reading rooms during public service hours.",
+        "After the visit, return along Calle 42C to San Javier for the metro or Metrocable."
       ]
     },
     "zh": {
       "access": "可通过景点参观信息查询开放时间和入场安排。",
       "route": [
         "以 San Javier 站为公共交通参考点。",
-        "从圣哈维尔站走到第 42C 街，从图书馆露台回望山坡，开放时再进入阅览室。"
+        "从圣哈维尔站走到第 42C 街，从图书馆露台回望山坡，开放时再进入阅览室。",
+        "参观结束沿第 42C 街回圣哈维尔站，继续乘地铁或缆车。"
       ]
     }
   },

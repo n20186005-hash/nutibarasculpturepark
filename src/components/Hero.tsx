@@ -3,6 +3,7 @@ import { siteConfig } from '@/lib/site-config';
 
 export default function Hero() {
   const t = useTranslations('hero');
+  const navigation = useTranslations('header');
   const mapsUrl = siteConfig.mapsShareUrl;
 
   return (
@@ -64,6 +65,12 @@ export default function Hero() {
                 <path d="M12 4v16m-8-8h16"/>
               </svg>
               <span className="text-white text-sm">{t('viewGuide')}</span>
+            </a>
+            <a
+              href="#nearby"
+              className="rounded-full bg-white/15 px-4 py-2 text-sm text-white backdrop-blur-sm transition-colors hover:bg-white/25"
+            >
+              {navigation('nearby')}
             </a>
           </div>
         </div>

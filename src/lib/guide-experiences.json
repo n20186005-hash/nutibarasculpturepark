@@ -1,0 +1,932 @@
+{
+  "parque-de-los-pies-descalzos": {
+    "es": {
+      "background": "En el entorno de la sede de EPM, este parque lleva el juego con agua, arena y sombra al centro administrativo. Observa el cambio de escala al salir de las torres y entrar al bambú.",
+      "advice": "Si vienes con niños, empieza en el bambú y deja la arena para el final; lleva calzado fácil de volver a poner.",
+      "photo": "Desde el borde seco de los espejos de agua, encuadra la lámina de agua con el Edificio EPM al fondo.",
+      "faq": [
+        "¿Se puede combinar con una visita bajo techo?",
+        "El Museo del Agua queda junto al parque. Consulta sus entradas por separado."
+      ]
+    },
+    "en": {
+      "background": "By EPM headquarters, the park brings water, sand and shade into the civic district. Notice how the scale changes as the towers give way to the bamboo grove.",
+      "advice": "With children, start in the bamboo and leave the sand for last. Shoes you can easily put back on are handy.",
+      "photo": "Frame the reflecting pool with the EPM building behind it from the dry edge.",
+      "faq": [
+        "Can I pair it with an indoor visit?",
+        "The Water Museum is next door. Check its admission separately."
+      ]
+    },
+    "zh": {
+      "background": "公园紧邻 EPM 总部，把水、沙和树荫带进市政区。由高楼走进竹林，留意空间尺度是怎样慢慢缩小的。",
+      "advice": "带孩子时可以先穿竹林，把沙地留到最后；穿容易重新套上的鞋更方便。",
+      "photo": "在水池干燥的边沿，让水面倒影和后方的 EPM 大楼同框。",
+      "faq": [
+        "附近能安排室内参观吗？",
+        "水博物馆就在公园旁，入馆安排单独查询。"
+      ]
+    },
+    "related": "museo-del-agua"
+  },
+  "parques-del-rio": {
+    "es": {
+      "background": "El parque recuperó suelo para caminar sobre tramos soterrados de la autopista y volvió a acercar los barrios al río. Los puentes y taludes sembrados hacen visible esa transformación.",
+      "advice": "Elige una sola ribera si tienes poco tiempo. Cruza de lado solo si tienes claro por dónde vas a regresar.",
+      "photo": "Desde un extremo del puente peatonal, sitúa la senda y el río en diagonales separadas.",
+      "faq": [
+        "¿Desde qué lado conviene empezar?",
+        "Conquistadores es el punto de partida si vienes del occidente; usa el puente para enlazar con el centro cívico."
+      ]
+    },
+    "en": {
+      "background": "Putting road sections underground created space for walking and brought neighborhoods back to the river. Planted slopes and footbridges make the engineering visible.",
+      "advice": "Stick to one bank on a short visit. Cross only after orienting yourself toward the return route.",
+      "photo": "From one end of the footbridge, use the path and the river as two separate diagonals.",
+      "faq": [
+        "Which side should I start from?",
+        "Use Conquistadores when arriving from the west. The footbridge links the walk to the civic district."
+      ]
+    },
+    "zh": {
+      "background": "公园把部分车道移至地下，留出地面步行空间，也把街区重新接到河边。种植坡地和步行桥最能看出这项工程的变化。",
+      "advice": "时间少就只走一岸，打算过桥时先认清回程出口。",
+      "photo": "在步行桥一端，让河道与步道各占一条斜线。",
+      "faq": [
+        "从哪一岸先走？",
+        "从城区西侧过来可由征服者社区起步，再借人行桥连接市政区。"
+      ]
+    },
+    "related": "parque-de-los-pies-descalzos"
+  },
+  "plaza-mayor-convenciones-y-exposiciones": {
+    "es": {
+      "background": "La Caja de Madera distingue el conjunto de congresos del tejido administrativo de La Alpujarra. Desde fuera se lee la diferencia entre el volumen revestido y los pabellones destinados a exposiciones.",
+      "advice": "Si vienes por una feria, guarda el nombre y la puerta del pabellón; el acceso de una sala puede quedar lejos del de otra.",
+      "photo": "Desde la plaza exterior abre el encuadre para incluir el revestimiento de madera y el plano bajo del acceso.",
+      "faq": [
+        "¿Una entrada sirve para toda Plaza Mayor?",
+        "Consulta las condiciones de tu evento; cada feria puede usar puertas y controles propios."
+      ]
+    },
+    "en": {
+      "background": "The timber-clad Caja de Madera stands apart from La Alpujarra’s civic buildings. From outside, compare the prominent clad volume with the exhibition halls.",
+      "advice": "Save the pavilion name and gate for your event. The entrance for one hall may be some distance from another.",
+      "photo": "From the outside plaza, frame the timber-clad volume together with the low entrance level.",
+      "faq": [
+        "Does one ticket cover the whole complex?",
+        "Check your specific event. Fairs can use separate entrances and admission controls."
+      ]
+    },
+    "zh": {
+      "background": "木饰面的「木盒子」在阿尔普哈拉市政建筑群中特别醒目。从外部可以对照它显眼的体量与供布展使用的展馆。",
+      "advice": "来逛展先存好展馆名和门号，有些展厅的入口相隔一段路。",
+      "photo": "在外部广场拉宽构图，把木饰面和较低的入口层一起拍进去。",
+      "faq": [
+        "一张门票能通行整个会展中心吗？",
+        "以活动安排为准，不同展会可设各自的入口和检票点。"
+      ]
+    },
+    "related": "parque-de-los-pies-descalzos"
+  },
+  "parque-natural-cerro-el-volador": {
+    "es": {
+      "background": "El Volador conserva vegetación de ladera y huellas arqueológicas dentro de la ciudad. En el ascenso se alternan tramos arbolados con claros que muestran la anchura del valle.",
+      "advice": "Identifica el ingreso de la carrera 65 junto al CAI antes de subir. Lleva agua y reserva tiempo para bajar por la misma ruta señalizada.",
+      "photo": "Desde un mirador señalizado, incluye una franja de vegetación en primer plano para mostrar el contraste con la ciudad.",
+      "faq": [
+        "¿La caminata es parecida a Nutibara?",
+        "Aquí el atractivo principal es el cerro y su paisaje. Lleva el ritmo de una subida, con pausas en los claros."
+      ]
+    },
+    "en": {
+      "background": "El Volador preserves hillside vegetation and archaeological traces within the city. Tree-lined stretches alternate with clearings that reveal the width of the valley.",
+      "advice": "Find the Carrera 65 entrance by the police post before climbing. Take water and allow time to return by the marked path.",
+      "photo": "At a signed viewpoint, include a strip of hillside vegetation in the foreground against the city.",
+      "faq": [
+        "Is the hike like Nutibara?",
+        "The focus here is the hillside and its landscape. Set an uphill pace and take breaks at the clearings."
+      ]
+    },
+    "zh": {
+      "background": "沃拉多尔山把坡地植被和考古遗存保留在城区里。一路上树荫和开敞地轮流出现，在开敞处能看见河谷的宽度。",
+      "advice": "上山前认准第 65 大道警务站旁的入口。带水，并留出原路沿标识下山的时间。",
+      "photo": "在有标识的观景点，把一线坡地植被放入前景，与背后的城市对照。",
+      "faq": [
+        "这条山路和努蒂巴拉山相似吗？",
+        "这里主要看山地本身和河谷景观，按爬坡的节奏走，到开敞处再停下来。"
+      ]
+    },
+    "related": "unidad-deportiva-atanasio-girardot"
+  },
+  "jardin-botanico": {
+    "es": {
+      "background": "El Orquideorama usa módulos repetidos de madera que recuerdan copas de árboles. Camina primero por el jardín y después bajo la cubierta para ver cómo el diseño prolonga la idea de dosel.",
+      "advice": "Deja tiempo para las colecciones vivas además de la cubierta. Si llueve, ajusta la vuelta por los senderos pavimentados.",
+      "photo": "Desde el borde de un módulo mira hacia arriba y encuadra dos uniones para que se vea el patrón de la cubierta.",
+      "faq": [
+        "¿Qué queda cerca para continuar con niños?",
+        "La estación Universidad, Parque Explora y el Planetario quedan en el mismo sector; comprueba sus entradas por separado."
+      ]
+    },
+    "en": {
+      "background": "The Orquideorama’s repeated timber modules suggest a canopy of trees. Walk the garden paths before going under the roof to see how the design extends that idea.",
+      "advice": "Leave time for the living collections as well as the canopy. In rain, favor paved paths for the return.",
+      "photo": "Look up from the edge of a module and frame two joints to show the repeating canopy pattern.",
+      "faq": [
+        "Where can I go next with children?",
+        "Universidad station, Parque Explora and the Planetarium are in the same district. Check admission separately."
+      ]
+    },
+    "zh": {
+      "background": "兰花馆用重复的木结构单元营造树冠的效果。先走一段露天园路，再进顶棚下看建筑怎样延续林冠的构想。",
+      "advice": "除了看顶棚，也给活体植物留时间。遇雨时可优先走铺装路回程。",
+      "photo": "从一个单元边缘抬头，把两个连接处拍进同一画面，能看清顶棚的重复规律。",
+      "faq": [
+        "带孩子还能顺路去哪？",
+        "大学站、探索公园和天文馆都在这一带，各场馆的入场安排分别查询。"
+      ]
+    },
+    "related": "planetario"
+  },
+  "parque-de-los-deseos-y-casa-de-la-musica": {
+    "es": {
+      "background": "En el distrito científico del norte, la plaza sirve de sala urbana abierta: las gradas orientan la mirada hacia el espacio central y el Planetario sirve de referencia.",
+      "advice": "Combina la plaza con el jardín botánico o el Planetario. Si vienes por una proyección, consulta primero la agenda de Fundación EPM.",
+      "photo": "Desde la última grada toma una vista hacia la explanada que deje el domo visible.",
+      "faq": [
+        "¿Hay que comprar una entrada para sentarse en las gradas?",
+        "La plaza es espacio público; comprueba por separado el acceso a cada actividad y al Planetario."
+      ]
+    },
+    "en": {
+      "background": "The square doubles as an open-air room in the northern science district. The steps face the central plaza, with the Planetarium as a landmark.",
+      "advice": "Pair the square with the botanical garden or Planetarium. For a screening, check Fundación EPM’s calendar first.",
+      "photo": "From the top row, frame the plaza with the dome visible behind it.",
+      "faq": [
+        "Do I need a ticket to sit on the steps?",
+        "The square is public. Check individual events and Planetarium admission separately."
+      ]
+    },
+    "zh": {
+      "background": "在城北科学场馆集中的街区，广场像一间露天客厅：台阶朝向中央空地，天文馆提供了辨认方向的地标。",
+      "advice": "可和植物园或天文馆串联。专程来看片时，先看 EPM 基金会的放映日程。",
+      "photo": "从台阶最高一排朝广场拍，把天文馆的穹顶留在画面里。",
+      "faq": [
+        "坐在台阶上需要买票吗？",
+        "这里是公共广场，具体活动和天文馆各有入场安排。"
+      ]
+    },
+    "related": "jardin-botanico"
+  },
+  "parque-lleras": {
+    "es": {
+      "background": "La plaza se reconoce por sus árboles y por las calles que la conectan con las terrazas de Provenza. La escultura de los aburraes introduce un motivo distinto al comercio del entorno.",
+      "advice": "Ven de día para leer las fachadas y luego sube hacia Provenza. Para cenar, elige el regreso antes de sentarte.",
+      "photo": "Encuadra la escultura desde un sendero lateral con los árboles detrás y deja paso en las entradas.",
+      "faq": [
+        "¿Puedo llegar desde el metro?",
+        "Desde Poblado sigue la calle 10 cuesta arriba. Identifica el parque propio en el mapa para distinguirlo del Parque de El Poblado."
+      ]
+    },
+    "en": {
+      "background": "The square is recognizable by its trees and the streets leading to Provenza’s terraces. The sculpture of the Aburrá people gives the square a focal point apart from the shops.",
+      "advice": "Come in daylight to see the façades, then continue uphill to Provenza. If staying for dinner, plan your return before sitting down.",
+      "photo": "Frame the sculpture from a side path with the trees behind it and keep the entrances clear.",
+      "faq": [
+        "Can I reach it from the metro?",
+        "Follow Calle 10 uphill from Poblado. Use the park’s own map pin to distinguish it from El Poblado Park."
+      ]
+    },
+    "zh": {
+      "background": "广场的树木和通往普罗文萨露台的街道很容易辨认。阿武拉人雕塑是逛到商业街之外时值得停下看的地标。",
+      "advice": "白天先看街边立面，再上坡到普罗文萨；留下用餐时可以先想好回程。",
+      "photo": "从侧边步道把雕塑与树木一同入镜，给出入口留出通行空间。",
+      "faq": [
+        "可以从地铁站走来吗？",
+        "从波夫拉多站沿第 10 街上坡，认准本站专属地图，别把它和波夫拉多公园混作一处。"
+      ]
+    },
+    "related": "parque-el-poblado"
+  },
+  "palacio-nacional": {
+    "es": {
+      "background": "El antiguo Palacio de Justicia reúne galerías que miran al patio. Los arcos, las barandas y el ritmo vertical de sus pisos sobreviven entre los usos comerciales y culturales actuales.",
+      "advice": "Empieza por Carabobo y mira primero el patio desde abajo. Si subes, fíjate en cómo cambia la vista del patio al doblar cada galería.",
+      "photo": "Encuadra la secuencia de arcos en diagonal desde un paso lateral, sin detener el flujo de visitantes.",
+      "faq": [
+        "¿La visita a la galería está incluida con entrar al edificio?",
+        "El paso por áreas comunes y el acceso a cada exposición se consultan por separado."
+      ]
+    },
+    "en": {
+      "background": "The former courthouse opens its galleries onto an inner courtyard. Arches, railings and the vertical rhythm of the floors survive amid the building’s current commercial and cultural uses.",
+      "advice": "Enter from Carabobo and look across the courtyard from below. Upstairs, compare the view as you turn along each gallery.",
+      "photo": "Frame the arches diagonally from a side passage and keep the walking route clear.",
+      "faq": [
+        "Does entering the building include gallery access?",
+        "Check access to individual exhibitions separately from the common areas."
+      ]
+    },
+    "zh": {
+      "background": "昔日的司法大楼内，回廊环绕内庭。拱券、栏杆与楼层的排列保持着旧建筑的节奏，今日又与商铺和展览并存。",
+      "advice": "从卡拉沃沃街入内，先从底层看庭院；上楼后，在各回廊转角比较视角怎样变化。",
+      "photo": "从侧廊斜向拍连续拱券，给身边来往的人留出通道。",
+      "faq": [
+        "进大楼就能参观展览吗？",
+        "公共区域和各展览的开放安排分别查询。"
+      ]
+    },
+    "related": "parque-berrio"
+  },
+  "placita-de-florez": {
+    "es": {
+      "background": "La plaza de mercado, reconocida como patrimonio municipal, conserva el intercambio entre productores y clientes del barrio. La fachada histórica ayuda a situar un mercado que todavía funciona por pasillos y niveles.",
+      "advice": "Empieza por una vuelta corta para comparar flores y alimentos. Deja las compras pesadas para el final.",
+      "photo": "Haz la foto frontal desde una acera segura para incluir el nombre de la plaza sobre el arco; pide permiso para retratos de puestos.",
+      "faq": [
+        "¿Conviene unir el mercado con el tranvía?",
+        "Sí. Camina por Ayacucho y usa la parada Pabellón del Agua como referencia."
+      ]
+    },
+    "en": {
+      "background": "This municipal heritage market keeps local trade between growers, vendors and neighborhood customers alive. The historic façade leads into working aisles spread over several levels.",
+      "advice": "Take a short loop to compare the flowers and food before shopping. Save heavy purchases for last.",
+      "photo": "Use a safe sidewalk for a frontal shot with the market name over the arch. Ask before photographing stallholders.",
+      "faq": [
+        "Can I combine the market with a tram ride?",
+        "Yes. Walk along Ayacucho and use Pabellón del Agua as your transit reference."
+      ]
+    },
+    "zh": {
+      "background": "这座列入市级遗产的市场仍服务种植者、摊商和街坊。历史立面后面，是分布在多层通道里的日常交易。",
+      "advice": "先绕一小圈比较花卉和食品，再回头买较重的东西，逛起来更轻松。",
+      "photo": "在安全的人行道拍正面，把拱门上的市场名称收入画面；拍摊主前先问一声。",
+      "faq": [
+        "可以和有轨电车一起安排吗？",
+        "可以沿阿亚库乔街走，把 Pabellón del Agua 站当作交通参考。"
+      ]
+    },
+    "related": "avenida-ayacucho"
+  },
+  "unidad-deportiva-atanasio-girardot": {
+    "es": {
+      "background": "El estadio de fútbol funciona como eje visual de una unidad con recintos de distintos deportes. Al rodearlo se aprecia la diferencia entre las entradas del estadio y los pasos cotidianos de entrenamiento.",
+      "advice": "En día de partido guarda el número de puerta antes de salir del metro. Para visitar otro recinto, búscalo por su nombre dentro de la unidad.",
+      "photo": "Desde un paso público exterior, abre el encuadre para captar el volumen del estadio y la explanada.",
+      "faq": [
+        "¿La entrada a una cancha incluye el estadio?",
+        "Cada escenario tiene acceso propio; una visita al exterior no requiere recorrer los controles de los eventos."
+      ]
+    },
+    "en": {
+      "background": "The football stadium anchors a complex built for several sports. Walking around it shows the difference between stadium gates and everyday routes into training venues.",
+      "advice": "On match days, save your gate number before leaving the metro. Look up other venues by name inside the complex.",
+      "photo": "From a public path outside, use a wide frame to show the stadium and forecourt together.",
+      "faq": [
+        "Does access to a court include the stadium?",
+        "Each venue controls its own entry. For an exterior walk, use the public paths outside event gates."
+      ]
+    },
+    "zh": {
+      "background": "足球场是综合体育园区的视觉中心。绕着走能分清比赛入口和居民平日去训练场馆的通道。",
+      "advice": "比赛日出地铁前先存好门号。要去其他场馆时，在园区地图里找具体馆名。",
+      "photo": "从外围公共步道进行广角构图，把足球场体量和入口前的开敞地一起拍下。",
+      "faq": [
+        "进了球场区域就能进足球场吗？",
+        "各场馆采用自己的入场安排，外部散步可沿比赛检票区之外的公共通道走。"
+      ]
+    },
+    "related": "fundacion-aburra"
+  },
+  "mercado-del-rio": {
+    "es": {
+      "background": "La nave abierta de Ciudad del Río conserva el lenguaje de un galpón industrial mientras reúne cocinas y mesas. Observa cómo las circulaciones del mercado cambian entre el perímetro de puestos y las mesas centrales.",
+      "advice": "Acuerda primero un punto de encuentro si vienen varias personas. Recorre los mostradores antes de pedir para comparar porciones y formatos.",
+      "photo": "Cerca del ingreso, encuadra el letrero del mercado y la amplitud de la nave sin invadir el paso.",
+      "faq": [
+        "¿Se puede pedir en varios puestos?",
+        "Cada cocina tiene su propio pedido y entrega. Comprueba dónde retirar cada plato antes de escoger mesa."
+      ]
+    },
+    "en": {
+      "background": "The open hall in Ciudad del Río uses the scale and form of an industrial shed for kitchens and seating. Notice how the circulation shifts between counters and the central tables.",
+      "advice": "Agree on a meeting point if arriving as a group. Walk the counters before ordering to compare portions and serving formats.",
+      "photo": "From near the entrance, frame the market sign and the depth of the hall while keeping the way clear.",
+      "faq": [
+        "Can a group order from different stalls?",
+        "Each kitchen handles its own orders and pickup. Check where to collect each dish before choosing a table."
+      ]
+    },
+    "zh": {
+      "background": "河畔城区的美食大厅沿用工业棚屋的开敞尺度，把厨房和座席集中起来。沿场内走一圈，会发现档口外围与中央餐桌间的动线各有节奏。",
+      "advice": "几个人同行先约好会合点，点餐前绕一圈比较餐量与供餐方式。",
+      "photo": "靠近入口拍市场招牌与大厅纵深，同时给进出的人留路。",
+      "faq": [
+        "一桌人可以分开到不同档口点餐吗？",
+        "各档口分别下单与取餐，选座前先记好各自的取餐点。"
+      ]
+    },
+    "related": "mamm"
+  },
+  "avenida-ayacucho": {
+    "es": {
+      "background": "El tranvía atraviesa Buenos Aires y los murales convierten las fachadas en una galería a cielo abierto. Fíjate en las escenas de oficios y en cómo cada obra aprovecha la forma del edificio.",
+      "advice": "Haz un tramo en tranvía y vuelve caminando por las aceras. Detente en las esquinas señalizadas para cambiar de lado.",
+      "photo": "Para un mural alto, usa la acera opuesta y corrige el encuadre con distancia, manteniéndote fuera de las vías.",
+      "faq": [
+        "¿La galería necesita entrada?",
+        "Los murales se ven desde el espacio público. El viaje en tranvía sigue la tarifa del Metro."
+      ]
+    },
+    "en": {
+      "background": "The tram crosses Buenos Aires and the murals turn façades into an open-air gallery. Look for scenes of everyday trades and how each work makes use of the building’s shape.",
+      "advice": "Ride one stretch by tram and walk back along the sidewalks. Use marked crossings to switch sides.",
+      "photo": "For a tall mural, step back on the opposite sidewalk and stay clear of the tracks.",
+      "faq": [
+        "Do I need a gallery ticket?",
+        "The murals are visible from public sidewalks. Tram travel uses the Metro fare."
+      ]
+    },
+    "zh": {
+      "background": "电车穿过布宜诺斯艾利斯区，壁画把建筑外墙连成露天画廊。留意传统行当题材，也看看作品如何顺着建筑的形状铺开。",
+      "advice": "可以先坐一段电车，再沿人行道走回。换边时走有标识的过街点。",
+      "photo": "拍较高的壁画时退到对面人行道，用距离调整构图，始终留在轨道外。",
+      "faq": [
+        "看壁画要买票吗？",
+        "壁画在公共人行道上就能看，乘坐电车按地铁系统票价计费。"
+      ]
+    },
+    "related": "placita-de-florez"
+  },
+  "parque-arvi": {
+    "es": {
+      "background": "En Santa Elena, el bosque de montaña se aprecia en el cambio de humedad, sombra y paisaje al salir de El Tambo. En los senderos, observa la transición entre áreas abiertas y arbolado.",
+      "advice": "Pregunta en el punto de información qué recorrido encaja con tu tiempo y confirma por separado el regreso del cable.",
+      "photo": "Desde un claro habilitado deja el sendero en primer plano y el bosque como fondo; evita apartarte del recorrido.",
+      "faq": [
+        "¿Basta con llegar a Arví en cable?",
+        "El cable te deja en El Tambo. Para caminar, consulta las opciones de senderos y el horario de retorno."
+      ]
+    },
+    "en": {
+      "background": "In Santa Elena, the mountain forest announces itself in the changing shade, humidity and views beyond El Tambo. On the paths, look for the transition between open ground and woodland.",
+      "advice": "Ask at the information point which trail fits your time and check the cable return schedule separately.",
+      "photo": "From a permitted clearing, frame the path in the foreground and the forest beyond. Stay on the trail.",
+      "faq": [
+        "Does taking the cable complete the visit?",
+        "It brings you to El Tambo. Check the walking options and return schedule before choosing a trail."
+      ]
+    },
+    "zh": {
+      "background": "进入圣埃莱娜的山地森林后，从埃尔坦博往外走，空气的湿润感、树荫和景色逐渐变化。沿园路留意开敞地如何过渡成林地。",
+      "advice": "先在咨询点问哪条路线适合你的停留时间，并单独核对返程缆车时段。",
+      "photo": "从允许停留的开敞处，把步道放入前景，再带进后方树林，脚下仍留在指定路线内。",
+      "faq": [
+        "坐缆车到阿尔维就算逛完了吗？",
+        "缆车把你送到埃尔坦博。想徒步的话，先看步道选择和返程时段。"
+      ]
+    },
+    "related": "jardin-botanico"
+  },
+  "planetario": {
+    "es": {
+      "background": "El domo digital distingue al Planetario en el distrito científico del norte. El recorrido alterna proyecciones inmersivas y espacios para observar fenómenos de la Tierra y el espacio.",
+      "advice": "Elige primero la sesión adecuada para tu grupo y deja margen para las salas antes o después.",
+      "photo": "Desde el Parque de los Deseos, incluye el domo detrás de la explanada.",
+      "faq": [
+        "¿Se puede fotografiar durante la función?",
+        "Haz la foto exterior antes de entrar y sigue las instrucciones de sala durante la proyección."
+      ]
+    },
+    "en": {
+      "background": "The digital dome makes the Planetarium recognizable in the northern science district. Immersive screenings alternate with exhibition spaces on Earth and space science.",
+      "advice": "Choose a session that suits your group first and allow time for the galleries around it.",
+      "photo": "From the Park of Wishes, frame the dome behind the open plaza.",
+      "faq": [
+        "Can I take photos during the show?",
+        "Take an exterior picture before going in, and follow the auditorium instructions during the screening."
+      ]
+    },
+    "zh": {
+      "background": "数字穹顶是城北科学街区辨认天文馆的地标。沉浸式放映之外，还有观察地球与空间科学现象的展区。",
+      "advice": "先选适合同行者的场次，再在放映前后留时间看展。",
+      "photo": "从愿望公园取景，把开敞广场放在前景、穹顶留在后方。",
+      "faq": [
+        "放映时可以拍照吗？",
+        "进场前可拍外景，放映期间按现场指引行事。"
+      ]
+    },
+    "related": "parque-de-los-deseos-y-casa-de-la-musica"
+  },
+  "parque-de-la-conservacion": {
+    "es": {
+      "background": "El antiguo zoológico Santa Fe pasó a dar más peso a la conservación. Los paneles ayudan a entender por qué el bienestar de cada animal condiciona lo que se ve desde el sendero.",
+      "advice": "Usa el plano para elegir un circuito y deja que los niños lean los paneles antes de buscar cada animal.",
+      "photo": "Desde el sendero incluye el entorno del recinto, con el flash apagado y sin acercarte a las barreras.",
+      "faq": [
+        "¿Qué hago si un animal no está visible?",
+        "Lee la ficha del recinto y sigue el circuito; los animales disponen de zonas de refugio."
+      ]
+    },
+    "en": {
+      "background": "The former Santa Fe Zoo has shifted its emphasis toward conservation. The panels explain how animal welfare shapes what you can see from the path.",
+      "advice": "Choose a loop on the park map and let children read the panels before looking for each animal.",
+      "photo": "Frame the habitat from the path without flash, staying back from the barriers.",
+      "faq": [
+        "What if I cannot see an animal?",
+        "Read the habitat sign and continue the loop. The animals have places to retreat."
+      ]
+    },
+    "zh": {
+      "background": "原圣菲动物园逐渐以野生动物保育为重点。说明牌能帮助游客理解，为什么从步道看见的景象会随动物的活动与休息而变化。",
+      "advice": "按园区图选一条环线，让孩子先读说明牌，再找对应的动物。",
+      "photo": "站在步道上把栖息环境一起拍入画面，关掉闪光灯，与围栏保持距离。",
+      "faq": [
+        "没有看到动物怎么办？",
+        "先读该区的说明再沿环线走，动物有自己的隐蔽休息处。"
+      ]
+    },
+    "related": "mamm"
+  },
+  "moravia": {
+    "es": {
+      "background": "El antiguo botadero es parte de la memoria del barrio. El centro cultural y los proyectos de jardín permiten leer la transformación a través de iniciativas de los vecinos.",
+      "advice": "Empieza con el centro cultural y acuerda una ruta comunitaria antes de adentrarte por calles residenciales.",
+      "photo": "Desde el espacio abierto del centro cultural, toma el volumen del edificio y su relación con la plaza; pide permiso para retratos.",
+      "faq": [
+        "¿Dónde se empieza un recorrido comunitario?",
+        "Pregunta por un punto de encuentro en el centro cultural y organiza la visita con anfitriones del barrio."
+      ]
+    },
+    "en": {
+      "background": "The former city dump is part of the neighborhood’s memory. The cultural center and garden projects show the transformation through residents’ work.",
+      "advice": "Start at the cultural center and arrange a community walk before heading into residential streets.",
+      "photo": "From the open space outside the center, frame the building and plaza together. Ask before taking portraits.",
+      "faq": [
+        "Where do community walks start?",
+        "Ask about the meeting point at the cultural center and arrange the walk with neighborhood hosts."
+      ]
+    },
+    "zh": {
+      "background": "城市旧垃圾堆场是社区历史的一部分。从文化中心和社区花园可以看到，居民如何用自己的项目改变这片坡地。",
+      "advice": "先到文化中心，安排好社区导览再进入住宅街巷。",
+      "photo": "在文化中心前的开敞地，把建筑和广场一起入镜；拍人物前先征询同意。",
+      "faq": [
+        "社区导览从哪里集合？",
+        "先到文化中心询问集合点，由社区接待者安排行程。"
+      ]
+    },
+    "related": "jardin-botanico"
+  },
+  "fundacion-aburra": {
+    "es": {
+      "background": "Las piezas prehispánicas y las imágenes devocionales muestran distintas maneras de trabajar arcilla, metal y madera. Lee el material y el uso de cada objeto antes de comparar las formas.",
+      "advice": "Empieza por una vitrina prehispánica y después pasa a la imaginería religiosa para comparar funciones y técnicas.",
+      "photo": "Fotografía la fachada desde la acera; dentro, pregunta antes de apuntar a una vitrina.",
+      "faq": [
+        "¿Cuál es una buena forma de recorrer la colección?",
+        "Elige un material, como la cerámica, y sigue sus cambios entre las piezas en vez de intentar verlas todas deprisa."
+      ]
+    },
+    "en": {
+      "background": "Pre-Columbian objects and devotional figures show different ways of working clay, metal and wood. Check what each object was made of and used for before comparing its shape.",
+      "advice": "Start at a pre-Columbian display, then look at devotional figures to compare purpose and technique.",
+      "photo": "Photograph the entrance from the sidewalk and ask before photographing any display case.",
+      "faq": [
+        "What is a good way to explore the collection?",
+        "Choose a material such as clay and follow how it changes across several objects."
+      ]
+    },
+    "zh": {
+      "background": "前哥伦布时期器物与宗教造像展示了黏土、金属和木材的不同用法。比较造型前，先读展签上的材料和用途。",
+      "advice": "从一个前哥伦布时期展柜开始，再看宗教造像，对照制作技法和用途。",
+      "photo": "从人行道拍入口；进馆后先询问展柜是否可以拍摄。",
+      "faq": [
+        "怎么逛这批藏品更有收获？",
+        "选一种材料，例如陶土，再比较它在几件器物上的不同用法。"
+      ]
+    },
+    "related": "unidad-deportiva-atanasio-girardot"
+  },
+  "museo-etnografico-madre-laura": {
+    "es": {
+      "background": "La colección se formó en el entorno de la congregación fundada por Madre Laura. Las salas dejan comparar objetos asociados a usos cotidianos, desde vestir hasta transportar y pescar.",
+      "advice": "Escoge dos salas para recorrer con calma. Frente a la cestería, fíjate en las fibras y en el tamaño de los recipientes.",
+      "photo": "Encuadra la entrada desde Belencito; para detalles de los objetos, confirma primero las normas de sala.",
+      "faq": [
+        "¿Qué salas conviene comparar?",
+        "Empieza en tejidos e indumentaria y sigue con cerámica y cestería para ver diferencias de material y función."
+      ]
+    },
+    "en": {
+      "background": "The collection grew out of the congregation founded by Mother Laura. The galleries let you compare objects for everyday purposes, from clothing to carrying and fishing.",
+      "advice": "Choose two galleries to explore slowly. In the basketry gallery, notice the fibers and the size of the containers.",
+      "photo": "Frame the entrance from Belencito. Check the gallery rules before photographing object details.",
+      "faq": [
+        "Which rooms work well together?",
+        "Start with textiles and clothing, then compare pottery and baskets for differences of material and use."
+      ]
+    },
+    "zh": {
+      "background": "藏品在劳拉修女创立的传教会中逐渐汇集。各展室便于比较服装、搬运、捕鱼等日常活动所用的器物。",
+      "advice": "选两间展室慢慢看。在编篮展区，可以留意所用纤维和容器大小。",
+      "photo": "从贝伦锡托街侧拍入口；需要拍展品细部时，先查看展室规则。",
+      "faq": [
+        "哪些展室适合一起看？",
+        "先看服饰织物，再看陶器和编篮，对照材料与用途。"
+      ]
+    },
+    "related": "biblioteca-san-javier"
+  },
+  "la-pascasia": {
+    "es": {
+      "background": "Una casa de finales del siglo XIX aloja usos culturales más recientes. Al cruzar el patio se entiende cómo las antiguas habitaciones se adaptaron a galería, librería y reuniones.",
+      "advice": "Si vas a un concierto, deja un margen antes de la función para pasar por el patio y la galería cuando abran.",
+      "photo": "Desde un borde del patio, encuadra el corredor y la vegetación sin interrumpir los accesos.",
+      "faq": [
+        "¿Hace falta entrada solo para conocer la casa?",
+        "La programación de conciertos y exposiciones tiene sus propios horarios y condiciones; comprueba la actividad que te interesa."
+      ]
+    },
+    "en": {
+      "background": "A late nineteenth-century house accommodates newer cultural uses. Cross the courtyard to see how former domestic rooms became a gallery, bookshop and gathering places.",
+      "advice": "For a concert, allow time beforehand to see the patio and gallery when open.",
+      "photo": "From one edge of the courtyard, frame the corridor and planting without blocking a doorway.",
+      "faq": [
+        "Do I need a ticket just to see the house?",
+        "Concerts and exhibitions have their own hours and conditions. Check the activity you want to attend."
+      ]
+    },
+    "zh": {
+      "background": "十九世纪末的老宅容纳了后来的文化用途。穿过中庭，可以看到以前的居室怎样改成画廊、书店和聚会空间。",
+      "advice": "来看演出时，可以提早一点到，趁中庭与画廊开放时先走一圈。",
+      "photo": "从中庭的一侧把回廊和植物拍在一起，站位避开门口。",
+      "faq": [
+        "只看老房子也需要门票吗？",
+        "演出和展览按自己的时段与入场规则运行，出发前核对你感兴趣的活动。"
+      ]
+    },
+    "related": "parque-san-antonio"
+  },
+  "parque-biblioteca-belen": {
+    "es": {
+      "background": "Construido en el antiguo predio policial, el conjunto organiza la vida pública alrededor de un patio de agua. Los corredores cubiertos conectan las salas y dan una escala tranquila al ingreso.",
+      "advice": "Recorre primero el corredor y visita la sala de lectura después. En el patio se puede hacer una pausa sin ocupar las zonas de estudio.",
+      "photo": "Desde el corredor cubierto, encuadra el agua y el borde de la cubierta para registrar el reflejo.",
+      "faq": [
+        "¿Se puede visitar durante una actividad de biblioteca?",
+        "Consulta el calendario de la sede. Los accesos y las salas pueden tener horarios distintos."
+      ]
+    },
+    "en": {
+      "background": "Built on the former police site, the complex arranges its public spaces around a water courtyard. Covered passages connect the rooms and give the entrance a quiet scale.",
+      "advice": "Walk the corridor first, then visit the reading room. The patio gives you a place to pause outside the study spaces.",
+      "photo": "From the covered passage, frame the pool and the roof edge to capture the reflection.",
+      "faq": [
+        "Can I visit during a library event?",
+        "Check the branch calendar. Individual entrances and rooms can have different hours."
+      ]
+    },
+    "zh": {
+      "background": "旧警务用地上的图书公园围绕水庭院布置公共空间，有顶回廊连起不同房间，也让入口显得安静。",
+      "advice": "可以先走一段回廊，再到阅览室；想停留聊天时去庭院，给学习区留出安静。",
+      "photo": "从有顶回廊取景，把水面和屋檐边沿收入同一幅倒影。",
+      "faq": [
+        "图书馆有活动时可以参观吗？",
+        "先看分馆日程，各入口与房间的开放时段可能不同。"
+      ]
+    },
+    "related": "cerro-de-las-tres-cruces"
+  },
+  "parque-de-bolivar": {
+    "es": {
+      "background": "La plaza de Villanueva se ordena en torno al eje de la Catedral Metropolitana. Jardineras, bancos y senderos permiten alternar la mirada sobre el templo con la vida cotidiana del parque.",
+      "advice": "Camina desde Prado y cruza el parque en diagonal antes de acercarte al templo. Para San Alejo, verifica el calendario.",
+      "photo": "Desde el extremo opuesto a la catedral, usa el camino central como eje y deja los árboles a ambos lados.",
+      "faq": [
+        "¿La feria de artesanías es diaria?",
+        "San Alejo funciona según programación. El parque se puede recorrer por sus senderos públicos sin esperar la feria."
+      ]
+    },
+    "en": {
+      "background": "Villanueva’s square aligns with the Metropolitan Cathedral. Planting beds, benches and paths let you alternate between the view of the church and everyday life in the park.",
+      "advice": "Walk from Prado and cross the park diagonally before approaching the church. Check the calendar if coming for San Alejo.",
+      "photo": "From the end opposite the cathedral, use the central path as an axis with trees on both sides.",
+      "faq": [
+        "Is the craft market daily?",
+        "San Alejo follows its own schedule. You can visit the park on its public paths between market days."
+      ]
+    },
+    "zh": {
+      "background": "比利亚努埃瓦街区的广场以都主教座堂为轴线。花坛、长椅和步道让人一边看教堂，一边观察公园里的日常。",
+      "advice": "从普拉多走来，可以先斜穿公园，再靠近教堂；专程逛圣阿莱霍市集时先查日期。",
+      "photo": "在教堂对面的广场尽头取景，让中央步道成为中轴、树木分列两侧。",
+      "faq": [
+        "手工艺市集每天都有吗？",
+        "圣阿莱霍按日程举办，非市集日也能沿公共步道参观公园。"
+      ]
+    },
+    "related": "catedral-metropolitana"
+  },
+  "uva-de-la-imaginacion": {
+    "es": {
+      "background": "Los antiguos tanques explican la forma del conjunto: los bordes curvos del almacenamiento de agua conviven con terrazas y espacios vecinales de encuentro.",
+      "advice": "Entra por el acceso público y recorre las terrazas abiertas para mirar cómo se integraron los depósitos. Para talleres, consulta la programación local.",
+      "photo": "Desde una terraza habilitada, incluye el borde del tanque y la circulación nueva en un mismo cuadro.",
+      "faq": [
+        "¿Se puede entrar al interior de los tanques?",
+        "La visita se concentra en los espacios públicos habilitados; respeta los cierres de la infraestructura."
+      ]
+    },
+    "en": {
+      "background": "The former tanks explain the layout. The curved edges of water storage sit alongside terraces and neighborhood meeting spaces.",
+      "advice": "Enter through the public access and walk the open terraces to see how the tanks were incorporated. Check the local calendar for workshops.",
+      "photo": "From an open terrace, frame one edge of a tank with the newer walkway.",
+      "faq": [
+        "Can I go inside the tanks?",
+        "The visit uses designated public spaces. Respect closures around utility infrastructure."
+      ]
+    },
+    "zh": {
+      "background": "旧水罐解释了园区的形状：储水结构的弧边与后来增建的露台和社区聚会空间并存。",
+      "advice": "由公共入口走开放露台，看看设计怎样保留水罐；要参加工作坊则先查社区日程。",
+      "photo": "站在开放露台，把储罐边缘和新步道放进同一画面。",
+      "faq": [
+        "能走进储水设施内部吗？",
+        "参观沿开放的公共空间进行，供水设施的封闭区域请留在界线外。"
+      ]
+    },
+    "related": "museo-casa-de-la-memoria"
+  },
+  "parque-berrio": {
+    "es": {
+      "background": "El trazado de la plaza conserva la relación entre el centro histórico y la iglesia de la Candelaria. Bajo la línea elevada contrasta el Medellín de las fachadas antiguas con el de los desplazamientos diarios.",
+      "advice": "Al salir del metro, ubica el monumento antes de cruzar hacia la iglesia. Sigue Carabobo al norte si vas a Plaza Botero.",
+      "photo": "Desde el borde de la plaza encuadra el monumento y la base de las palmeras; deja pasar a los viajeros de la estación.",
+      "faq": [
+        "¿Queda junto a Plaza Botero?",
+        "Son dos plazas distintas. Desde Berrío se puede continuar a pie por Carabobo."
+      ]
+    },
+    "en": {
+      "background": "The square preserves the relationship between the historic center and La Candelaria church. Under the elevated line, older façades meet Medellín’s everyday commuter traffic.",
+      "advice": "After leaving the metro, find the monument before crossing toward the church. Continue north on Carabobo for Plaza Botero.",
+      "photo": "Frame the monument and palms from the edge of the square, leaving commuters room to pass.",
+      "faq": [
+        "Is this the same square as Plaza Botero?",
+        "They are separate places. Continue north along Carabobo on foot to reach Plaza Botero."
+      ]
+    },
+    "zh": {
+      "background": "广场仍保有历史中心与坎德拉里亚教堂的空间联系。高架线下，老立面与今日通勤的人流相遇。",
+      "advice": "出地铁先找到纪念像，再往教堂走；去博特罗广场就继续沿卡拉沃沃街往北。",
+      "photo": "站到广场边缘把纪念像与棕榈树一起拍下，给出站的人留出通道。",
+      "faq": [
+        "这里就是博特罗广场吗？",
+        "两处广场各自独立，从贝里奥沿卡拉沃沃街步行向北可到博特罗广场。"
+      ]
+    },
+    "related": "basilica-menor-nuestra-senora-de-la-candelaria"
+  },
+  "parque-san-antonio": {
+    "es": {
+      "background": "Las aves de Botero conservan dos momentos de la memoria local: el daño del atentado de 1995 y la instalación de una nueva figura junto a la anterior. Mira juntas sus superficies y lee la dedicatoria.",
+      "advice": "Dale unos minutos al memorial antes de recorrer el resto de la plaza. Usa los cruces marcados hacia San Juan.",
+      "photo": "Desde el pavimento de la plaza, encuadra las dos piezas juntas para mostrar la relación entre ellas.",
+      "faq": [
+        "¿Dónde están las dos aves?",
+        "Busca el par de esculturas en Parque San Antonio, en lugar de las piezas de Plaza Botero."
+      ]
+    },
+    "en": {
+      "background": "Botero’s birds hold two moments of local memory: the damage from the 1995 bombing and the later placement of a new figure beside the first. Compare the surfaces and read the dedication.",
+      "advice": "Give the memorial a few minutes before crossing the rest of the plaza. Use the marked crossings toward San Juan.",
+      "photo": "Frame both pieces together from the paved plaza to show their relationship.",
+      "faq": [
+        "Where are the two birds?",
+        "Look for the pair at San Antonio Park, separate from the sculptures in Plaza Botero."
+      ]
+    },
+    "zh": {
+      "background": "两座博特罗鸟雕并置，记录了 1995 年爆炸留下的损伤和后来安放新雕塑的经过。可以对照两座雕塑的表面，并读一读纪念题字。",
+      "advice": "先拨几分钟看纪念雕塑，再穿过广场；去圣胡安街方向走有标识的过街点。",
+      "photo": "从广场铺装区同时拍进两座鸟雕，保留它们并置的关系。",
+      "faq": [
+        "去哪里找这两座鸟雕？",
+        "到圣安东尼奥公园找这对雕塑，它们与博特罗广场的作品在不同地点。"
+      ]
+    },
+    "related": "la-pascasia"
+  },
+  "catedral-metropolitana": {
+    "es": {
+      "background": "El ladrillo, los arcos de medio punto y las torres gemelas dan unidad a la fachada neorrománica. Desde el parque observa el rosetón antes de acercarte a los detalles de las puertas.",
+      "advice": "Reserva la vista frontal para el comienzo. Al llegar al pórtico comprueba si hay misa y mantén el paso libre.",
+      "photo": "Desde el eje del parque encuadra las dos torres; cerca de la puerta busca el relieve del ladrillo sin fotografiar a fieles.",
+      "faq": [
+        "¿Puedo recorrer la nave durante una misa?",
+        "Durante la celebración permanece en el área indicada y deja el recorrido para después."
+      ]
+    },
+    "en": {
+      "background": "Brick, rounded arches and twin towers give the Romanesque Revival façade its coherence. Spot the rose window from the park before inspecting the doors up close.",
+      "advice": "Start with the full façade. At the entrance check whether Mass is under way and keep the porch clear.",
+      "photo": "Frame both towers from the park axis. Near the doors, photograph the brick relief without including worshippers.",
+      "faq": [
+        "Can I walk around the nave during Mass?",
+        "Stay in the area indicated during the service and save the walk for afterward."
+      ]
+    },
+    "zh": {
+      "background": "砖墙、圆拱和双塔统一了新罗马式立面。从公园先看玫瑰窗，再走近观察门口的细部。",
+      "advice": "一开始留时间站远些看全景。走到门廊时留意是否正在做弥撒，并保持通道畅通。",
+      "photo": "从公园中轴拍双塔，靠近入口可拍砖墙的凹凸细节，注意避开礼拜者。",
+      "faq": [
+        "弥撒举行时能走动参观吗？",
+        "礼拜期间留在现场指定区域，等结束后再参观中殿。"
+      ]
+    },
+    "related": "parque-de-bolivar"
+  },
+  "parque-juan-pablo-ii": {
+    "es": {
+      "background": "El sector combina espacios verdes con instalaciones acuáticas junto al corredor del aeropuerto Olaya Herrera. Distingue la zona de piscinas del recorrido exterior antes de elegir la entrada.",
+      "advice": "Si vas con niños, pregunta por profundidad y requisitos del vaso que quieren usar antes de cambiarse.",
+      "photo": "Desde una zona seca autorizada, toma las palmeras y el agua sin retratar de cerca a otros bañistas.",
+      "faq": [
+        "¿Qué debo revisar antes de ir a nadar?",
+        "Consulta el día de operación de piscinas, el tipo de entrada y los requisitos de vestuario."
+      ]
+    },
+    "en": {
+      "background": "Green space and water facilities share the site beside the Olaya Herrera airport corridor. Distinguish the pools from the outdoor recreation areas before choosing an entrance.",
+      "advice": "With children, check the depth and requirements of the pool they want to use before getting changed.",
+      "photo": "Use a permitted dry area to frame the palms and water without taking close-ups of other swimmers.",
+      "faq": [
+        "What should I check before swimming?",
+        "Check pool operating days, the admission option and swimwear requirements."
+      ]
+    },
+    "zh": {
+      "background": "奥拉亚埃雷拉机场走廊旁，公园把绿地和游泳设施布置在一起。进场前先区分泳池区与户外活动区。",
+      "advice": "带孩子时，换泳装前就问清要去的泳池深度和入池要求。",
+      "photo": "在允许停留的干燥区域拍棕榈树和水面，避免近距离拍其他泳客。",
+      "faq": [
+        "去游泳前要查什么？",
+        "核对泳池开放日、适用票种和泳装规定。"
+      ]
+    },
+    "related": "parque-biblioteca-belen"
+  },
+  "parque-norte": {
+    "es": {
+      "background": "El lago funciona como referencia para un parque que combina paseo y juegos mecánicos. Desde la orilla se ven las distintas escalas de las atracciones detrás del paisaje verde.",
+      "advice": "Primero compara altura mínima y modalidades de entrada. Recorre un tramo del lago antes de decidir en qué atracción hacer fila.",
+      "photo": "Desde un espacio seguro de la orilla, encuadra el agua con la silueta de los juegos detrás.",
+      "faq": [
+        "¿Todos los juegos tienen las mismas condiciones?",
+        "Cada atracción especifica sus propias restricciones; confirma altura y operación en taquilla."
+      ]
+    },
+    "en": {
+      "background": "The lake helps you find your way through a park that combines walking and amusement rides. From the bank, notice the different scales of the rides beyond the greenery.",
+      "advice": "Check minimum heights and ticket options first. Walk part of the lake before deciding which ride to queue for.",
+      "photo": "From a safe place on the bank, frame the water with the silhouettes of the rides beyond.",
+      "faq": [
+        "Do all rides have the same rules?",
+        "Each ride has its own restrictions. Confirm height and operation at the gate."
+      ]
+    },
+    "zh": {
+      "background": "公园兼具散步与游乐功能，湖泊是辨认方向的中心。从岸边望去，可以看见绿地背后不同尺度的游乐设施。",
+      "advice": "先比对最低身高和票种，再沿湖走一段，决定先排哪个项目。",
+      "photo": "从安全的岸边把湖面置于前景，后景留给游乐设施的轮廓。",
+      "faq": [
+        "每个游乐项目的入场要求都一样吗？",
+        "各项目有各自限制，身高和运行情况以现场售票处信息为准。"
+      ]
+    },
+    "related": "parque-explora-2"
+  },
+  "cerro-de-las-tres-cruces": {
+    "es": {
+      "background": "Los cambios de pendiente son parte del recorrido. A medida que subes, los barrios del suroccidente empiezan a separarse visualmente del fondo del valle.",
+      "advice": "Sube de día y deja la bajada para antes de que oscurezca. Si el piso está mojado, acorta el recorrido o espera otro día.",
+      "photo": "En el área de descanso superior, encuadra las cruces con el valle detrás desde el sendero.",
+      "faq": [
+        "¿Es una buena vuelta si tengo poco tiempo?",
+        "La subida es empinada y se regresa por la ladera. Considera ambos tramos al calcular tu margen."
+      ]
+    },
+    "en": {
+      "background": "Changes in gradient define the climb. As you gain height, the southwestern neighborhoods separate visually from the valley floor.",
+      "advice": "Climb in daylight and leave time to descend before dark. Shorten the walk or choose another day if the ground is wet.",
+      "photo": "At the upper rest area, frame the crosses against the valley from the trail.",
+      "faq": [
+        "Is this a good walk if I am short on time?",
+        "The climb is steep and the return uses the hillside too. Count both legs when planning."
+      ]
+    },
+    "zh": {
+      "background": "坡度变化是这段山路的一部分。随着高度上升，西南住宅区渐渐从河谷背景中分离出来。",
+      "advice": "白天上山，为天黑前下山留时间。地面湿滑时可以缩短路线或换一天。",
+      "photo": "在上方休息区仍站在步道内，把十字架和背后的河谷纳入画面。",
+      "faq": [
+        "时间紧还能走这条路线吗？",
+        "上坡较陡，返回也要走坡地，估算时间时把来回两段都算进去。"
+      ]
+    },
+    "related": "parque-biblioteca-belen"
+  },
+  "escaleras-comuna-13": {
+    "es": {
+      "background": "Las escaleras se construyeron para resolver una subida cotidiana de Las Independencias. Sus descansos también dejan ver los murales y la relación entre viviendas, pasajes y ladera.",
+      "advice": "Usa los laterales abiertos para pausas y deja libres los desembarques. Si vas con guía, acuerda el punto de encuentro antes de salir de San Javier.",
+      "photo": "Desde un tramo lateral habilitado, incluye cubierta, escaleras y ladera en diagonal; evita retratar interiores de viviendas.",
+      "faq": [
+        "¿Necesito contratar un guía para subir?",
+        "Las escaleras son de uso público. Un guía local se contrata por separado si deseas contexto sobre el barrio."
+      ]
+    },
+    "en": {
+      "background": "The escalators were built to make an everyday climb in Las Independencias easier. Their landings also give glimpses of murals and the relationship between houses, passages and hillside.",
+      "advice": "Pause in open spaces to the side and keep the landings clear. If meeting a guide, agree on the location before leaving San Javier.",
+      "photo": "From an open side path, frame the canopy, stairs and hillside diagonally. Avoid photographing inside homes.",
+      "faq": [
+        "Do I need to book a guide to ride?",
+        "The escalators are public. Hire a local guide separately if you want more neighborhood context."
+      ]
+    },
+    "zh": {
+      "background": "扶梯最初是为方便独立居民区居民日常爬坡而建。沿途平台也让游客看到壁画与住宅、巷道和山坡的关系。",
+      "advice": "想停下来就去旁边开敞处，扶梯出入口留给人流；和导游会合时，离开圣哈维尔站前先确认地点。",
+      "photo": "从开放的侧边通道斜拍顶棚、扶梯和坡地，避开居民屋内。",
+      "faq": [
+        "上扶梯必须请导游吗？",
+        "扶梯供公众使用。想听社区历史，可以另行预约当地导览。"
+      ]
+    },
+    "related": "biblioteca-san-javier"
+  },
+  "parque-el-poblado": {
+    "es": {
+      "background": "En la subida de la calle 10, la sombra de la plaza y la iglesia de San José ofrecen una pausa entre manzanas comerciales. La relación entre el templo y los caminos del parque orienta el recorrido.",
+      "advice": "Enlaza la plaza con Lleras si quieres continuar hacia las terrazas. Si tienes poco tiempo, rodea la iglesia y vuelve antes de seguir cuesta arriba.",
+      "photo": "Desde el lado arbolado, busca un claro para encuadrar la iglesia sin la avenida en primer plano.",
+      "faq": [
+        "¿Dónde quedamos si venimos en metro?",
+        "Acuerda un punto dentro de la plaza de El Poblado; la estación Poblado queda más abajo por la calle 10."
+      ]
+    },
+    "en": {
+      "background": "On the uphill walk along Calle 10, the shaded square and San José church offer a break between commercial blocks. The church gives the park paths an easy point of orientation.",
+      "advice": "Link the square to Lleras for the terraces. On a short visit, circle the church before deciding whether to go farther uphill.",
+      "photo": "From the tree-lined side, find a gap to frame the church with the avenue out of the foreground.",
+      "faq": [
+        "Where should we meet if we are taking the metro?",
+        "Pick a point inside El Poblado Park. Poblado station is farther downhill along Calle 10."
+      ]
+    },
+    "zh": {
+      "background": "沿第 10 街上坡，树荫和圣何塞教堂在商业街块之间提供了一处停留点。园路和教堂的相对位置有助于辨认方向。",
+      "advice": "想去露台街区，可以接着走到列拉斯；时间少就先绕教堂一圈，再决定是否继续上坡。",
+      "photo": "从树荫较多的一侧找空隙拍教堂，尽量避开大道作前景。",
+      "faq": [
+        "坐地铁过来在哪里见面？",
+        "可约在波夫拉多公园内部，地铁波夫拉多站在同一条第 10 街的下坡方向。"
+      ]
+    },
+    "related": "parque-lleras"
+  },
+  "biblioteca-san-javier": {
+    "es": {
+      "background": "Las terrazas y la circulación escalonada hacen legible la pendiente de San Javier. El conjunto integra áreas de lectura y encuentro con una vista hacia el barrio.",
+      "advice": "Comienza por la terraza exterior y entra a las salas dentro del horario de atención. Si combinas con las escaleras eléctricas, guarda tiempo para ambos desplazamientos.",
+      "photo": "Desde la plaza baja, encuadra las terrazas escalonadas para mostrar cómo el edificio se adapta al terreno.",
+      "faq": [
+        "¿La biblioteca comparte entrada con las escaleras de la Comuna 13?",
+        "No. Son dos lugares de San Javier con accesos distintos; usa el mapa de cada uno."
+      ]
+    },
+    "en": {
+      "background": "Terraces and stepped paths reveal the San Javier hillside. The complex combines reading and gathering spaces with an outlook over the neighborhood.",
+      "advice": "Start on the outdoor terrace and visit the reading rooms during staffed hours. If pairing it with the escalators, allow travel time between the two.",
+      "photo": "From the lower plaza, frame the stepped terraces to show how the building follows the slope.",
+      "faq": [
+        "Does the library share an entrance with the Comuna 13 escalators?",
+        "They are separate places in San Javier with different entrances. Use each destination’s map."
+      ]
+    },
+    "zh": {
+      "background": "台地和层层升高的步道让圣哈维尔的坡势一目了然，阅览区和交流空间旁还能望见社区街景。",
+      "advice": "先从室外平台开始，开放时段再进阅览室；与户外扶梯连游的话要留出两地之间的路程。",
+      "photo": "从下方广场仰拍层叠的露台，能看清建筑怎样顺着地形抬高。",
+      "faq": [
+        "图书馆和第 13 区扶梯是同一个入口吗？",
+        "两处都在圣哈维尔，各自有入口，分别用对应地图导航。"
+      ]
+    },
+    "related": "escaleras-comuna-13"
+  }
+}
