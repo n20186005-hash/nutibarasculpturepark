@@ -1,0 +1,1015 @@
+{
+  "edificio-coltejer": {
+    "kind": "facade",
+    "zone": "centro",
+    "duration": "15–25",
+    "transit": "Parque Berrío",
+    "tips": {
+      "es": "Mira la torre desde el tramo peatonal de Junín; los accesos corporativos quedan para sus usuarios.",
+      "en": "View the tower from pedestrian Junín; office entrances serve building users.",
+      "zh": "从胡宁步行段看大楼，写字楼门厅供楼内人员通行。"
+    },
+    "photography": {
+      "es": "Desde Junín, deja una franja de fachadas bajas bajo la punta de la torre.",
+      "en": "On Junín, leave a strip of low façades below the tower’s pointed top.",
+      "zh": "在胡宁街取景，让低矮店面衬出塔顶尖端。"
+    }
+  },
+  "pueblito-paisa-cerro-nutibara": {
+    "kind": "park",
+    "zone": "belen",
+    "duration": "45–75",
+    "transit": "Calle 30",
+    "tips": {
+      "es": "Distingue la subida al cerro, la plazoleta de la réplica y la visita al museo. Si quieres ahorrar la subida, pide que te acerquen al Pueblito.",
+      "en": "Treat the climb, the replica village square and the museum as separate stops. Ask to be dropped at Pueblito Paisa if you want to skip the climb.",
+      "zh": "把上山、逛小镇广场、进博物馆分开安排；想省去上坡，可直接乘车到派萨小镇。"
+    },
+    "photography": {
+      "es": "Desde el lado opuesto de la fuente, encuadra la iglesia con el empedrado delante.",
+      "en": "From across the fountain, frame the church with the cobbles in front.",
+      "zh": "站在喷泉对面，把石铺地面放在教堂前景。"
+    }
+  },
+  "pasaje-junin": {
+    "kind": "street",
+    "zone": "centro",
+    "duration": "20–40",
+    "transit": "Parque Berrío",
+    "tips": {
+      "es": "Empieza por el extremo de La Playa y deja el café para después de ver la salida hacia Bolívar.",
+      "en": "Begin at La Playa and leave the café stop until you have seen the Bolívar end.",
+      "zh": "从拉普拉亚一端开始，走到通往玻利瓦尔公园的出口后再选咖啡馆。"
+    },
+    "photography": {
+      "es": "Desde un borde del paseo, encuadra la sucesión de comercios sin detener el paso.",
+      "en": "From the edge of the walkway, frame a row of storefronts without blocking pedestrians.",
+      "zh": "站在步行街一侧取景，拍下连续店面，给行人留路。"
+    }
+  },
+  "mamm": {
+    "kind": "museum",
+    "zone": "poblado",
+    "duration": "75–120",
+    "transit": "Industriales",
+    "tips": {
+      "es": "Usa el acceso de la Carrera 44. Si solo tienes una hora, elige dos exposiciones en lugar de recorrer todos los pisos.",
+      "en": "Use the Carrera 44 entrance. With one hour, choose two exhibitions instead of trying every floor.",
+      "zh": "从第 44 大道入馆。只有一小时时选两个展览，比赶着走完每一层更从容。"
+    },
+    "photography": {
+      "es": "Desde la plaza de Ciudad del Río, encuadra la nave antigua y los volúmenes nuevos en una sola imagen.",
+      "en": "From the Ciudad del Río plaza, frame the old industrial hall and newer volumes together.",
+      "zh": "从河畔城区的广场把旧工业厂房与新馆体量拍到同一张照片里。"
+    },
+    "operator": "https://www.elmamm.org/en/visit-us/",
+    "hours": {
+      "es": "Martes a viernes 11:00–19:00; sábados, domingos y festivos 11:00–18:00. Cierra el lunes y el martes después de festivo.",
+      "en": "Tuesday–Friday 11:00–19:00; Saturdays, Sundays and public holidays 11:00–18:00. Closed Mondays and Tuesdays after a public holiday.",
+      "zh": "周二至周五 11:00–19:00，周六、周日及节假日 11:00–18:00。周一和节假日后的周二闭馆。"
+    },
+    "admission": {
+      "es": "Entrada general: 18.000 COP para residentes en Colombia y 30.000 COP para visitantes extranjeros. Hay tarifas reducidas; lleva el documento que corresponda a tu entrada.",
+      "en": "General admission: COP 18,000 for residents of Colombia and COP 30,000 for foreign visitors. Reduced rates are available. Bring the ID required for your ticket.",
+      "zh": "普通票为哥伦比亚居民 18,000 哥伦比亚比索、外国游客 30,000 哥伦比亚比索。另设优惠票，购票后请带上对应证件。"
+    }
+  },
+  "pequeno-teatro": {
+    "kind": "event",
+    "zone": "centro",
+    "duration": "20–30",
+    "transit": "Pabellón del Agua",
+    "tips": {
+      "es": "Llega con margen para encontrar la sala que figura en tu entrada; el tiempo indicado es para situarte antes de la función.",
+      "en": "Allow time to find the room named on your ticket. The suggested time is for getting oriented before the show.",
+      "zh": "留出时间找票上写的剧场；建议时长指演出开始前认路和入场的时间。"
+    },
+    "photography": {
+      "es": "Desde la acera de Córdoba, encuadra la puerta y el nombre del teatro antes de la función.",
+      "en": "From the Córdoba sidewalk, frame the door and theater sign before the show.",
+      "zh": "演出前从科尔多瓦街人行道取景，把入口和剧院名收入画面。"
+    }
+  },
+  "museo-casa-de-la-memoria": {
+    "kind": "free",
+    "zone": "centro",
+    "duration": "60–90",
+    "transit": "Bicentenario",
+    "tips": {
+      "es": "Bájate del tranvía en Bicentenario. Deja unos minutos al salir para volver al parque y hacer una pausa tras las salas.",
+      "en": "Get off the tram at Bicentenario. Allow a few minutes afterward to pause in the park after visiting the galleries.",
+      "zh": "在百年纪念站下电车。看完展厅可回公园坐几分钟，再继续行程。"
+    },
+    "photography": {
+      "es": "Desde el Parque Bicentenario, incluye el espacio abierto junto al edificio del museo.",
+      "en": "From Parque Bicentenario, include the open space beside the museum building.",
+      "zh": "从百年纪念公园拍博物馆建筑与旁边的开敞空间。"
+    },
+    "operator": "https://www.museocasadelamemoria.gov.co/visitanos/horario-de-atencion/",
+    "hours": {
+      "es": "Martes a viernes 9:00–18:00; fines de semana y festivos 10:00–16:00. Si el lunes es festivo, cierra el martes siguiente.",
+      "en": "Tuesday–Friday 9:00–18:00; weekends and public holidays 10:00–16:00. After a Monday public holiday, the museum closes on Tuesday.",
+      "zh": "周二至周五 9:00–18:00，周末及节假日 10:00–16:00。周一遇法定假日时，次日周二闭馆。"
+    },
+    "admission": {
+      "es": "Entrada gratuita. Los grupos pueden solicitar una visita guiada.",
+      "en": "Admission is free. Groups can request a guided visit.",
+      "zh": "免费入馆；团体可申请导览。"
+    }
+  },
+  "casa-museo-pedro-nel-gomez": {
+    "kind": "museum",
+    "zone": "norte",
+    "duration": "45–75",
+    "transit": "Hospital / Universidad",
+    "tips": {
+      "es": "Empieza con los espacios domésticos; si vas en grupo, organiza la visita con la casa museo antes de llegar.",
+      "en": "Start with the domestic rooms. For a group, arrange the visit with the house museum beforehand.",
+      "zh": "从故居的生活空间开始看。多人同行时，出发前先和博物馆安排团体参观。"
+    },
+    "photography": {
+      "es": "En la entrada, encuadra la escala doméstica de la fachada; consulta antes de fotografiar murales interiores.",
+      "en": "Frame the house-scale façade from the entrance and check before photographing murals inside.",
+      "zh": "从入口拍故居的住宅尺度；拍室内壁画前先询问。"
+    },
+    "operator": "https://museopedronelgomez.org/informacion-general/",
+    "hours": {
+      "es": "Lunes a sábado 9:00–17:00. Cerrado en festivos.",
+      "en": "Monday–Saturday 9:00–17:00. Closed on public holidays.",
+      "zh": "周一至周六 9:00–17:00，节假日闭馆。"
+    },
+    "admission": {
+      "es": "Ingreso subsidiado para habitantes de Medellín. Para otros públicos, aporte voluntario con mínimo sugerido de 17.200 COP.",
+      "en": "Admission is subsidized for Medellín residents. Other visitors may make a voluntary contribution, with a suggested minimum of COP 17,200.",
+      "zh": "麦德林居民享受门票补助。其他游客可自愿捐助，馆方建议最低 17,200 哥伦比亚比索。"
+    }
+  },
+  "barrio-prado": {
+    "kind": "street",
+    "zone": "centro",
+    "duration": "35–60",
+    "transit": "Prado",
+    "tips": {
+      "es": "Haz un recorrido corto de ida y vuelta por las calles residenciales y observa los retranqueos desde la acera.",
+      "en": "Take a short out-and-back walk along the residential streets and look at the setbacks from the sidewalk.",
+      "zh": "沿住宅街走一段往返路线，从人行道观察房屋与街道之间的退距。"
+    },
+    "photography": {
+      "es": "Desde la acera contraria, incluye jardín delantero, verja y fachada sin apuntar hacia ventanas habitadas.",
+      "en": "From the opposite sidewalk, frame garden, gate and façade without pointing into occupied windows.",
+      "zh": "从对面人行道把前院、栏门和立面放进画面，避开有人居住的窗户。"
+    }
+  },
+  "cementerio-museo-san-pedro": {
+    "kind": "cemetery",
+    "zone": "norte",
+    "duration": "45–75",
+    "transit": "Hospital",
+    "tips": {
+      "es": "Empieza en la entrada principal y da prioridad al tránsito de las familias si coincide una ceremonia.",
+      "en": "Start at the main gate and give families priority if a ceremony is taking place.",
+      "zh": "从主入口开始；遇到仪式时先让参加仪式的家属通行。"
+    },
+    "photography": {
+      "es": "Desde un sendero abierto, alinea dos monumentos funerarios y deja fuera a las familias que visitan.",
+      "en": "From a public path, line up two funerary monuments without including visiting families.",
+      "zh": "从开放的步道把两座纪念碑排进画面，避开来访的家属。"
+    },
+    "operator": "https://cementeriosanpedro.org.co/visitas/",
+    "hours": {
+      "es": "Para visitas contratadas con mediación del cementerio, reserva con al menos 10 días de anticipación.",
+      "en": "For guided visits booked with the cemetery, reserve at least 10 days ahead.",
+      "zh": "向墓园预约讲解参观，至少提早 10 天安排。"
+    },
+    "admission": {
+      "es": "Pide el precio de la modalidad de visita elegida al reservar con el cementerio museo.",
+      "en": "Ask the cemetery museum for the price of your chosen visit when booking.",
+      "zh": "预约时向墓园博物馆核对所选导览方式和收费。"
+    }
+  },
+  "museo-de-antioquia": {
+    "kind": "museum",
+    "zone": "centro",
+    "duration": "90–150",
+    "transit": "Parque Berrío",
+    "tips": {
+      "es": "Separa dos paradas: esculturas en la plaza y colección bajo techo. Si vas justo de tiempo, elige primero la sala que te interesa.",
+      "en": "Treat the outdoor sculptures and indoor collection as two stops. If time is tight, pick the gallery you want first.",
+      "zh": "把广场雕塑和馆内收藏分成两站。时间紧就先选想看的展厅。"
+    },
+    "photography": {
+      "es": "Desde el lado del palacio, abre el encuadre para situar las esculturas frente a la entrada del museo.",
+      "en": "From the palace side, use a wide frame to show the sculptures in front of the museum entrance.",
+      "zh": "从文化宫一侧用广角交代雕塑与博物馆入口的关系。"
+    },
+    "operator": "https://museodeantioquia.co/visita-tarifas/",
+    "hours": {
+      "es": "Lunes a sábado 9:40–17:30; domingos y festivos 10:00–17:00. Cierra el 1 de enero, 1 de mayo, y el 24, 25 y 31 de diciembre.",
+      "en": "Monday–Saturday 9:40–17:30; Sundays and public holidays 10:00–17:00. Closed January 1, May 1, and December 24, 25 and 31.",
+      "zh": "周一至周六 9:40–17:30，周日及节假日 10:00–17:00。1 月 1 日、5 月 1 日及 12 月 24、25、31 日闭馆。"
+    },
+    "admission": {
+      "es": "Consulta en la página del museo la tarifa que corresponde a tu categoría de visitante.",
+      "en": "Check the museum’s admission page for the price that applies to your visitor category.",
+      "zh": "按馆方购票页选择适用的游客票种。"
+    }
+  },
+  "basilica-menor-nuestra-senora-de-la-candelaria": {
+    "kind": "church",
+    "zone": "centro",
+    "duration": "15–25",
+    "transit": "Parque Berrío",
+    "tips": {
+      "es": "Usa el atrio para mirar el frente completo. Durante el culto, reserva la visita arquitectónica para después del oficio.",
+      "en": "Use the forecourt to see the full façade. Save an architectural visit inside for after the service.",
+      "zh": "站在前庭看完整正面；礼拜期间等仪式结束后再进内看建筑。"
+    },
+    "photography": {
+      "es": "Retrocede dentro del atrio público para ver la portada completa sin bloquear las puertas.",
+      "en": "Step back within the public forecourt to frame the whole entrance without blocking the doors.",
+      "zh": "在公共前庭内后退拍完整正门，别挡住入口。"
+    }
+  },
+  "teatro-lido": {
+    "kind": "event",
+    "zone": "centro",
+    "duration": "15–25",
+    "transit": "Parque de Bolívar / Prado",
+    "tips": {
+      "es": "Consulta el nombre de la función y reúne al grupo en la plaza antes de ir a la puerta del teatro.",
+      "en": "Check the show name and meet your group in the square before walking to the entrance.",
+      "zh": "核对演出名称，先在公园广场会合，再走到剧院入口。"
+    },
+    "photography": {
+      "es": "Desde el borde del Parque de Bolívar, encuadra el letrero del Lido por encima de la acera.",
+      "en": "From the edge of Bolívar Park, frame the Lido sign above the sidewalk.",
+      "zh": "站在玻利瓦尔公园边缘，取景拍人行道上方的 Lido 标牌。"
+    }
+  },
+  "casa-museo-gardeliana": {
+    "kind": "calendar",
+    "zone": "norte",
+    "duration": "30–60",
+    "transit": "Carrera 45, Manrique",
+    "tips": {
+      "es": "Si el motivo del viaje es ver tango en directo, empieza por consultar el programa de la casa.",
+      "en": "If live tango is your reason for going, start with the house’s event calendar.",
+      "zh": "专程来看现场探戈的话，先查故居的活动日程。"
+    },
+    "photography": {
+      "es": "Fotografía el acceso desde carrera 45; en una presentación, sigue las indicaciones sobre cámaras.",
+      "en": "Photograph the entrance from Carrera 45 and follow camera rules during performances.",
+      "zh": "从第 45 大道拍入口，演出期间按场馆拍摄规定行事。"
+    }
+  },
+  "alpujarra-y-monumento-a-la-raza": {
+    "kind": "street",
+    "zone": "centro",
+    "duration": "15–30",
+    "transit": "Alpujarra",
+    "tips": {
+      "es": "Visita el monumento desde la plazoleta; los edificios administrativos tienen sus propios controles de entrada.",
+      "en": "See the monument from the square. Government buildings have their own entrance controls.",
+      "zh": "从广场看纪念雕塑，行政办公楼使用各自的门禁。"
+    },
+    "photography": {
+      "es": "Desde el borde de la plazoleta, sitúa la escultura en primer plano y los edificios administrativos detrás.",
+      "en": "From the edge of the plaza, frame the sculpture in front of the civic buildings.",
+      "zh": "从市政广场边缘把雕塑作为前景，行政楼留在后方。"
+    }
+  },
+  "museo-del-agua": {
+    "kind": "museum",
+    "zone": "centro",
+    "duration": "60–90",
+    "transit": "Plaza Mayor",
+    "tips": {
+      "es": "Usa la entrada frente al edificio EPM y planifica según la hora del último ingreso, no solo la de cierre.",
+      "en": "Use the entrance opposite the EPM building and plan around last admission as well as closing time.",
+      "zh": "从 EPM 大楼对面的入口进馆，安排时间时同时看最后入场时刻和闭馆时间。"
+    },
+    "photography": {
+      "es": "Desde el lado peatonal de Pies Descalzos, encuadra la entrada del museo y parte de la explanada.",
+      "en": "From the pedestrian side of Barefoot Park, frame the museum entrance and a stretch of the plaza.",
+      "zh": "从赤脚公园步行侧取景，把博物馆入口和一段开敞广场放在一起。"
+    },
+    "operator": "https://www.grupo-epm.com/fundacion-grupo-epm/que-hacemos/programas/museo-del-agua/horarios-y-tarifas/",
+    "hours": {
+      "es": "Martes a viernes desde las 8:30, último ingreso 15:30; fines de semana y festivos desde las 9:30, último ingreso 16:00. El primer día hábil de la semana hay mantenimiento.",
+      "en": "Tuesday–Friday from 8:30, last admission 15:30; weekends and public holidays from 9:30, last admission 16:00. The first working day of the week is reserved for maintenance.",
+      "zh": "周二至周五 8:30 开馆，15:30 停止入场；周末及节假日 9:30 开馆，16:00 停止入场。每周首个工作日为维护日。"
+    },
+    "admission": {
+      "es": "La Fundación EPM publica la tarifa general y las condiciones de ingreso subsidiado.",
+      "en": "Fundación EPM publishes general admission prices and eligibility for subsidized entry.",
+      "zh": "普通票价与优惠资格以 EPM 基金会购票说明为准。"
+    }
+  },
+  "museo-de-ciudad": {
+    "kind": "calendar",
+    "zone": "belen",
+    "duration": "25–45",
+    "transit": "Pueblito Paisa",
+    "tips": {
+      "es": "Mira la maqueta del museo antes de identificar en el mirador los sectores que ya reconoces.",
+      "en": "See the museum’s model before trying to pick out familiar districts from the viewpoint.",
+      "zh": "先看馆内城市模型，再到观景台辨认已经认得的街区。"
+    },
+    "photography": {
+      "es": "Después de visitar la maqueta, fotografía el sector visible desde el mirador exterior.",
+      "en": "After seeing the model, photograph the district visible from the outdoor viewpoint.",
+      "zh": "看完城市模型后，到室外观景台拍下能辨认的城区。"
+    }
+  },
+  "parque-de-las-luces": {
+    "kind": "street",
+    "zone": "centro",
+    "duration": "15–30",
+    "transit": "Cisneros",
+    "tips": {
+      "es": "Si visitas de día, compara las columnas con las fachadas de ladrillo. Si quieres ver la iluminación, organiza el regreso por el centro antes de quedarte hasta tarde.",
+      "en": "In daylight, compare the columns with the brick façades. For the lighting, plan your downtown return before staying late.",
+      "zh": "白天可以对比灯柱与砖墙立面；想看亮灯时先安排好从市中心返回的路线。"
+    },
+    "photography": {
+      "es": "Pon dos filas de columnas en diagonal y deja uno de los edificios históricos al fondo.",
+      "en": "Frame two rows of columns diagonally with one of the historic buildings behind them.",
+      "zh": "把两列灯柱放成斜线，背景留给一座历史建筑。"
+    }
+  },
+  "plaza-botero": {
+    "kind": "street",
+    "zone": "centro",
+    "duration": "30–45",
+    "transit": "Parque Berrío",
+    "tips": {
+      "es": "Mantén las puertas del museo y el palacio despejadas, y recorre la plaza de una fachada a la otra para ver las esculturas desde varios ángulos.",
+      "en": "Keep the museum and palace entrances clear, and cross between the façades to see the sculptures from different angles.",
+      "zh": "给博物馆和文化宫入口留出通道，横穿广场从几个角度看雕塑。"
+    },
+    "photography": {
+      "es": "Ponte a un lado de una escultura para incluir el palacio o el museo en el mismo cuadro.",
+      "en": "Stand to one side of a sculpture to include the palace or museum in the same frame.",
+      "zh": "站在雕塑一侧，把文化宫或博物馆收到同一个画面里。"
+    }
+  },
+  "area-cultural-banco-de-la-republica": {
+    "kind": "calendar",
+    "zone": "centro",
+    "duration": "30–60",
+    "transit": "Parque Berrío",
+    "tips": {
+      "es": "En recepción pregunta por el piso de la actividad cultural para ir directamente a la sala indicada.",
+      "en": "Ask reception which floor hosts the cultural activity so you can go straight to the right room.",
+      "zh": "在接待处问清文化活动所在楼层，再直接去对应的展室。"
+    },
+    "photography": {
+      "es": "Desde la acera de calle 50, toma la entrada con el número; consulta las reglas de la sala antes de fotografiar obras.",
+      "en": "From the Calle 50 sidewalk, frame the address at the entrance. Check gallery rules before photographing art.",
+      "zh": "从第 50 街人行道拍入口门号；进展厅拍作品前先看拍摄规则。"
+    }
+  },
+  "museo-universitario-universidad-de-antioquia": {
+    "kind": "campus",
+    "zone": "norte",
+    "duration": "60–90",
+    "transit": "Universidad",
+    "tips": {
+      "es": "Ten a mano tu documento y consulta el ingreso de visitantes al campus antes de caminar hasta la sede del museo.",
+      "en": "Keep identification handy and check campus visitor access before walking to the museum building.",
+      "zh": "随身备好身份证件，进入大学校园前先查访客入校安排。"
+    },
+    "photography": {
+      "es": "Toma una vista exterior desde un sendero del campus; pregunta por las normas antes de fotografiar vitrinas.",
+      "en": "Frame the exterior from a campus path and ask about rules before photographing displays.",
+      "zh": "从校园步道拍馆外，拍摄馆内展柜前先问规则。"
+    }
+  },
+  "teatro-pablo-tobon-uribe": {
+    "kind": "event",
+    "zone": "centro",
+    "duration": "20–30",
+    "transit": "La Playa con Carrera 40",
+    "tips": {
+      "es": "Usa la taquilla del teatro como referencia; si llegas en grupo, reúnete en el espacio exterior, lejos de la fila.",
+      "en": "Use the theater box office as the landmark. Meet your group outside, clear of the queue.",
+      "zh": "把剧院售票处当作地标；多人同行时在室外会合，给排队的人让开通道。"
+    },
+    "photography": {
+      "es": "Desde el lado opuesto de La Playa, encuadra la fachada completa en lugar de acercarte a la fila.",
+      "en": "From across La Playa, frame the whole façade instead of moving into the queue.",
+      "zh": "从拉普拉亚对面拍完整立面，不必靠近队伍取景。"
+    }
+  },
+  "teatro-metropolitano-jose-gutierrez-gomez": {
+    "kind": "event",
+    "zone": "centro",
+    "duration": "20–35",
+    "transit": "Plaza Mayor",
+    "tips": {
+      "es": "Desde la explanada, distingue la entrada del teatro de las puertas de los pabellones de Plaza Mayor.",
+      "en": "From the forecourt, distinguish the theater entrance from the convention center pavilion gates.",
+      "zh": "站在室外广场先分清大都会剧院入口与会展中心各展馆的门。"
+    },
+    "photography": {
+      "es": "Desde la explanada, incluye la fachada de ladrillo y el tramo peatonal que la conecta con Plaza Mayor.",
+      "en": "From the forecourt, include the brick façade and the pedestrian link to Plaza Mayor.",
+      "zh": "从开敞广场同时拍砖墙立面和通往会展中心的步道。"
+    }
+  },
+  "teatro-prado-el-aguila-descalza": {
+    "kind": "event",
+    "zone": "centro",
+    "duration": "20–30",
+    "transit": "Prado",
+    "tips": {
+      "es": "Dirígete a la sede de Prado que figura en la cartelera y llega con margen para reconocer el acceso.",
+      "en": "Go to the Prado venue listed in the program and allow time to locate the entrance.",
+      "zh": "按节目单找到普拉多的演出场馆，提前一点到，好认清入口。"
+    },
+    "photography": {
+      "es": "Desde la acera de Prado, encuadra la portada de la casa y sus acabados; consulta las reglas en la sala.",
+      "en": "From the Prado sidewalk, frame the house entrance and its details. Check the theater’s indoor camera rules.",
+      "zh": "从普拉多人行道拍老宅入口与装饰细部，进场后看拍摄规定。"
+    }
+  },
+  "casa-teatro-el-poblado": {
+    "kind": "event",
+    "zone": "poblado",
+    "duration": "20–30",
+    "transit": "Carrera 47B #17B Sur-30",
+    "tips": {
+      "es": "Distingue entre el público de una función y quienes llegan a talleres; confirma tu puerta con la programación.",
+      "en": "Audience and workshop arrivals may use different spaces. Check your entrance against the program.",
+      "zh": "来看演出和来参加工作坊的人可能分别入场，按活动安排找到自己的入口。"
+    },
+    "photography": {
+      "es": "Encuadra la puerta del recinto al llegar; para fotos del escenario espera las indicaciones de la función.",
+      "en": "Frame the venue entrance on arrival and wait for the show’s photography instructions before shooting the stage.",
+      "zh": "到场先拍场馆入口；拍舞台前留意该场演出的指引。"
+    }
+  },
+  "parque-explora-2": {
+    "kind": "museum",
+    "zone": "norte",
+    "duration": "120–180",
+    "transit": "Universidad",
+    "tips": {
+      "es": "Planifica primero acuario o salas interactivas según el interés del grupo, y apunta la hora de cierre de taquilla.",
+      "en": "Choose the aquarium or interactive rooms first, depending on your group, and note when the ticket office closes.",
+      "zh": "先按同行者的兴趣选水族馆或互动展厅，并记下售票处停止售票的时间。"
+    },
+    "photography": {
+      "es": "Desde la plaza de acceso, encuadra dos pabellones rojos para mostrar el conjunto de volúmenes.",
+      "en": "From the arrival plaza, frame two red pavilions to show the relationship between the buildings.",
+      "zh": "在入口广场把两个红色展馆同框，交代体量之间的关系。"
+    },
+    "operator": "https://www.parqueexplora.org/visitanos/horarios-y-tarifas",
+    "hours": {
+      "es": "Martes a viernes 8:30–17:30, taquilla hasta las 16:00; fines de semana y festivos 10:00–18:30. Consulta las fechas de horario especial.",
+      "en": "Tuesday–Friday 8:30–17:30, ticket office until 16:00; weekends and public holidays 10:00–18:30. Check the special-hours dates.",
+      "zh": "周二至周五 8:30–17:30，售票至 16:00；周末及节假日 10:00–18:30。特殊时段请查馆方公告。"
+    },
+    "admission": {
+      "es": "Parque Explora publica tarifas diferenciadas para visitantes nacionales y extranjeros. El Planetario tiene su propia programación.",
+      "en": "Parque Explora lists different prices for domestic and foreign visitors. The Planetarium has its own program.",
+      "zh": "探索公园分别公布本国与外国游客票价。天文馆另有自己的场次安排。"
+    }
+  },
+  "edificio-vasquez": {
+    "kind": "facade",
+    "zone": "centro",
+    "duration": "10–20",
+    "transit": "Cisneros",
+    "tips": {
+      "es": "Busca el nombre Vásquez antes de encuadrar la fachada; el Carré es el inmueble contiguo, no la misma entrada.",
+      "en": "Look for the Vásquez name before framing the façade. The neighboring Carré building has a separate entrance.",
+      "zh": "拍之前先辨认 Vásquez 的建筑名称，相邻的 Carré 有自己的入口。"
+    },
+    "photography": {
+      "es": "Desde el borde de la Plaza de Cisneros, toma el Vásquez en diagonal para que se vean dos frentes.",
+      "en": "From the edge of Plaza de Cisneros, frame Vásquez diagonally so two sides are visible.",
+      "zh": "从西斯内罗斯广场边缘斜拍 Vásquez 楼，让相邻两侧立面一起入镜。"
+    }
+  },
+  "museo-el-castillo": {
+    "kind": "museum",
+    "zone": "poblado",
+    "duration": "75–120",
+    "transit": "Calle 9 Sur",
+    "tips": {
+      "es": "Compra la modalidad adecuada al llegar: jardines solos o visita guiada con jardines. Deja la parte exterior para el final.",
+      "en": "Choose the right ticket when you arrive, either gardens only or the guided tour with gardens. Save the outdoor part for last.",
+      "zh": "到场后分清纯花园票和含花园的室内导览票，建议把室外部分留到最后。"
+    },
+    "photography": {
+      "es": "Aléjate por el jardín para captar la silueta de las torres sin invadir los macizos.",
+      "en": "Step back along a garden path to frame the towers without entering the planting beds.",
+      "zh": "沿花园步道后退拍塔楼轮廓，站位留在花坛之外。"
+    },
+    "operator": "https://www.museoelcastillo.org/visitanos/",
+    "hours": {
+      "es": "Lunes a viernes 9:00–17:00; sábados, domingos y festivos 10:00–17:00. Permanencia en jardines hasta las 18:00.",
+      "en": "Monday–Friday 9:00–17:00; Saturdays, Sundays and public holidays 10:00–17:00. Visitors can stay in the gardens until 18:00.",
+      "zh": "周一至周五 9:00–17:00，周六、周日及节假日 10:00–17:00。花园可停留至 18:00。"
+    },
+    "admission": {
+      "es": "Visita guiada y jardines: adultos 27.000 COP, niños y estudiantes 20.000 COP, extranjeros 35.000 COP. Solo jardines: 22.000, 17.000 y 28.000 COP, respectivamente.",
+      "en": "Guided tour with gardens: COP 27,000 adults, COP 20,000 children and students, COP 35,000 foreign visitors. Gardens only: COP 22,000, 17,000 and 28,000 respectively.",
+      "zh": "导览含花园票：成人 27,000 比索，儿童及学生 20,000 比索，外国游客 35,000 比索。仅花园票对应为 22,000、17,000 和 28,000 比索。"
+    }
+  },
+  "palacio-de-la-cultura-rafael-uribe-uribe": {
+    "kind": "calendar",
+    "zone": "centro",
+    "duration": "35–60",
+    "transit": "Parque Berrío",
+    "tips": {
+      "es": "Desde la plaza identifica primero los paños decorados. En recepción consulta qué galería está abierta ese día.",
+      "en": "From the square, first identify the patterned façade. Ask reception which gallery is open that day.",
+      "zh": "先从广场看饰面图案，再到接待处问当天开放的展厅。"
+    },
+    "photography": {
+      "es": "Desde la Plaza Botero, busca un ángulo que muestre los paños decorados y la esquina de la torre.",
+      "en": "From Plaza Botero, find an angle that shows the patterned wall panels and the corner tower.",
+      "zh": "在博特罗广场找一个能同时拍到图案墙面和转角塔楼的角度。"
+    },
+    "operator": "https://culturantioquia.gov.co/horario-de-atencion/",
+    "hours": {
+      "es": "La franja de visita publicada comienza a las 8:00 de lunes a sábado; antes de ir por la tarde, revisa la hora de cierre de la sala. Domingos y festivos sin acceso público.",
+      "en": "Published visiting hours start at 8:00 Monday–Saturday. For an afternoon visit, check when your gallery closes. No public visits on Sundays or public holidays.",
+      "zh": "馆方公布周一至周六 8:00 起开放。下午来访请先看目标展厅的结束时间；周日及节假日不对公众开放。"
+    },
+    "admission": {
+      "es": "Consulta el programa de la galería o actividad que te interesa.",
+      "en": "Check the program for the gallery or event you want to visit.",
+      "zh": "以目标展厅或活动日程公布的入场规则为准。"
+    }
+  },
+  "edificio-carre": {
+    "kind": "facade",
+    "zone": "centro",
+    "duration": "10–20",
+    "transit": "Cisneros",
+    "tips": {
+      "es": "Da unos pasos hacia la plaza para ver los cuatro pisos; acércate después para distinguir la puerta del edificio vecino.",
+      "en": "Step back into the square to see all four floors; then move closer to distinguish the neighboring building’s entrance.",
+      "zh": "向广场后退几步看全四层，再走近辨认相邻建筑的入口。"
+    },
+    "photography": {
+      "es": "Retrocede hacia las columnas de Cisneros para encuadrar los cuatro pisos del Carré.",
+      "en": "Step back toward the Cisneros columns to frame all four stories of Carré.",
+      "zh": "朝西斯内罗斯广场的灯柱后退，把 Carré 楼四层都收入画面。"
+    }
+  },
+  "salon-malaga": {
+    "kind": "dining",
+    "zone": "centro",
+    "duration": "45–90",
+    "transit": "San Antonio",
+    "tips": {
+      "es": "Si vas por baile o música en vivo, elige el día según el programa y deja espacio libre junto a la pista.",
+      "en": "For dancing or live music, choose a date from the program and keep the edge of the dance floor clear.",
+      "zh": "为跳舞或现场音乐而来时，先按节目安排选日期，给舞池边留出通行空间。"
+    },
+    "photography": {
+      "es": "Fotografía el letrero desde la acera y pide permiso antes de fotografiar a quienes bailan.",
+      "en": "Photograph the sign from the sidewalk and ask before photographing dancers.",
+      "zh": "从人行道拍招牌，要拍跳舞的人先征询同意。"
+    }
+  },
+  "antigua-estacion-del-ferrocarril-de-antioquia": {
+    "kind": "facade",
+    "zone": "centro",
+    "duration": "20–35",
+    "transit": "Alpujarra",
+    "tips": {
+      "es": "Haz una vuelta por la fachada antes de entrar a cualquier patio abierto y después cruza hacia la plazoleta administrativa.",
+      "en": "Walk past the façade before entering any open courtyard, then cross toward the civic square.",
+      "zh": "先沿立面走一段，再进开放的庭院，出来后过街去市政广场。"
+    },
+    "photography": {
+      "es": "Desde el espacio público enfrente, abre el cuadro lo suficiente para ver el ritmo de puertas y ventanas.",
+      "en": "From the public space opposite, frame the full rhythm of the doors and windows.",
+      "zh": "站在对面的公共空间拉宽构图，让门窗的排列完整入镜。"
+    }
+  },
+  "parque-de-los-pies-descalzos": {
+    "kind": "park",
+    "zone": "centro",
+    "duration": "30–60",
+    "transit": "Alpujarra",
+    "tips": {
+      "es": "Usa primero los senderos secos y deja la zona de arena para el final si vienes con niños.",
+      "en": "Start with the dry paths and leave the sand area until last when visiting with children.",
+      "zh": "带孩子时先走干燥步道，沙地留到最后，返回时更方便穿鞋。"
+    }
+  },
+  "parques-del-rio": {
+    "kind": "street",
+    "zone": "belen",
+    "duration": "35–60",
+    "transit": "Exposiciones",
+    "tips": {
+      "es": "Elige una ribera como punto de regreso antes de usar la pasarela; el trazado lineal facilita extender la caminata.",
+      "en": "Choose your return bank before crossing the footbridge. The linear layout makes it easy to extend your walk.",
+      "zh": "上人行桥前选好从哪一岸返回；线形步道也便于按时间延长散步距离。"
+    }
+  },
+  "plaza-mayor-convenciones-y-exposiciones": {
+    "kind": "event",
+    "zone": "centro",
+    "duration": "20–40",
+    "transit": "Plaza Mayor",
+    "tips": {
+      "es": "Comprueba el nombre y número del pabellón antes de elegir por dónde entrar desde La Alpujarra.",
+      "en": "Check the pavilion name and number before choosing an entrance from La Alpujarra.",
+      "zh": "从阿尔普哈拉方向来时，先核对展馆名称和编号，再决定从哪扇门进。"
+    }
+  },
+  "parque-natural-cerro-el-volador": {
+    "kind": "trail",
+    "zone": "norte",
+    "duration": "75–120",
+    "transit": "Carrera 65, CAI El Volador",
+    "tips": {
+      "es": "Entra por la ruta señalizada de Carrera 65 y reserva energía y tiempo para deshacer la subida.",
+      "en": "Use the signed Carrera 65 entrance and save time and energy for the descent.",
+      "zh": "从第 65 大道的标示入口上山，预留原路下山的体力与时间。"
+    },
+    "operator": "https://www.medellin.gov.co/es/secretaria-medio-ambiente/medellin-biodiversa/cerro-el-volador/",
+    "hours": {
+      "es": "Todos los días 5:00–17:00. Calcula el descenso para regresar antes del cierre.",
+      "en": "Daily 5:00–17:00. Allow time to descend before closing.",
+      "zh": "每日 5:00–17:00，留足关门前下山的时间。"
+    },
+    "admission": {
+      "es": "El recorrido se realiza por los senderos del parque público.",
+      "en": "Walk the marked trails in the public park.",
+      "zh": "沿公共公园的标示步道游览。"
+    }
+  },
+  "jardin-botanico": {
+    "kind": "free",
+    "zone": "norte",
+    "duration": "75–120",
+    "transit": "Universidad",
+    "tips": {
+      "es": "Si vas con niños, combina el Orquideorama con un solo circuito de senderos antes de pensar en otro museo.",
+      "en": "With children, pair the Orquideorama with one trail loop before adding another museum.",
+      "zh": "带孩子时可把兰花馆和一条园路环线搭配，走完再考虑加一座博物馆。"
+    }
+  },
+  "parque-de-los-deseos-y-casa-de-la-musica": {
+    "kind": "street",
+    "zone": "norte",
+    "duration": "20–40",
+    "transit": "Universidad",
+    "tips": {
+      "es": "Si quieres ver una proyección, usa la cartelera y localiza las gradas antes de la hora prevista.",
+      "en": "For a screening, use the program and locate the steps before the scheduled start.",
+      "zh": "来看露天放映时，先查节目表，在开始前认清观演台阶的位置。"
+    },
+    "operator": "https://www.grupo-epm.com/fundacion-grupo-epm/contacto/alquiler-de-espacios/parque-de-los-deseos/",
+    "hours": {
+      "es": "Organiza los conciertos, proyecciones o talleres según la programación de Fundación EPM.",
+      "en": "Plan concerts, screenings and workshops around Fundación EPM’s program.",
+      "zh": "音乐会、露天放映和工作坊按 EPM 基金会的活动日程安排。"
+    },
+    "admission": {
+      "es": "El paseo por la plaza es público. La Casa de la Música y sus actividades siguen la programación indicada.",
+      "en": "The square is public. Casa de la Música visits and activities follow their own schedule.",
+      "zh": "广场为公共空间；音乐之家参观及活动按其日程安排。"
+    }
+  },
+  "parque-lleras": {
+    "kind": "street",
+    "zone": "poblado",
+    "duration": "20–40",
+    "transit": "Poblado",
+    "tips": {
+      "es": "Desde la calle 10 decide si continúas hacia Provenza. Cuenta la subida al calcular el tiempo desde el metro.",
+      "en": "From Calle 10, decide whether to continue to Provenza. Allow for the uphill walk from the metro.",
+      "zh": "走到第 10 街时再决定是否继续去普罗文萨；从地铁站来要把上坡算进时间。"
+    }
+  },
+  "palacio-nacional": {
+    "kind": "calendar",
+    "zone": "centro",
+    "duration": "30–55",
+    "transit": "San Antonio",
+    "tips": {
+      "es": "Entra por Carabobo y empieza mirando el patio. Las galerías y tiendas funcionan con horarios propios.",
+      "en": "Enter from Carabobo and start with the courtyard. Galleries and shops keep separate hours.",
+      "zh": "从卡拉沃沃街进入，先看中庭；各画廊和商铺有自己的开放时间。"
+    }
+  },
+  "placita-de-florez": {
+    "kind": "market",
+    "zone": "centro",
+    "duration": "30–55",
+    "transit": "Pabellón del Agua",
+    "tips": {
+      "es": "Haz primero el recorrido de flores y alimentos; deja las compras para la última vuelta por los pasillos.",
+      "en": "Browse flowers and food first, then shop on your last pass through the aisles.",
+      "zh": "先逛一圈鲜花与食品区，最后一次经过通道时再采购。"
+    }
+  },
+  "unidad-deportiva-atanasio-girardot": {
+    "kind": "sports",
+    "zone": "laureles",
+    "duration": "25–45",
+    "transit": "Estadio",
+    "tips": {
+      "es": "Decide si vas a rodear el estadio o a usar una cancha. En día de encuentro guarda el número de puerta.",
+      "en": "Decide whether you are walking around the stadium or using a sports facility. On match day, save your gate number.",
+      "zh": "先决定是看体育场外围还是使用场馆；比赛日提前存好入场门号。"
+    }
+  },
+  "mercado-del-rio": {
+    "kind": "dining",
+    "zone": "poblado",
+    "duration": "45–75",
+    "transit": "Industriales",
+    "tips": {
+      "es": "Antes de sentarte, confirma dónde entrega el pedido cada cocina y localiza un punto de encuentro.",
+      "en": "Before sitting down, check each kitchen’s pickup point and agree on a place to meet.",
+      "zh": "坐下前认清各档口取餐位置，并和同行者约好在场内哪里会合。"
+    }
+  },
+  "avenida-ayacucho": {
+    "kind": "street",
+    "zone": "centro",
+    "duration": "35–65",
+    "transit": "Buenos Aires",
+    "tips": {
+      "es": "Si combinas tranvía y murales, recorre a pie un sentido y usa el tranvía para volver.",
+      "en": "If pairing the tram with the murals, walk one direction and ride the tram back.",
+      "zh": "想把电车和壁画一起看，可以步行走一个方向，再坐电车返回。"
+    }
+  },
+  "parque-arvi": {
+    "kind": "trail",
+    "zone": "santa",
+    "duration": "120–180",
+    "transit": "Arví, El Tambo",
+    "tips": {
+      "es": "Pregunta por la hora de regreso antes de escoger sendero y separa el billete del cable de la actividad que reserves.",
+      "en": "Ask about the return schedule before choosing a trail and budget separately for the cable car and any booked activity.",
+      "zh": "先问返程时刻再选步道；缆车票和预约活动分别计费。"
+    },
+    "operator": "https://parquearvi.org/preguntas-frecuentes/1/preguntas-frecuentes-parque-arvi/",
+    "hours": {
+      "es": "Martes a domingo 9:30–17:30. Abre el lunes festivo y cierra el martes posterior por mantenimiento.",
+      "en": "Tuesday–Sunday 9:30–17:30. Open on Monday public holidays and closed the following Tuesday for maintenance.",
+      "zh": "周二至周日 9:30–17:30。周一遇法定假日照常开放，紧随其后的周二维护关闭。"
+    },
+    "admission": {
+      "es": "El Metrocable y los recorridos guiados tienen condiciones y costos separados. Los parques de Comfama y Comfenalco publican sus propias tarifas.",
+      "en": "Metrocable fares and guided tours are separate. The Comfama and Comfenalco parks publish their own prices.",
+      "zh": "缆车与导览分别计费；Comfama 和 Comfenalco 的园区各自公布票价。"
+    }
+  },
+  "planetario": {
+    "kind": "museum",
+    "zone": "norte",
+    "duration": "60–90",
+    "transit": "Universidad",
+    "tips": {
+      "es": "Escoge primero una sesión del domo y reserva la parte flexible del tiempo para las salas científicas.",
+      "en": "Choose a dome session first and use the flexible part of your visit for the science galleries.",
+      "zh": "先选穹幕场次，再用余下可调整的时间逛科学展厅。"
+    }
+  },
+  "parque-de-la-conservacion": {
+    "kind": "museum",
+    "zone": "poblado",
+    "duration": "90–150",
+    "transit": "Avenida Guayabal",
+    "tips": {
+      "es": "Haz una vuelta con el plano y deja margen para las paradas de interpretación junto a los recintos.",
+      "en": "Plan a loop with the map and leave time to read the interpretation signs by the habitats.",
+      "zh": "按园图选一条环线，并给栖息区旁的解说牌留出阅读时间。"
+    }
+  },
+  "moravia": {
+    "kind": "community",
+    "zone": "norte",
+    "duration": "45–75",
+    "transit": "Universidad",
+    "tips": {
+      "es": "Empieza en el centro cultural y acuerda el punto de encuentro antes de recorrer las calles del barrio.",
+      "en": "Start at the cultural center and agree on a meeting point before walking into the neighborhood streets.",
+      "zh": "先到文化中心，确认集合地点后再深入社区街巷。"
+    }
+  },
+  "fundacion-aburra": {
+    "kind": "free",
+    "zone": "laureles",
+    "duration": "35–60",
+    "transit": "Estadio",
+    "tips": {
+      "es": "Reserva unos minutos para comparar dos materiales en las vitrinas, por ejemplo cerámica y madera.",
+      "en": "Save a few minutes to compare two materials across the displays, such as ceramics and wood.",
+      "zh": "给展柜留时间对照两种材料，比如陶器和木器的不同用法。"
+    }
+  },
+  "museo-etnografico-madre-laura": {
+    "kind": "free",
+    "zone": "sanjavier",
+    "duration": "40–70",
+    "transit": "San Javier",
+    "tips": {
+      "es": "El horario tiene una pausa al mediodía. Si vas desde San Javier, cuenta el tramo adicional hasta Belencito.",
+      "en": "There is a midday break. From San Javier, allow additional travel time to Belencito.",
+      "zh": "馆方时段中午有间隔；从圣哈维尔过来，还要算上到贝伦锡托的一段接驳。"
+    }
+  },
+  "la-pascasia": {
+    "kind": "event",
+    "zone": "centro",
+    "duration": "25–40",
+    "transit": "San Antonio",
+    "tips": {
+      "es": "Escoge primero el concierto o la exposición. La visita al patio se puede sumar antes del programa.",
+      "en": "Choose the concert or exhibition first. Add a visit to the courtyard before the program.",
+      "zh": "先选演出或展览，有时间可在活动开始前逛逛中庭。"
+    }
+  },
+  "parque-biblioteca-belen": {
+    "kind": "library",
+    "zone": "belen",
+    "duration": "30–60",
+    "transit": "Carrera 76, Belén",
+    "tips": {
+      "es": "Empieza por el patio y entra en la zona de lectura cuando esté abierta; los espacios de conversación quedan fuera de las salas de estudio.",
+      "en": "Start in the courtyard and enter the reading area during opening hours. Use spaces outside the study rooms to talk.",
+      "zh": "从庭院开始，阅览区开放时再进去；需要聊天就在自习区外停留。"
+    },
+    "operator": "https://www.comfenalcoantioquia.com.co/personas/servicios/formacion-y-bibliotecas-2/bibliotecas/nuestras-bibliotecas-lista/",
+    "hours": {
+      "es": "Lunes a sábado 9:00–20:00; domingos y festivos 10:00–16:00.",
+      "en": "Monday–Saturday 9:00–20:00; Sundays and public holidays 10:00–16:00.",
+      "zh": "周一至周六 9:00–20:00，周日及节假日 10:00–16:00。"
+    },
+    "admission": {
+      "es": "Consulta con el parque biblioteca la inscripción a talleres; el paseo por el patio forma parte de la visita general.",
+      "en": "Check workshop registration with the library. Walking through the courtyard is part of a general visit.",
+      "zh": "普通参观可走庭院，参加工作坊另向图书馆查询报名。"
+    }
+  },
+  "parque-de-bolivar": {
+    "kind": "street",
+    "zone": "centro",
+    "duration": "25–45",
+    "transit": "Prado",
+    "tips": {
+      "es": "Toma el eje de la catedral como referencia. Si vas por San Alejo, organiza el viaje según la fecha de la feria.",
+      "en": "Use the cathedral axis as your landmark. If visiting for San Alejo, plan around the fair date.",
+      "zh": "用座堂中轴辨认方向；专程逛圣阿莱霍市集时按举办日期安排。"
+    }
+  },
+  "uva-de-la-imaginacion": {
+    "kind": "community",
+    "zone": "centro",
+    "duration": "30–55",
+    "transit": "Carrera 40 #61-04",
+    "tips": {
+      "es": "Usa la entrada de San Miguel y deja tiempo para recorrer las terrazas; consulta la agenda de Fundación EPM si vas por un taller.",
+      "en": "Use the San Miguel entrance and leave time for the terraces. Check Fundación EPM’s calendar if coming for a workshop.",
+      "zh": "从圣米格尔一侧入口进入，留时间走露台；参加工作坊要看 EPM 基金会日程。"
+    }
+  },
+  "parque-berrio": {
+    "kind": "street",
+    "zone": "centro",
+    "duration": "15–30",
+    "transit": "Parque Berrío",
+    "tips": {
+      "es": "Identifica primero el monumento al salir del metro. Desde allí distingue la basílica del paseo hacia Botero.",
+      "en": "Find the monument when you leave the metro. From there, distinguish the basilica from the route to Plaza Botero.",
+      "zh": "出地铁先认纪念像，再分清去宗座圣殿与去博特罗广场的方向。"
+    }
+  },
+  "parque-san-antonio": {
+    "kind": "street",
+    "zone": "centro",
+    "duration": "20–40",
+    "transit": "San Antonio",
+    "tips": {
+      "es": "Busca las dos aves juntas y lee la dedicatoria antes de cruzar la plaza hacia San Juan.",
+      "en": "Find the two birds together and read the dedication before crossing toward San Juan.",
+      "zh": "先找到并置的两座鸟雕，读过题字再穿过广场走向圣胡安街。"
+    }
+  },
+  "catedral-metropolitana": {
+    "kind": "church",
+    "zone": "centro",
+    "duration": "20–35",
+    "transit": "Prado",
+    "tips": {
+      "es": "Empieza frente a la fachada en el parque Bolívar y deja el recorrido interior para una pausa entre oficios.",
+      "en": "Start with the façade from Bolívar Park and leave the interior walk for a break between services.",
+      "zh": "先从玻利瓦尔公园看正面，教堂内部留到礼拜间隙参观。"
+    }
+  },
+  "parque-juan-pablo-ii": {
+    "kind": "pool",
+    "zone": "belen",
+    "duration": "120–180",
+    "transit": "Carrera 70, Belén",
+    "tips": {
+      "es": "Decide si vas a las piscinas o a la zona recreativa: cambian las condiciones de acceso y lo que debes llevar.",
+      "en": "Decide whether you want the pools or the recreation area. The entry rules and what you need to bring differ.",
+      "zh": "先决定去泳池还是休闲区；两个区域的入场规则和所需用品不同。"
+    },
+    "operator": "https://metroparques.gov.co/preguntas-frecuentes-metroparques/",
+    "hours": {
+      "es": "Consulta los días de operación de la zona recreativa y de piscinas en el calendario de Metroparques.",
+      "en": "Check Metroparques’ calendar for operating days for the recreation area and the pools.",
+      "zh": "休闲区和泳池各有开放安排，出发前查 Metroparques 日历。"
+    },
+    "admission": {
+      "es": "Metroparques publica tarifas A, B y C según el tipo de acceso. Revisa la modalidad y la documentación que corresponden a tu visita.",
+      "en": "Metroparques publishes A, B and C price categories by admission option. Check the ticket and documentation that apply to you.",
+      "zh": "Metroparques 按入场方式公布 A、B、C 类费率，购票前核对适用票种与证件要求。"
+    }
+  },
+  "parque-norte": {
+    "kind": "rides",
+    "zone": "norte",
+    "duration": "120–180",
+    "transit": "Universidad",
+    "tips": {
+      "es": "Escoge el brazalete según la estatura y lo que realmente quiere montar tu grupo.",
+      "en": "Choose a wristband based on height requirements and the rides your group actually wants.",
+      "zh": "按身高限制及同行者真正想玩的项目选手环。"
+    },
+    "operator": "https://metroparques.gov.co/preguntas-frecuentes-metroparques/",
+    "hours": {
+      "es": "Martes, jueves y viernes 10:00–17:00; miércoles 10:30–17:00; fines de semana y festivos 10:30–17:30. Lunes de mantenimiento, o martes si el lunes fue festivo.",
+      "en": "Tuesday, Thursday and Friday 10:00–17:00; Wednesday 10:30–17:00; weekends and public holidays 10:30–17:30. Maintenance on Monday, or Tuesday after a Monday holiday.",
+      "zh": "周二、周四、周五 10:00–17:00，周三 10:30–17:00，周末及节假日 10:30–17:30。周一维护；周一遇节假日则改至周二。"
+    },
+    "admission": {
+      "es": "Metroparques distingue la entrada sin atracciones de los brazaletes de juegos. Elige según la estatura y el número de atracciones.",
+      "en": "Metroparques separates admission without rides from ride wristbands. Choose based on height and number of rides.",
+      "zh": "普通入园票和游乐项目手环分别销售。按身高限制和计划游玩的项目数量选票。"
+    }
+  },
+  "cerro-de-las-tres-cruces": {
+    "kind": "trail",
+    "zone": "belen",
+    "duration": "75–120",
+    "transit": "Loma de Los Bernal",
+    "tips": {
+      "es": "Para subir y bajar con luz, empieza temprano. Guarda el inicio del sendero, no solo el punto de las cruces.",
+      "en": "Start early enough to climb and descend in daylight. Save the trailhead rather than just the crosses.",
+      "zh": "早点出发，留足白天上山和下山的时间；导航保存登山口，而不仅是山顶十字架。"
+    }
+  },
+  "escaleras-comuna-13": {
+    "kind": "street",
+    "zone": "sanjavier",
+    "duration": "45–75",
+    "transit": "San Javier",
+    "tips": {
+      "es": "Planea el encuentro en la parte baja y usa los laterales para mirar murales sin detenerte en los desembarques.",
+      "en": "Agree to meet at the bottom and use side spaces to look at murals without blocking the landings.",
+      "zh": "约在扶梯下端会合；看壁画时站到侧边，别停在扶梯上下客的平台上。"
+    }
+  },
+  "parque-el-poblado": {
+    "kind": "street",
+    "zone": "poblado",
+    "duration": "20–35",
+    "transit": "Poblado",
+    "tips": {
+      "es": "Haz la primera pausa frente a San José antes de decidir si sigues subiendo hacia Lleras.",
+      "en": "Pause by San José first, then decide whether to keep climbing toward Lleras.",
+      "zh": "先在圣何塞教堂旁稍作停留，再决定是否接着上坡去列拉斯。"
+    }
+  },
+  "biblioteca-san-javier": {
+    "kind": "library",
+    "zone": "sanjavier",
+    "duration": "30–60",
+    "transit": "San Javier",
+    "tips": {
+      "es": "Desde el metro, usa el puente peatonal hacia el exterior de la biblioteca. Deja unos minutos para sus terrazas antes de entrar.",
+      "en": "From the metro, use the footbridge toward the library grounds. Allow a few minutes for the terraces before going inside.",
+      "zh": "出地铁后走人行桥到图书馆外部，进馆前可安排几分钟看露台。"
+    },
+    "operator": "https://bibliotecasmedellin.gov.co/parque-biblioteca-presbitero-jose-luis-arroyave-san-javier/",
+    "hours": {
+      "es": "Lunes a sábado 9:00–20:00; domingos y festivos 10:00–16:00.",
+      "en": "Monday–Saturday 9:00–20:00; Sundays and public holidays 10:00–16:00.",
+      "zh": "周一至周六 9:00–20:00，周日及节假日 10:00–16:00。"
+    },
+    "admission": {
+      "es": "La biblioteca es pública. Consulta si el taller que te interesa requiere inscripción.",
+      "en": "This is a public library. Check whether your workshop requires registration.",
+      "zh": "这里是公共图书馆；参加工作坊前查是否需要报名。"
+    }
+  }
+}
