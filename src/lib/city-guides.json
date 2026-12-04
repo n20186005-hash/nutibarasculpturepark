@@ -75,7 +75,8 @@
         "context": "这组建筑于1978年开放，用几步路的距离浓缩了安蒂奥基亚市镇中心的日常生活。教堂旁的神父住宅提示着堂区的角色，而四周的店面又让人想到交易和聚会如何共用同一广场。",
         "fieldNotes": "站在喷泉与花园之间看，教堂收住一端，商铺围合两侧。建议先绕广场一圈再看山谷，让视野从村镇尺度逐步展开。"
       }
-    }
+    },
+    "visitSource": "https://www.medellin.gov.co/es/secretaria-medio-ambiente/medellin-biodiversa/cerro-nutibara/"
   },
   {
     "slug": "pasaje-junin",
@@ -1205,6 +1206,1246 @@
         "answer": "这里参观的是历史车站，并非现行列车出发站台。",
         "context": "安蒂奥基亚工程师恩里克·奥拉尔特设计的车站连接市中心与马格达莱纳中游和西南地区经济。原材料进城、制成品出城，这种双向交换解释了内陆车站为何被称为“港口”。",
         "fieldNotes": "从圣胡安大道看立面构图，沿墙走到入口比较人行空间与过去货运活动的尺度，最后到西斯内罗斯广场，通过旧市场的位置理解铁路的运输作用。"
+      }
+    }
+  },
+  {
+    "slug": "parque-de-los-pies-descalzos",
+    "name": "Parque de los Pies Descalzos",
+    "source": "https://www.medellin.travel/parque-de-los-pies-descalzos/",
+    "photoSource": "https://www.medellin.travel/wp-content/uploads/elementor/thumbs/Descalzos_0000_PPPD005-oyh33sh1u5fzb6d1u1v9k1ushfg0pdj7a7ztazjoxs.jpg",
+    "visitSource": "https://www.medellin.travel/parque-de-los-pies-descalzos/",
+    "photo": "/city/parque-de-los-pies-descalzos.webp",
+    "locales": {
+      "es": {
+        "title": "Parque de los Pies Descalzos",
+        "history": "El jardín de bambú, la arena y el agua convierten el parque en una pausa sensorial entre los edificios del centro cívico.",
+        "walk": "Usa Alpujarra como referencia de transporte. Pasa primero por el bambú, detente junto al agua y termina junto al jardín de arena.",
+        "manager": "EPM creó este espacio de recreación junto a su sede.",
+        "question": "¿Qué vale la pena observar aquí?",
+        "answer": "El jardín de bambú, la arena y el agua convierten el parque en una pausa sensorial entre los edificios del centro cívico.",
+        "context": "",
+        "fieldNotes": ""
+      },
+      "en": {
+        "title": "Barefoot Park",
+        "history": "Bamboo, sand and water turn this park into a sensory break among the buildings of Medellín’s civic district.",
+        "walk": "Use Alpujarra as your transit reference. Walk through the bamboo first, then pause by the water and finish beside the sand garden.",
+        "manager": "EPM created this recreation space by its headquarters.",
+        "question": "What should I look for here?",
+        "answer": "Bamboo, sand and water turn this park into a sensory break among the buildings of Medellín’s civic district.",
+        "context": "",
+        "fieldNotes": ""
+      },
+      "zh": {
+        "title": "赤脚公园",
+        "history": "竹林、沙地与水景把市政区里的这座公园变成一处可以放慢脚步的休息地。",
+        "walk": "以 Alpujarra 站为公共交通参考点。先穿过竹林，在水景边停一会儿，再去沙地花园。",
+        "manager": "麦德林公共事业公司 EPM 在总部旁建设了这座休闲公园。",
+        "question": "到这里主要看什么？",
+        "answer": "竹林、沙地与水景把市政区里的这座公园变成一处可以放慢脚步的休息地。",
+        "context": "",
+        "fieldNotes": ""
+      }
+    }
+  },
+  {
+    "slug": "parques-del-rio",
+    "name": "Parques del Río Medellín",
+    "source": "https://www.medellin.travel/parques-del-rio/",
+    "photoSource": "https://www.medellin.travel/wp-content/uploads/2022/04/Parques-del-Río-carrusel-23.png",
+    "visitSource": "https://www.medellin.travel/parques-del-rio/",
+    "photo": "/city/parques-del-rio.webp",
+    "locales": {
+      "es": {
+        "title": "Parques del Río Medellín",
+        "history": "Sobre la vía soterrada se abre un paseo con jardines y puentes que vuelven a conectar la ciudad con el río Aburrá.",
+        "walk": "Usa Exposiciones como referencia de transporte. Empieza en Conquistadores, sigue el paseo ajardinado y cruza el puente peatonal para mirar ambas orillas.",
+        "manager": "La Alcaldía de Medellín impulsó este parque lineal como proyecto de espacio público.",
+        "question": "¿Qué vale la pena observar aquí?",
+        "answer": "Sobre la vía soterrada se abre un paseo con jardines y puentes que vuelven a conectar la ciudad con el río Aburrá.",
+        "context": "",
+        "fieldNotes": ""
+      },
+      "en": {
+        "title": "Medellín River Parks",
+        "history": "Gardens above the buried roadway and bridges over the Aburrá River bring the city back to the water.",
+        "walk": "Use Exposiciones as your transit reference. Start on the Conquistadores side, follow the planted walk and cross the pedestrian bridge to see both banks.",
+        "manager": "Medellín’s city government developed this linear public park.",
+        "question": "What should I look for here?",
+        "answer": "Gardens above the buried roadway and bridges over the Aburrá River bring the city back to the water.",
+        "context": "",
+        "fieldNotes": ""
+      },
+      "zh": {
+        "title": "麦德林河滨公园",
+        "history": "下沉车道上方的花园和横跨阿武拉河的步行桥，让市区重新与河岸相连。",
+        "walk": "以 Exposiciones 站为公共交通参考点。从征服者社区一侧进入，沿花园步道前行，再过步行桥看两岸。",
+        "manager": "麦德林市政府推动建设了这一线性公共公园。",
+        "question": "到这里主要看什么？",
+        "answer": "下沉车道上方的花园和横跨阿武拉河的步行桥，让市区重新与河岸相连。",
+        "context": "",
+        "fieldNotes": ""
+      }
+    }
+  },
+  {
+    "slug": "plaza-mayor-convenciones-y-exposiciones",
+    "name": "Plaza Mayor Medellín",
+    "source": "https://www.medellin.travel/plaza-mayor-convenciones-y-exposiciones/",
+    "photoSource": "https://www.medellin.travel/wp-content/uploads/2026/09/Plaza-Mayor-3-1.jpg",
+    "visitSource": "https://www.medellin.travel/plaza-mayor-convenciones-y-exposiciones/",
+    "photo": "/city/plaza-mayor-convenciones-y-exposiciones.webp",
+    "locales": {
+      "es": {
+        "title": "Plaza Mayor Medellín",
+        "history": "La Caja de Madera marca el ingreso al recinto ferial del centro cívico, a pocos pasos del parque de los Pies Descalzos.",
+        "walk": "Usa Alpujarra como referencia de transporte. Revisa el pabellón de tu evento, llega desde el centro cívico y ubica la Caja de Madera antes de dirigirte a tu puerta.",
+        "manager": "Plaza Mayor Medellín gestiona los pabellones y publica la agenda de ferias.",
+        "question": "¿Qué vale la pena observar aquí?",
+        "answer": "La Caja de Madera marca el ingreso al recinto ferial del centro cívico, a pocos pasos del parque de los Pies Descalzos.",
+        "context": "",
+        "fieldNotes": ""
+      },
+      "en": {
+        "title": "Plaza Mayor Convention Center",
+        "history": "The timber-clad Caja de Madera marks the entrance to the civic district’s exhibition center beside Barefoot Park.",
+        "walk": "Use Alpujarra as your transit reference. Check your event’s pavilion, approach from the civic district and identify the Caja de Madera before heading to your gate.",
+        "manager": "Plaza Mayor Medellín runs the halls and publishes the fair calendar.",
+        "question": "What should I look for here?",
+        "answer": "The timber-clad Caja de Madera marks the entrance to the civic district’s exhibition center beside Barefoot Park.",
+        "context": "",
+        "fieldNotes": ""
+      },
+      "zh": {
+        "title": "大会展中心",
+        "history": "木饰面的「木盒子」标志着麦德林市政区会展场地的入口，旁边就是赤脚公园。",
+        "walk": "以 Alpujarra 站为公共交通参考点。先核对活动所在展馆，从市政区走到「木盒子」，再按指示找到对应入口。",
+        "manager": "会展中心运营方 Plaza Mayor Medellín 管理各展馆并发布展会日程。",
+        "question": "到这里主要看什么？",
+        "answer": "木饰面的「木盒子」标志着麦德林市政区会展场地的入口，旁边就是赤脚公园。",
+        "context": "",
+        "fieldNotes": ""
+      }
+    }
+  },
+  {
+    "slug": "parque-natural-cerro-el-volador",
+    "name": "Cerro El Volador",
+    "source": "https://www.medellin.travel/parque-natural-cerro-el-volador/",
+    "photoSource": "https://www.medellin.travel/wp-content/uploads/2021/07/0001_IMG_6779.jpg",
+    "visitSource": "https://www.medellin.travel/parque-natural-cerro-el-volador/",
+    "photo": "/city/parque-natural-cerro-el-volador.webp",
+    "locales": {
+      "es": {
+        "title": "Cerro El Volador",
+        "history": "El Volador ofrece una caminata de ladera con un mirador distinto al del Nutibara, hacia el norte del valle.",
+        "walk": "Usa Suramericana como referencia de transporte. Sigue el sendero ascendente señalizado, haz una pausa en un mirador y regresa por la misma ruta marcada.",
+        "manager": "La Secretaría de Medio Ambiente de Medellín participa en el manejo ambiental de este cerro tutelar.",
+        "question": "¿Qué vale la pena observar aquí?",
+        "answer": "El Volador ofrece una caminata de ladera con un mirador distinto al del Nutibara, hacia el norte del valle.",
+        "context": "",
+        "fieldNotes": ""
+      },
+      "en": {
+        "title": "El Volador Hill",
+        "history": "El Volador offers a hillside walk and a different view from Nutibara, looking north along the valley.",
+        "walk": "Use Suramericana as your transit reference. Follow the signed uphill path, pause at a viewpoint and return on the same marked route.",
+        "manager": "Medellín’s Environment Secretariat takes part in managing this protected urban hill.",
+        "question": "What should I look for here?",
+        "answer": "El Volador offers a hillside walk and a different view from Nutibara, looking north along the valley.",
+        "context": "",
+        "fieldNotes": ""
+      },
+      "zh": {
+        "title": "沃拉多尔山",
+        "history": "沃拉多尔山的坡地步道提供了不同于努蒂巴拉山的视角，可沿河谷向北远眺。",
+        "walk": "以 Suramericana 站为公共交通参考点。沿有标识的上山步道行走，在观景点停留，再按原路标识返回。",
+        "manager": "麦德林环境秘书处参与这座城市保护山丘的环境管理。",
+        "question": "到这里主要看什么？",
+        "answer": "沃拉多尔山的坡地步道提供了不同于努蒂巴拉山的视角，可沿河谷向北远眺。",
+        "context": "",
+        "fieldNotes": ""
+      }
+    }
+  },
+  {
+    "slug": "jardin-botanico",
+    "name": "Jardín Botánico Joaquín Antonio Uribe",
+    "source": "https://www.medellin.travel/jardin-botanico/",
+    "photoSource": "https://www.medellin.travel/wp-content/uploads/elementor/thumbs/Jardin_0000_14-ox1600b7unjj9vmc81d0he05xacxfsp9qmdfth9qu8.jpg",
+    "visitSource": "https://www.botanicomedellin.org/vivenos/llegar-es-facil/horarios-de-visita/",
+    "photo": "/city/jardin-botanico.webp",
+    "locales": {
+      "es": {
+        "title": "Jardín Botánico Joaquín Antonio Uribe",
+        "history": "La cubierta de madera del Orquideorama se eleva sobre los senderos del jardín, entre colecciones vivas y vegetación tropical.",
+        "walk": "Usa Universidad como referencia de transporte. Desde la entrada frente a Universidad toma los senderos del jardín y párate bajo el Orquideorama para ver cómo se unen sus módulos.",
+        "manager": "La Fundación Jardín Botánico de Medellín gestiona las colecciones y programa la visita al recinto.",
+        "question": "¿Qué vale la pena observar aquí?",
+        "answer": "La cubierta de madera del Orquideorama se eleva sobre los senderos del jardín, entre colecciones vivas y vegetación tropical.",
+        "context": "",
+        "fieldNotes": ""
+      },
+      "en": {
+        "title": "Medellín Botanical Garden",
+        "history": "The timber canopy of the Orquideorama rises above paths through living collections and tropical vegetation.",
+        "walk": "Use Universidad as your transit reference. Walk from the Universidad entrance to the garden paths, then stand beneath the Orquideorama to see how its modules meet.",
+        "manager": "The Medellín Botanical Garden foundation manages the living collections and visitor program.",
+        "question": "What should I look for here?",
+        "answer": "The timber canopy of the Orquideorama rises above paths through living collections and tropical vegetation.",
+        "context": "",
+        "fieldNotes": ""
+      },
+      "zh": {
+        "title": "麦德林植物园",
+        "history": "兰花馆的木质顶棚高悬在园路上方，四周是活体植物收藏和茂密的热带植被。",
+        "walk": "以 Universidad 站为公共交通参考点。从大学站对面的入口走上园路，再站到兰花馆顶棚下，看一个个结构单元如何拼接。",
+        "manager": "麦德林植物园基金会管理活体植物收藏并安排参观活动。",
+        "question": "到这里主要看什么？",
+        "answer": "兰花馆的木质顶棚高悬在园路上方，四周是活体植物收藏和茂密的热带植被。",
+        "context": "",
+        "fieldNotes": ""
+      }
+    }
+  },
+  {
+    "slug": "parque-de-los-deseos-y-casa-de-la-musica",
+    "name": "Parque de los Deseos",
+    "source": "https://www.medellin.travel/parque-de-los-deseos-y-casa-de-la-musica/",
+    "photoSource": "https://www.medellin.travel/wp-content/uploads/2020/11/50MF045_PARQUE-DE-LOS-DESEOS-1024x681.jpg",
+    "visitSource": "https://www.medellin.travel/parque-de-los-deseos-y-casa-de-la-musica/",
+    "photo": "/city/parque-de-los-deseos-y-casa-de-la-musica.webp",
+    "locales": {
+      "es": {
+        "title": "Parque de los Deseos",
+        "history": "La plaza abierta junto al Planetario funciona como punto de encuentro y sala al aire libre para proyecciones cuando hay programación.",
+        "walk": "Usa Universidad como referencia de transporte. Desde Universidad entra a la plaza, mira hacia el Planetario y ubica las gradas al aire libre.",
+        "manager": "Fundación EPM desarrolla programación cultural en el parque y la Casa de la Música.",
+        "question": "¿Qué vale la pena observar aquí?",
+        "answer": "La plaza abierta junto al Planetario funciona como punto de encuentro y sala al aire libre para proyecciones cuando hay programación.",
+        "context": "",
+        "fieldNotes": ""
+      },
+      "en": {
+        "title": "Park of Wishes",
+        "history": "The open plaza by the Planetarium doubles as a meeting place and an outdoor screening venue on event days.",
+        "walk": "Use Universidad as your transit reference. From Universidad station walk into the plaza, look back toward the Planetarium and find the outdoor viewing steps.",
+        "manager": "Fundación EPM runs cultural programming in the park and the Casa de la Música.",
+        "question": "What should I look for here?",
+        "answer": "The open plaza by the Planetarium doubles as a meeting place and an outdoor screening venue on event days.",
+        "context": "",
+        "fieldNotes": ""
+      },
+      "zh": {
+        "title": "愿望公园",
+        "history": "天文馆旁的开敞广场是附近的会合点，有活动时也会变成露天放映场。",
+        "walk": "以 Universidad 站为公共交通参考点。从大学站走进广场，回望天文馆，再找到露天观演台阶。",
+        "manager": "EPM 基金会在公园及音乐之家安排文化活动。",
+        "question": "到这里主要看什么？",
+        "answer": "天文馆旁的开敞广场是附近的会合点，有活动时也会变成露天放映场。",
+        "context": "",
+        "fieldNotes": ""
+      }
+    }
+  },
+  {
+    "slug": "parque-lleras",
+    "name": "Parque Lleras",
+    "source": "https://www.medellin.travel/parque-lleras/",
+    "photoSource": "https://www.medellin.travel/wp-content/uploads/2020/11/Lleras_0001_PPLL003.jpg",
+    "visitSource": "https://www.medellin.travel/parque-lleras/",
+    "photo": "/city/parque-lleras.webp",
+    "locales": {
+      "es": {
+        "title": "Parque Lleras",
+        "history": "La plaza y las calles de Provenza permiten ver el cambio de ritmo entre las terrazas de día y la actividad nocturna de El Poblado.",
+        "walk": "Usa Poblado como referencia de transporte. Usa la plaza como punto de encuentro y sigue cuesta arriba hacia Provenza para comparar sus calles y cafés.",
+        "manager": "La plaza es espacio público de Medellín y los restaurantes y bares atienden por separado.",
+        "question": "¿Qué vale la pena observar aquí?",
+        "answer": "La plaza y las calles de Provenza permiten ver el cambio de ritmo entre las terrazas de día y la actividad nocturna de El Poblado.",
+        "context": "",
+        "fieldNotes": ""
+      },
+      "en": {
+        "title": "Lleras Park",
+        "history": "The square and nearby Provenza streets show El Poblado’s shift from daytime terraces to nightlife.",
+        "walk": "Use Poblado as your transit reference. Use the square as your meeting point, then continue uphill toward Provenza if you want to compare its streets and cafés.",
+        "manager": "The square is a public space and the surrounding restaurants and bars operate independently.",
+        "question": "What should I look for here?",
+        "answer": "The square and nearby Provenza streets show El Poblado’s shift from daytime terraces to nightlife.",
+        "context": "",
+        "fieldNotes": ""
+      },
+      "zh": {
+        "title": "列拉斯公园",
+        "history": "从广场走到附近的普罗文萨街区，可以感受波夫拉多从白天露台到夜间餐饮的节奏变化。",
+        "walk": "以 Poblado 站为公共交通参考点。把广场当作会合点，再沿坡上行到普罗文萨，看两片街区的街景和咖啡馆。",
+        "manager": "广场是麦德林公共空间，周边的餐馆和酒吧各自营业。",
+        "question": "到这里主要看什么？",
+        "answer": "从广场走到附近的普罗文萨街区，可以感受波夫拉多从白天露台到夜间餐饮的节奏变化。",
+        "context": "",
+        "fieldNotes": ""
+      }
+    }
+  },
+  {
+    "slug": "palacio-nacional",
+    "name": "Palacio Nacional de Medellín",
+    "source": "https://www.medellin.travel/palacio-nacional/",
+    "photoSource": "https://www.medellin.travel/wp-content/uploads/elementor/thumbs/DSC08049-qu99nefey7pgf4sj7vhslbs2ms1cpnyeg668chy1j4.jpg",
+    "visitSource": "https://www.medellin.travel/palacio-nacional/",
+    "photo": "/city/palacio-nacional.webp",
+    "locales": {
+      "es": {
+        "title": "Palacio Nacional de Medellín",
+        "history": "El antiguo edificio judicial conserva arcos, escaleras y un patio interior dentro de un recinto comercial y cultural.",
+        "walk": "Usa San Antonio como referencia de transporte. Entra por Carabobo, mira el patio desde la planta baja y compara los arcos desde la galería superior si está abierta.",
+        "manager": "La administración del recinto coordina el acceso a las áreas comunes; cada local o galería tiene su propia atención.",
+        "question": "¿Qué vale la pena observar aquí?",
+        "answer": "El antiguo edificio judicial conserva arcos, escaleras y un patio interior dentro de un recinto comercial y cultural.",
+        "context": "",
+        "fieldNotes": ""
+      },
+      "en": {
+        "title": "National Palace of Medellín",
+        "history": "The former courthouse retains its arches, stairs and inner courtyard within a shopping and cultural venue.",
+        "walk": "Use San Antonio as your transit reference. Enter from Carabobo, look across the courtyard from ground level and compare the arches from the gallery above if it is open.",
+        "manager": "The building administration coordinates access to common areas; shops and galleries operate their own hours.",
+        "question": "What should I look for here?",
+        "answer": "The former courthouse retains its arches, stairs and inner courtyard within a shopping and cultural venue.",
+        "context": "",
+        "fieldNotes": ""
+      },
+      "zh": {
+        "title": "麦德林国家宫",
+        "history": "昔日的司法大楼现已成为商业与文化场所，原有的拱廊、楼梯和内庭依然可见。",
+        "walk": "以 San Antonio 站为公共交通参考点。从卡拉沃沃步行街进入，先从底层看内庭，楼上回廊开放时再上去比较拱廊的构造。",
+        "manager": "场馆管理方负责公共区域的出入，各商铺和画廊采用自己的营业时间。",
+        "question": "到这里主要看什么？",
+        "answer": "昔日的司法大楼现已成为商业与文化场所，原有的拱廊、楼梯和内庭依然可见。",
+        "context": "",
+        "fieldNotes": ""
+      }
+    }
+  },
+  {
+    "slug": "placita-de-florez",
+    "name": "Placita de Flórez",
+    "source": "https://www.centrodemedellin.co/ArticulosView.aspx?id=188&idArt=189",
+    "photoSource": "https://www.centrodemedellin.co/imagenes/galeria/Gal102Img1495.jpg",
+    "visitSource": "https://www.centrodemedellin.co/ArticulosView.aspx?id=188&idArt=189",
+    "photo": "/city/placita-de-florez.webp",
+    "locales": {
+      "es": {
+        "title": "Placita de Flórez",
+        "history": "En este mercado de Buenos Aires los puestos de flores y alimentos muestran un lado cotidiano de Medellín junto al tranvía.",
+        "walk": "Usa Pabellón del Agua como referencia de transporte. Llega desde Ayacucho, recorre un pasillo por vez y pide permiso antes de fotografiar un puesto.",
+        "manager": "La administración de la plaza gestiona las áreas comunes y cada comerciante atiende su puesto.",
+        "question": "¿Qué vale la pena observar aquí?",
+        "answer": "En este mercado de Buenos Aires los puestos de flores y alimentos muestran un lado cotidiano de Medellín junto al tranvía.",
+        "context": "",
+        "fieldNotes": ""
+      },
+      "en": {
+        "title": "Flórez Market",
+        "history": "Flower and food stalls give a glimpse of daily Medellín life in this market beside the tram in Buenos Aires.",
+        "walk": "Use Pabellón del Agua as your transit reference. Approach from Ayacucho, walk one aisle at a time to see the produce and ask before photographing a stall.",
+        "manager": "The market administration runs common areas and traders attend their own stalls.",
+        "question": "What should I look for here?",
+        "answer": "Flower and food stalls give a glimpse of daily Medellín life in this market beside the tram in Buenos Aires.",
+        "context": "",
+        "fieldNotes": ""
+      },
+      "zh": {
+        "title": "弗洛雷斯市场",
+        "history": "布宜诺斯艾利斯街区的有轨电车旁，市场里的鲜花与食品摊位呈现出麦德林日常生活的一面。",
+        "walk": "以 Pabellón del Agua 站为公共交通参考点。从阿亚库乔街走来，逐条逛市场通道，拍摄摊位前先征询摊主。",
+        "manager": "市场管理方维护公共区域，各摊铺由商户自行经营。",
+        "question": "到这里主要看什么？",
+        "answer": "布宜诺斯艾利斯街区的有轨电车旁，市场里的鲜花与食品摊位呈现出麦德林日常生活的一面。",
+        "context": "",
+        "fieldNotes": ""
+      }
+    }
+  },
+  {
+    "slug": "unidad-deportiva-atanasio-girardot",
+    "name": "Unidad Deportiva Atanasio Girardot",
+    "source": "https://www.medellin.travel/unidad-deportiva-atanasio-girardot/",
+    "photoSource": "https://www.medellin.travel/wp-content/uploads/elementor/thumbs/foto-1-qqteqmrylpaxj2sju0dwe5ezz2wokd6g4ezm5ndh64.png",
+    "visitSource": "https://www.medellin.travel/unidad-deportiva-atanasio-girardot/",
+    "photo": "/city/unidad-deportiva-atanasio-girardot.webp",
+    "locales": {
+      "es": {
+        "title": "Unidad Deportiva Atanasio Girardot",
+        "history": "El estadio es el punto de referencia de un complejo que también reúne canchas, piscinas y escenarios de entrenamiento en Laureles–Estadio.",
+        "walk": "Usa Estadio como referencia de transporte. Sal de la estación Estadio, recorre los pasos peatonales alrededor del estadio y localiza la puerta de tu escenario antes de hacer fila.",
+        "manager": "INDER Medellín gestiona la unidad deportiva y sus escenarios tienen condiciones de acceso propias.",
+        "question": "¿Qué vale la pena observar aquí?",
+        "answer": "El estadio es el punto de referencia de un complejo que también reúne canchas, piscinas y escenarios de entrenamiento en Laureles–Estadio.",
+        "context": "",
+        "fieldNotes": ""
+      },
+      "en": {
+        "title": "Atanasio Girardot Sports Complex",
+        "history": "The football stadium anchors a complex of courts, pools and training venues in Laureles–Estadio.",
+        "walk": "Use Estadio as your transit reference. Start outside Estadio station, follow the pedestrian routes around the stadium and identify your venue’s gate before joining any queue.",
+        "manager": "INDER Medellín manages the sports complex, whose venues have their own access arrangements.",
+        "question": "What should I look for here?",
+        "answer": "The football stadium anchors a complex of courts, pools and training venues in Laureles–Estadio.",
+        "context": "",
+        "fieldNotes": ""
+      },
+      "zh": {
+        "title": "阿塔纳西奥·希拉尔多特体育园区",
+        "history": "足球场是劳雷莱斯—体育场街区这座体育园区的地标，周边还有球场、泳池和训练场馆。",
+        "walk": "以 Estadio 站为公共交通参考点。从体育场站出来，沿球场外围的步行通道走，排队前先找到你要去的场馆入口。",
+        "manager": "麦德林体育与休闲机构 INDER 管理园区，各场馆采用自己的入场安排。",
+        "question": "到这里主要看什么？",
+        "answer": "足球场是劳雷莱斯—体育场街区这座体育园区的地标，周边还有球场、泳池和训练场馆。",
+        "context": "",
+        "fieldNotes": ""
+      }
+    }
+  },
+  {
+    "slug": "mercado-del-rio",
+    "name": "Mercado del Río",
+    "source": "https://www.medellin.travel/mercado-del-rio/",
+    "photoSource": "https://www.medellin.travel/wp-content/uploads/2022/06/Side-1024x1024.jpg",
+    "visitSource": "https://www.medellin.travel/mercado-del-rio/",
+    "photo": "/city/mercado-del-rio.webp",
+    "locales": {
+      "es": {
+        "title": "Mercado del Río",
+        "history": "En Ciudad del Río, la nave del mercado reúne cocinas y mesas en un solo espacio, cerca de las antiguas instalaciones industriales del sector.",
+        "walk": "Usa Industriales como referencia de transporte. Desde Industriales camina hacia Ciudad del Río, recorre las cocinas y elige mesa después de ver dónde se sirve tu pedido.",
+        "manager": "La administración del Mercado del Río coordina el recinto; cada cocina determina su menú y precio.",
+        "question": "¿Qué vale la pena observar aquí?",
+        "answer": "En Ciudad del Río, la nave del mercado reúne cocinas y mesas en un solo espacio, cerca de las antiguas instalaciones industriales del sector.",
+        "context": "",
+        "fieldNotes": ""
+      },
+      "en": {
+        "title": "Mercado del Río Food Hall",
+        "history": "In Ciudad del Río, a warehouse-style food hall brings kitchens and tables together near the district’s former industrial buildings.",
+        "walk": "Use Industriales as your transit reference. Walk from Industriales toward Ciudad del Río, make a circuit to compare the kitchens and choose a table after checking where your food is served.",
+        "manager": "The Mercado del Río management runs the hall, and each kitchen sets its menu and prices.",
+        "question": "What should I look for here?",
+        "answer": "In Ciudad del Río, a warehouse-style food hall brings kitchens and tables together near the district’s former industrial buildings.",
+        "context": "",
+        "fieldNotes": ""
+      },
+      "zh": {
+        "title": "河畔美食市场",
+        "history": "在河畔城区，这座仓库式美食市场将厨房和餐桌集中在同一处，附近仍可看到街区旧工业建筑的痕迹。",
+        "walk": "以 Industriales 站为公共交通参考点。从工业站走向河畔城区，先绕一圈比较各家餐饮，再按取餐位置选座。",
+        "manager": "河畔美食市场的管理方运营公共场地，各餐饮档口自行制定菜单和价格。",
+        "question": "到这里主要看什么？",
+        "answer": "在河畔城区，这座仓库式美食市场将厨房和餐桌集中在同一处，附近仍可看到街区旧工业建筑的痕迹。",
+        "context": "",
+        "fieldNotes": ""
+      }
+    }
+  },
+  {
+    "slug": "avenida-ayacucho",
+    "name": "Galería Urbana de Ayacucho",
+    "source": "https://www.medellin.travel/avenida-ayacucho/",
+    "photoSource": "https://www.medellin.travel/wp-content/uploads/2022/06/Ayacucho3.jpg",
+    "visitSource": "https://www.medellin.travel/avenida-ayacucho/",
+    "photo": "/city/avenida-ayacucho.webp",
+    "locales": {
+      "es": {
+        "title": "Galería Urbana de Ayacucho",
+        "history": "Los murales del corredor del tranvía llevan oficios y escenas de la vida paisa a las fachadas de Buenos Aires.",
+        "walk": "Usa Buenos Aires como referencia de transporte. Bájate en Buenos Aires y sigue las aceras de Ayacucho para mirar los murales desde el lado opuesto de cada edificio.",
+        "manager": "El Metro de Medellín opera el tranvía; los murales se contemplan desde el espacio público.",
+        "question": "¿Qué vale la pena observar aquí?",
+        "answer": "Los murales del corredor del tranvía llevan oficios y escenas de la vida paisa a las fachadas de Buenos Aires.",
+        "context": "",
+        "fieldNotes": ""
+      },
+      "en": {
+        "title": "Ayacucho Urban Gallery",
+        "history": "Murals along the tram corridor bring trades and scenes from Paisa life to the façades of Buenos Aires.",
+        "walk": "Use Buenos Aires as your transit reference. Get off at Buenos Aires and follow the sidewalks along Ayacucho to see the murals from the opposite side of each building.",
+        "manager": "Metro de Medellín operates the tram, and you can view the murals from public sidewalks.",
+        "question": "What should I look for here?",
+        "answer": "Murals along the tram corridor bring trades and scenes from Paisa life to the façades of Buenos Aires.",
+        "context": "",
+        "fieldNotes": ""
+      },
+      "zh": {
+        "title": "阿亚库乔街头艺术走廊",
+        "history": "沿有轨电车走廊，壁画把安蒂奥基亚的传统行当与日常生活画在布宜诺斯艾利斯街区的外墙上。",
+        "walk": "以 Buenos Aires 站为公共交通参考点。在布宜诺斯艾利斯站下车，沿阿亚库乔街人行道走，留出距离才能看清整幅壁画。",
+        "manager": "麦德林地铁公司运营有轨电车，壁画可以从公共人行道观看。",
+        "question": "到这里主要看什么？",
+        "answer": "沿有轨电车走廊，壁画把安蒂奥基亚的传统行当与日常生活画在布宜诺斯艾利斯街区的外墙上。",
+        "context": "",
+        "fieldNotes": ""
+      }
+    }
+  },
+  {
+    "slug": "parque-arvi",
+    "name": "Parque Arví",
+    "source": "https://www.medellin.travel/parque-arvi/",
+    "photoSource": "https://www.medellin.travel/wp-content/uploads/elementor/thumbs/Arvi_0000_Medellin-Bureau-Visit-Medellin-20200813-FRT_9851-oyfcgm4wrqa07a4qh8mlb4y0d2x544n2k4xmnnbhfk.jpg",
+    "visitSource": "https://www.medellin.travel/parque-arvi/",
+    "photo": "/city/parque-arvi.webp",
+    "locales": {
+      "es": {
+        "title": "Parque Arví",
+        "history": "El paisaje cambia del valle urbano a bosque de montaña al llegar a El Tambo desde el Metrocable.",
+        "walk": "Usa Arví como referencia de transporte. En El Tambo visita el punto de información, elige una ruta señalizada y reserva tiempo para volver al cable.",
+        "manager": "La Corporación Parque Arví organiza servicios de visita y el Metro de Medellín opera el cable.",
+        "question": "¿Qué vale la pena observar aquí?",
+        "answer": "El paisaje cambia del valle urbano a bosque de montaña al llegar a El Tambo desde el Metrocable.",
+        "context": "",
+        "fieldNotes": ""
+      },
+      "en": {
+        "title": "Arví Park",
+        "history": "The landscape shifts from an urban valley to mountain woodland as the Metrocable reaches El Tambo.",
+        "walk": "Use Arví as your transit reference. At El Tambo visit the information point, choose a marked route and allow time to return to the cable station.",
+        "manager": "Corporación Parque Arví organizes visitor services and Metro de Medellín operates the cable line.",
+        "question": "What should I look for here?",
+        "answer": "The landscape shifts from an urban valley to mountain woodland as the Metrocable reaches El Tambo.",
+        "context": "",
+        "fieldNotes": ""
+      },
+      "zh": {
+        "title": "阿尔维生态公园",
+        "history": "缆车进入埃尔坦博时，窗外景色从城市河谷换成山地林木。",
+        "walk": "以 Arví 站为公共交通参考点。抵达埃尔坦博后先去咨询点，选择一条有标识的路线，预留回缆车站的时间。",
+        "manager": "阿尔维公园机构组织游览服务，麦德林地铁公司运营缆车。",
+        "question": "到这里主要看什么？",
+        "answer": "缆车进入埃尔坦博时，窗外景色从城市河谷换成山地林木。",
+        "context": "",
+        "fieldNotes": ""
+      }
+    }
+  },
+  {
+    "slug": "planetario",
+    "name": "Planetario de Medellín Jesús Emilio Ramírez",
+    "source": "https://www.medellin.travel/planetario/",
+    "photoSource": "https://www.medellin.travel/wp-content/uploads/2021/06/0005_Planetario-MEd.jpg",
+    "visitSource": "https://www.planetariomedellin.org/",
+    "photo": "/city/planetario.webp",
+    "locales": {
+      "es": {
+        "title": "Planetario de Medellín Jesús Emilio Ramírez",
+        "history": "El domo digital lleva la visita del cielo nocturno a las ciencias de la Tierra, junto a una sala pensada para la primera infancia.",
+        "walk": "Usa Universidad como referencia de transporte. Revisa la cartelera antes de salir, entra desde la plaza y deja tiempo para las exposiciones alrededor de la función.",
+        "manager": "Parque Explora opera el Planetario y programa las funciones del domo.",
+        "question": "¿Qué vale la pena observar aquí?",
+        "answer": "El domo digital lleva la visita del cielo nocturno a las ciencias de la Tierra, junto a una sala pensada para la primera infancia.",
+        "context": "",
+        "fieldNotes": ""
+      },
+      "en": {
+        "title": "Medellín Planetarium",
+        "history": "The digital dome links the night sky with Earth science, alongside a room designed for young children.",
+        "walk": "Use Universidad as your transit reference. Check the screening schedule before heading over, enter from the plaza and leave time for the exhibits around your dome session.",
+        "manager": "Parque Explora operates the Planetarium and schedules its dome screenings.",
+        "question": "What should I look for here?",
+        "answer": "The digital dome links the night sky with Earth science, alongside a room designed for young children.",
+        "context": "",
+        "fieldNotes": ""
+      },
+      "zh": {
+        "title": "麦德林天文馆",
+        "history": "数字穹幕把夜空观测与地球科学连在一起，馆内还设有面向幼龄儿童的展厅。",
+        "walk": "以 Universidad 站为公共交通参考点。出发前查穹幕场次，从广场侧入馆，并在放映前后留时间看展。",
+        "manager": "探索公园运营这座天文馆，并安排穹幕放映。",
+        "question": "到这里主要看什么？",
+        "answer": "数字穹幕把夜空观测与地球科学连在一起，馆内还设有面向幼龄儿童的展厅。",
+        "context": "",
+        "fieldNotes": ""
+      }
+    }
+  },
+  {
+    "slug": "parque-de-la-conservacion",
+    "name": "Parque de la Conservación",
+    "source": "https://www.medellin.travel/parque-de-la-conservacion/",
+    "photoSource": "https://www.medellin.travel/wp-content/uploads/2021/06/0008_Parque-de-la-conservación-Zoológico-Santa-Fe.jpg",
+    "visitSource": "https://www.medellin.travel/parque-de-la-conservacion/",
+    "photo": "/city/parque-de-la-conservacion.webp",
+    "locales": {
+      "es": {
+        "title": "Parque de la Conservación",
+        "history": "El antiguo zoológico Santa Fe se ha orientado a la conservación y el cuidado de fauna silvestre, con recorridos entre recintos y zonas verdes.",
+        "walk": "Usa Industriales como referencia de transporte. Entra por la avenida Guayabal, usa el plano para elegir un circuito y detente en los paneles de conservación antes de volver a la salida.",
+        "manager": "La Sociedad de Mejoras Públicas de Medellín es titular del parque; su equipo técnico atiende la fauna.",
+        "question": "¿Qué vale la pena observar aquí?",
+        "answer": "El antiguo zoológico Santa Fe se ha orientado a la conservación y el cuidado de fauna silvestre, con recorridos entre recintos y zonas verdes.",
+        "context": "",
+        "fieldNotes": ""
+      },
+      "en": {
+        "title": "Medellín Conservation Park",
+        "history": "The former Santa Fe Zoo now focuses on conservation and wildlife care, with paths between animal habitats and green spaces.",
+        "walk": "Use Industriales as your transit reference. Enter from Avenida Guayabal, use the park map to choose a loop and pause at the conservation panels before returning to the exit.",
+        "manager": "The park belongs to the Sociedad de Mejoras Públicas de Medellín, whose specialists care for the animals.",
+        "question": "What should I look for here?",
+        "answer": "The former Santa Fe Zoo now focuses on conservation and wildlife care, with paths between animal habitats and green spaces.",
+        "context": "",
+        "fieldNotes": ""
+      },
+      "zh": {
+        "title": "麦德林野生动物保护园",
+        "history": "昔日的圣菲动物园转向野生动物保育与照护，园路穿行于动物栖息区和绿地之间。",
+        "walk": "以 Industriales 站为公共交通参考点。从瓜亚瓦尔大道进园，按园区图选一条环线，返回出口前留时间阅读保育说明牌。",
+        "manager": "保护园隶属麦德林市公共改善协会，由专业团队负责动物照护。",
+        "question": "到这里主要看什么？",
+        "answer": "昔日的圣菲动物园转向野生动物保育与照护，园路穿行于动物栖息区和绿地之间。",
+        "context": "",
+        "fieldNotes": ""
+      }
+    }
+  },
+  {
+    "slug": "moravia",
+    "name": "Barrio Moravia",
+    "source": "https://www.medellin.travel/moravia/",
+    "photoSource": "https://www.medellin.travel/wp-content/uploads/elementor/thumbs/Moravia_0000_6-ox14ylcht2bn4nyvpd4mqbwmo4ry1j5wxfimuvaeps.jpg",
+    "visitSource": "https://www.medellin.travel/moravia/",
+    "photo": "/city/moravia.webp",
+    "locales": {
+      "es": {
+        "title": "Barrio Moravia",
+        "history": "Las iniciativas vecinales de arte y jardinería aportan contexto a la transformación de una ladera que albergó el antiguo botadero municipal.",
+        "walk": "Usa Universidad como referencia de transporte. Empieza en el centro cultural, pregunta por los recorridos comunitarios y sigue el punto de encuentro del guía hacia el barrio.",
+        "manager": "El Centro de Desarrollo Cultural articula actividades de barrio; los recorridos comunitarios se coordinan con sus anfitriones.",
+        "question": "¿Qué vale la pena observar aquí?",
+        "answer": "Las iniciativas vecinales de arte y jardinería aportan contexto a la transformación de una ladera que albergó el antiguo botadero municipal.",
+        "context": "",
+        "fieldNotes": ""
+      },
+      "en": {
+        "title": "Moravia Neighborhood",
+        "history": "Community art and gardening projects tell the story of a hillside once used as the city dump.",
+        "walk": "Use Universidad as your transit reference. Begin at the cultural center, ask about local walks and follow the guide’s meeting point into the neighborhood.",
+        "manager": "The Cultural Development Center coordinates neighborhood activities, and community walks are arranged with local hosts.",
+        "question": "What should I look for here?",
+        "answer": "Community art and gardening projects tell the story of a hillside once used as the city dump.",
+        "context": "",
+        "fieldNotes": ""
+      },
+      "zh": {
+        "title": "莫拉维亚社区",
+        "history": "社区艺术与园艺项目讲述了这片曾作城市垃圾堆场的山坡如何转变。",
+        "walk": "以 Universidad 站为公共交通参考点。先到文化发展中心询问社区导览，再按导览人员给出的会合点进入社区。",
+        "manager": "文化发展中心协调社区活动，社区游览由当地接待者具体安排。",
+        "question": "到这里主要看什么？",
+        "answer": "社区艺术与园艺项目讲述了这片曾作城市垃圾堆场的山坡如何转变。",
+        "context": "",
+        "fieldNotes": ""
+      }
+    }
+  },
+  {
+    "slug": "fundacion-aburra",
+    "name": "Fundación Aburrá",
+    "source": "https://www.medellin.travel/fundacion-aburra/",
+    "photoSource": "https://www.medellin.travel/wp-content/uploads/2022/08/Portada.jpeg",
+    "visitSource": "https://www.medellin.travel/fundacion-aburra/",
+    "photo": "/city/fundacion-aburra.webp",
+    "locales": {
+      "es": {
+        "title": "Fundación Aburrá",
+        "history": "La colección reúne piezas prehispánicas e imaginería religiosa para acercarse a dos tradiciones materiales de Antioquia.",
+        "walk": "Usa Estadio como referencia de transporte. Desde Estadio ve hacia Florida Nueva, localiza la puerta sobre la calle 44A y empieza comparando las fichas de las piezas prehispánicas.",
+        "manager": "La Fundación Aburrá custodia la colección y realiza actividades de divulgación.",
+        "question": "¿Qué vale la pena observar aquí?",
+        "answer": "La colección reúne piezas prehispánicas e imaginería religiosa para acercarse a dos tradiciones materiales de Antioquia.",
+        "context": "",
+        "fieldNotes": ""
+      },
+      "en": {
+        "title": "Aburrá Foundation Museum",
+        "history": "The collection brings together pre-Columbian objects and religious imagery from two different material traditions in Antioquia.",
+        "walk": "Use Estadio as your transit reference. From Estadio head toward Florida Nueva, locate the door on Calle 44A and begin by comparing the labels on the pre-Columbian pieces.",
+        "manager": "The Aburrá Foundation looks after the collection and runs outreach activities.",
+        "question": "What should I look for here?",
+        "answer": "The collection brings together pre-Columbian objects and religious imagery from two different material traditions in Antioquia.",
+        "context": "",
+        "fieldNotes": ""
+      },
+      "zh": {
+        "title": "阿武拉基金会博物馆",
+        "history": "馆藏把哥伦布到达美洲前的器物与宗教造像放在同一处，呈现安蒂奥基亚的两类物质文化。",
+        "walk": "以 Estadio 站为公共交通参考点。从体育场站走到新佛罗里达社区，在第 44A 街找到入口，入馆后先对照阅读前哥伦布时期展品的说明。",
+        "manager": "阿武拉基金会保管馆藏并组织文化推广活动。",
+        "question": "到这里主要看什么？",
+        "answer": "馆藏把哥伦布到达美洲前的器物与宗教造像放在同一处，呈现安蒂奥基亚的两类物质文化。",
+        "context": "",
+        "fieldNotes": ""
+      }
+    }
+  },
+  {
+    "slug": "museo-etnografico-madre-laura",
+    "name": "Museo Etnográfico Madre Laura",
+    "source": "https://www.medellin.travel/museo-etnografico-madre-laura/",
+    "photoSource": "https://www.medellin.travel/wp-content/uploads/2022/08/ME-Madre-Laura-side.jpeg",
+    "visitSource": "https://www.medellin.travel/museo-etnografico-madre-laura/",
+    "photo": "/city/museo-etnografico-madre-laura.webp",
+    "locales": {
+      "es": {
+        "title": "Museo Etnográfico Madre Laura",
+        "history": "Las salas organizan la colección por indumentaria, tejidos, cerámica, cestería y usos cotidianos como la pesca.",
+        "walk": "Usa San Javier como referencia de transporte. Desde San Javier continúa hasta Belencito, ubica la entrada del museo y compara los objetos tejidos con la cerámica de las salas.",
+        "manager": "La Congregación de las Misioneras de la Madre Laura conserva y exhibe la colección.",
+        "question": "¿Qué vale la pena observar aquí?",
+        "answer": "Las salas organizan la colección por indumentaria, tejidos, cerámica, cestería y usos cotidianos como la pesca.",
+        "context": "",
+        "fieldNotes": ""
+      },
+      "en": {
+        "title": "Madre Laura Ethnographic Museum",
+        "history": "The galleries organize their collection around dress, textiles, pottery, basketry and everyday activities such as fishing.",
+        "walk": "Use San Javier as your transit reference. From San Javier continue to Belencito, find the museum entrance and compare woven objects with the ceramic pieces in the galleries.",
+        "manager": "The Missionaries of Mother Laura preserve and exhibit the collection.",
+        "question": "What should I look for here?",
+        "answer": "The galleries organize their collection around dress, textiles, pottery, basketry and everyday activities such as fishing.",
+        "context": "",
+        "fieldNotes": ""
+      },
+      "zh": {
+        "title": "劳拉修女民族志博物馆",
+        "history": "展厅围绕服装、织物、陶器、编篮和捕鱼等日常活动组织藏品。",
+        "walk": "以 San Javier 站为公共交通参考点。从圣哈维尔站前往贝伦锡托，找到博物馆入口后，对照观看各展厅的编织器物与陶器。",
+        "manager": "劳拉修女传教会负责保存并展出馆藏。",
+        "question": "到这里主要看什么？",
+        "answer": "展厅围绕服装、织物、陶器、编篮和捕鱼等日常活动组织藏品。",
+        "context": "",
+        "fieldNotes": ""
+      }
+    }
+  },
+  {
+    "slug": "la-pascasia",
+    "name": "La Pascasia",
+    "source": "https://www.medellin.travel/la-pascasia/",
+    "photoSource": "https://www.medellin.travel/wp-content/uploads/2021/06/0012_La-Pascasia.jpg",
+    "visitSource": "https://www.medellin.travel/la-pascasia/",
+    "photo": "/city/la-pascasia.webp",
+    "locales": {
+      "es": {
+        "title": "La Pascasia",
+        "history": "La galería, la librería y el auditorio aprovechan distintas habitaciones de una casa de finales del siglo XIX.",
+        "walk": "Usa San Antonio como referencia de transporte. Entra desde la calle 47, haz una pausa en el patio central y sigue al auditorio si vas a un concierto.",
+        "manager": "Música Corriente desarrolla la programación cultural de La Pascasia.",
+        "question": "¿Qué vale la pena observar aquí?",
+        "answer": "La galería, la librería y el auditorio aprovechan distintas habitaciones de una casa de finales del siglo XIX.",
+        "context": "",
+        "fieldNotes": ""
+      },
+      "en": {
+        "title": "La Pascasia Cultural House",
+        "history": "A gallery, bookshop and auditorium occupy different parts of a late nineteenth-century house.",
+        "walk": "Use San Antonio as your transit reference. Enter from Calle 47, pause in the central patio and continue to the auditorium if you are attending a concert.",
+        "manager": "Música Corriente runs La Pascasia’s cultural program.",
+        "question": "What should I look for here?",
+        "answer": "A gallery, bookshop and auditorium occupy different parts of a late nineteenth-century house.",
+        "context": "",
+        "fieldNotes": ""
+      },
+      "zh": {
+        "title": "拉帕斯卡西亚文化馆",
+        "history": "画廊、书店和演出厅各占一处空间，串起这座十九世纪末的老宅。",
+        "walk": "以 San Antonio 站为公共交通参考点。从第 47 街进门，在中庭停留片刻，再按场次前往演出厅。",
+        "manager": "Música Corriente 负责拉帕斯卡西亚文化馆的活动安排。",
+        "question": "到这里主要看什么？",
+        "answer": "画廊、书店和演出厅各占一处空间，串起这座十九世纪末的老宅。",
+        "context": "",
+        "fieldNotes": ""
+      }
+    }
+  },
+  {
+    "slug": "parque-biblioteca-belen",
+    "name": "Parque Biblioteca Belén",
+    "source": "https://bibliotecasmedellin.gov.co/parque-biblioteca-belen",
+    "photoSource": "https://bibliotecasmedellin.gov.co/wp-content/uploads/2024/02/Portada-1.jpg",
+    "visitSource": "https://bibliotecasmedellin.gov.co/parque-biblioteca-belen",
+    "photo": "/city/parque-biblioteca-belen.webp",
+    "locales": {
+      "es": {
+        "title": "Parque Biblioteca Belén",
+        "history": "El patio de agua ordena la visita a este conjunto de biblioteca y espacios comunitarios, construido en el terreno de una antigua sede policial.",
+        "walk": "Usa Belén como referencia de transporte. Entra por la carrera 76, mira el patio desde la galería cubierta y sigue a las salas de lectura en horario de servicio.",
+        "manager": "La Alcaldía de Medellín desarrolló el proyecto con Comfenalco Antioquia; la biblioteca integra el sistema público de la ciudad.",
+        "question": "¿Qué vale la pena observar aquí?",
+        "answer": "El patio de agua ordena la visita a este conjunto de biblioteca y espacios comunitarios, construido en el terreno de una antigua sede policial.",
+        "context": "",
+        "fieldNotes": ""
+      },
+      "en": {
+        "title": "Belén Library Park",
+        "history": "A water courtyard anchors this library and community complex, built on the site of a former police facility.",
+        "walk": "Use Belén as your transit reference. Enter from Carrera 76, see the courtyard from the covered walk and continue to the reading rooms during library hours.",
+        "manager": "Medellín developed the project with Comfenalco Antioquia, and the library is part of the city’s public library system.",
+        "question": "What should I look for here?",
+        "answer": "A water courtyard anchors this library and community complex, built on the site of a former police facility.",
+        "context": "",
+        "fieldNotes": ""
+      },
+      "zh": {
+        "title": "贝伦图书公园",
+        "history": "贝伦图书公园坐落在原警务设施旧址，水庭院将图书馆与社区活动空间串在一起。",
+        "walk": "以 Belén 站为公共交通参考点。从第 76 大道进入，在有顶回廊看水庭院，图书馆开放时再到阅览室。",
+        "manager": "麦德林市政府与 Comfenalco Antioquia 合作建设，图书馆属于市公共图书馆系统。",
+        "question": "到这里主要看什么？",
+        "answer": "贝伦图书公园坐落在原警务设施旧址，水庭院将图书馆与社区活动空间串在一起。",
+        "context": "",
+        "fieldNotes": ""
+      }
+    }
+  },
+  {
+    "slug": "parque-de-bolivar",
+    "name": "Parque de Bolívar",
+    "source": "https://www.app.gov.co/proyecto/parque-bolivar/",
+    "photoSource": "https://www.app.gov.co/wp-content/uploads/2026/02/IMG_1443.jpg",
+    "visitSource": "https://www.app.gov.co/proyecto/parque-bolivar/",
+    "photo": "/city/parque-de-bolivar.webp",
+    "locales": {
+      "es": {
+        "title": "Parque de Bolívar",
+        "history": "Los senderos bajo los árboles desembocan en la perspectiva de la catedral, y la feria San Alejo da otro uso a la plaza cuando se celebra.",
+        "walk": "Usa Prado como referencia de transporte. Llega desde Prado, cruza la plaza arbolada y mira hacia atrás desde el lado de la catedral para ver el conjunto.",
+        "manager": "La Alcaldía de Medellín intervino el espacio público patrimonial y la Agencia APP documenta su renovación.",
+        "question": "¿Qué vale la pena observar aquí?",
+        "answer": "Los senderos bajo los árboles desembocan en la perspectiva de la catedral, y la feria San Alejo da otro uso a la plaza cuando se celebra.",
+        "context": "",
+        "fieldNotes": ""
+      },
+      "en": {
+        "title": "Bolívar Park",
+        "history": "Tree-lined paths open onto a view of the cathedral, while the San Alejo craft fair gives the plaza a different rhythm on market days.",
+        "walk": "Use Prado as your transit reference. Walk in from Prado, cross the tree-lined square and look back from the cathedral side to see the layout as a whole.",
+        "manager": "Medellín’s city government renewed the heritage public space, with the project documented by Agencia APP.",
+        "question": "What should I look for here?",
+        "answer": "Tree-lined paths open onto a view of the cathedral, while the San Alejo craft fair gives the plaza a different rhythm on market days.",
+        "context": "",
+        "fieldNotes": ""
+      },
+      "zh": {
+        "title": "玻利瓦尔公园",
+        "history": "树荫步道尽头就是主教座堂，圣阿莱霍手工市集举办时，广场又会呈现另一种节奏。",
+        "walk": "以 Prado 站为公共交通参考点。从普拉多站走来，穿过树木成荫的广场，在主教座堂一侧回望整体布局。",
+        "manager": "麦德林市政府整修了这处历史公共空间，Agencia APP 记录了更新工程。",
+        "question": "到这里主要看什么？",
+        "answer": "树荫步道尽头就是主教座堂，圣阿莱霍手工市集举办时，广场又会呈现另一种节奏。",
+        "context": "",
+        "fieldNotes": ""
+      }
+    }
+  },
+  {
+    "slug": "uva-de-la-imaginacion",
+    "name": "UVA de la Imaginación",
+    "source": "https://comisionfilmicacolombia.com/locacion/uva-de-la-imaginacion/",
+    "photoSource": "https://comisionfilmicacolombia.com/wp-content/uploads/2022/06/70441-2.jpg",
+    "visitSource": "https://comisionfilmicacolombia.com/locacion/uva-de-la-imaginacion/",
+    "photo": "/city/uva-de-la-imaginacion.webp",
+    "locales": {
+      "es": {
+        "title": "UVA de la Imaginación",
+        "history": "Los antiguos depósitos de agua permanecen como parte visible de un espacio vecinal con terrazas y circulaciones abiertas.",
+        "walk": "Usa Pabellón del Agua como referencia de transporte. Usa la dirección en Villa Hermosa para llegar en vehículo, accede por la entrada pública y compara los antiguos tanques con las terrazas nuevas.",
+        "manager": "La Fundación EPM creó las UVA para actividades culturales y comunitarias en torno a antiguas infraestructuras de agua.",
+        "question": "¿Qué vale la pena observar aquí?",
+        "answer": "Los antiguos depósitos de agua permanecen como parte visible de un espacio vecinal con terrazas y circulaciones abiertas.",
+        "context": "",
+        "fieldNotes": ""
+      },
+      "en": {
+        "title": "UVA de la Imaginación Community Park",
+        "history": "Former water tanks remain visible within a neighborhood space of terraces and open walkways.",
+        "walk": "Use Pabellón del Agua as your transit reference. Use the address in Villa Hermosa to arrange a ride, enter by the public access and compare the old tanks with the new terraces.",
+        "manager": "Fundación EPM created the UVA sites for cultural and community activities around former water infrastructure.",
+        "question": "What should I look for here?",
+        "answer": "Former water tanks remain visible within a neighborhood space of terraces and open walkways.",
+        "context": "",
+        "fieldNotes": ""
+      },
+      "zh": {
+        "title": "想象力社区公园",
+        "history": "旧水库依然可见，周边改造成带有露台和开放步道的社区活动空间。",
+        "walk": "以 Pabellón del Agua 站为公共交通参考点。按比亚埃尔莫萨区的地图位置乘车到达，从公共入口进园，对照看旧水库和新露台。",
+        "manager": "EPM 基金会以旧供水设施为基础创设 UVA 社区空间，开展文化和社区活动。",
+        "question": "到这里主要看什么？",
+        "answer": "旧水库依然可见，周边改造成带有露台和开放步道的社区活动空间。",
+        "context": "",
+        "fieldNotes": ""
+      }
+    }
+  },
+  {
+    "slug": "parque-berrio",
+    "name": "Parque de Berrío",
+    "source": "https://www.elcolombiano.com/generacion/criticos/lo-local-es-ancho-y-ajeno-JG25236924",
+    "photoSource": "https://estaticos.elcolombiano.com/binrepository/843x562/0c0/0d0/none/11101/QACF/gparque-berrio-12-jpg_45837858_20240816171115.jpg",
+    "visitSource": "https://www.medellin.gov.co/es/sala-de-prensa/noticias/en-este-lugar-nacio-la-ciudad-y-hoy-lo-dejamos-totalmente-nuevo-el-alcalde-federico-gutierrez-entrego-el-parque-berrio-renovado-para-el-disfrute-de-la-gente/",
+    "photo": "/city/parque-berrio.webp",
+    "locales": {
+      "es": {
+        "title": "Parque de Berrío",
+        "history": "La plaza ocupa el corazón histórico de Medellín entre la iglesia de la Candelaria y el corredor elevado del metro.",
+        "walk": "Usa Parque Berrío como referencia de transporte. Sal hacia la plaza, ubica el monumento a Berrío y mira hacia la iglesia antes de continuar por Carabobo hacia el norte.",
+        "manager": "La Alcaldía de Medellín es responsable de la renovación del espacio público de la plaza.",
+        "question": "¿Qué vale la pena observar aquí?",
+        "answer": "La plaza ocupa el corazón histórico de Medellín entre la iglesia de la Candelaria y el corredor elevado del metro.",
+        "context": "",
+        "fieldNotes": ""
+      },
+      "en": {
+        "title": "Berrío Park",
+        "history": "The square occupies Medellín’s historic center between La Candelaria church and the elevated metro line.",
+        "walk": "Use Parque Berrío as your transit reference. Exit to the square, find the Berrío monument and look across toward the church before following Carabobo north.",
+        "manager": "Medellín’s city government led the renewal of the square’s public space.",
+        "question": "What should I look for here?",
+        "answer": "The square occupies Medellín’s historic center between La Candelaria church and the elevated metro line.",
+        "context": "",
+        "fieldNotes": ""
+      },
+      "zh": {
+        "title": "贝里奥公园",
+        "history": "广场位于麦德林历史中心，夹在坎德拉里亚教堂与高架地铁之间。",
+        "walk": "以 Parque Berrío 站为公共交通参考点。出站走进广场，找到贝里奥纪念像，望向教堂，再沿卡拉沃沃街往北。",
+        "manager": "麦德林市政府负责广场公共空间的更新工程。",
+        "question": "到这里主要看什么？",
+        "answer": "广场位于麦德林历史中心，夹在坎德拉里亚教堂与高架地铁之间。",
+        "context": "",
+        "fieldNotes": ""
+      }
+    }
+  },
+  {
+    "slug": "parque-san-antonio",
+    "name": "Parque San Antonio",
+    "source": "https://www.banrepcultural.org/bogota/museo-botero/linea-tiempo/",
+    "photoSource": "https://www.banrepcultural.org/bogota/museo-botero/linea-tiempo/obras/fullscreen/50.jpg",
+    "visitSource": "https://www.medellin.travel/wp-content/uploads/2025/02/Viveelcentro.pdf",
+    "photo": "/city/parque-san-antonio.webp",
+    "locales": {
+      "es": {
+        "title": "Parque San Antonio",
+        "history": "Las dos aves de Botero, una dañada y otra colocada después, hacen de la plaza un lugar de memoria además de un espacio escultórico.",
+        "walk": "Usa San Antonio como referencia de transporte. Acércate por los cruces señalizados de San Juan, busca las dos aves juntas y lee el memorial antes de continuar por la plaza.",
+        "manager": "El Distrito de Medellín gestiona el espacio público; el templo y los equipamientos vecinos funcionan por separado.",
+        "question": "¿Qué vale la pena observar aquí?",
+        "answer": "Las dos aves de Botero, una dañada y otra colocada después, hacen de la plaza un lugar de memoria además de un espacio escultórico.",
+        "context": "",
+        "fieldNotes": ""
+      },
+      "en": {
+        "title": "San Antonio Park",
+        "history": "Botero’s two birds, one damaged and one installed later, make this square a place of remembrance as well as sculpture.",
+        "walk": "Use San Antonio as your transit reference. Approach using the marked crossings at San Juan, find the two birds together and read the memorial before continuing across the plaza.",
+        "manager": "The City of Medellín manages the public square, while the church and neighboring venues operate independently.",
+        "question": "What should I look for here?",
+        "answer": "Botero’s two birds, one damaged and one installed later, make this square a place of remembrance as well as sculpture.",
+        "context": "",
+        "fieldNotes": ""
+      },
+      "zh": {
+        "title": "圣安东尼奥公园",
+        "history": "博特罗的两座鸟雕，一座留有损毁痕迹，另一座后来安放，让这里兼具雕塑展示与纪念意义。",
+        "walk": "以 San Antonio 站为公共交通参考点。从圣胡安街沿标示过街点抵达，在广场上找到并置的两座鸟雕，读完纪念说明再继续走。",
+        "manager": "麦德林市负责广场公共空间管理，教堂及相邻场馆分别运营。",
+        "question": "到这里主要看什么？",
+        "answer": "博特罗的两座鸟雕，一座留有损毁痕迹，另一座后来安放，让这里兼具雕塑展示与纪念意义。",
+        "context": "",
+        "fieldNotes": ""
+      }
+    }
+  },
+  {
+    "slug": "catedral-metropolitana",
+    "name": "Catedral Metropolitana de Medellín",
+    "source": "https://camilomazo.com/post/que-hacer-en-el-centro-de-medellin/",
+    "photoSource": "https://camilomazo.com/post/que-hacer-en-el-centro-de-medellin/catedral-metropolitana-de-medellin-1_hu736eceec0ccd106c00c3f7c53a20406e_364471_1200x1200_fit_q75_box.JPG",
+    "visitSource": "https://www.medellin.travel/wp-content/uploads/2025/02/Viveelcentro.pdf",
+    "photo": "/city/catedral-metropolitana.webp",
+    "locales": {
+      "es": {
+        "title": "Catedral Metropolitana de Medellín",
+        "history": "Desde el Parque de Bolívar se ve la fachada de ladrillo, con dos torres que enmarcan el rosetón y la entrada central.",
+        "walk": "Usa Prado como referencia de transporte. Cruza el Parque de Bolívar para ver la fachada completa, luego acércate a la puerta central y comprueba si se está celebrando un oficio.",
+        "manager": "La Arquidiócesis de Medellín atiende el templo; la actividad litúrgica tiene prioridad durante los oficios.",
+        "question": "¿Qué vale la pena observar aquí?",
+        "answer": "Desde el Parque de Bolívar se ve la fachada de ladrillo, con dos torres que enmarcan el rosetón y la entrada central.",
+        "context": "",
+        "fieldNotes": ""
+      },
+      "en": {
+        "title": "Medellín Metropolitan Cathedral",
+        "history": "From Bolívar Park, the two brick towers frame the rose window and central entrance.",
+        "walk": "Use Prado as your transit reference. Cross Bolívar Park to see the entire façade, then approach the central door and check whether a service is under way.",
+        "manager": "The Archdiocese of Medellín oversees the cathedral, and worship takes priority during services.",
+        "question": "What should I look for here?",
+        "answer": "From Bolívar Park, the two brick towers frame the rose window and central entrance.",
+        "context": "",
+        "fieldNotes": ""
+      },
+      "zh": {
+        "title": "麦德林都主教座堂",
+        "history": "从玻利瓦尔公园望去，两座砖塔分立两旁，围住中央入口及上方的玫瑰窗。",
+        "walk": "以 Prado 站为公共交通参考点。穿过玻利瓦尔公园看完整立面，再走到中央门前，留意馆内是否正在举行礼拜。",
+        "manager": "主教座堂由麦德林总教区负责，礼拜期间优先保障宗教活动。",
+        "question": "到这里主要看什么？",
+        "answer": "从玻利瓦尔公园望去，两座砖塔分立两旁，围住中央入口及上方的玫瑰窗。",
+        "context": "",
+        "fieldNotes": ""
+      }
+    }
+  },
+  {
+    "slug": "parque-juan-pablo-ii",
+    "name": "Aeroparque Juan Pablo II",
+    "source": "https://www.tiqets.com/es/entradas-aeroparque-juan-pablo-ii-l187027/",
+    "photoSource": "https://aws-tiqets-cdn.imgix.net/images/content/f0efda6de46549f5b672846d45e30b56.jpeg?auto=format%2Ccompress&fit=crop&q=70",
+    "visitSource": "https://metroparques.gov.co/preguntas-frecuentes-metroparques/",
+    "photo": "/city/parque-juan-pablo-ii.webp",
+    "locales": {
+      "es": {
+        "title": "Aeroparque Juan Pablo II",
+        "history": "El aeroparque combina piscinas recreativas y zonas verdes en el sector de Belén, al occidente del aeropuerto Olaya Herrera.",
+        "walk": "Usa Belén como referencia de transporte. Dirígete al acceso de la carrera 70, consulta la entrada y la ropa exigida para piscinas y escoge la primera piscina con el plano.",
+        "manager": "Metroparques opera el aeroparque y publica las condiciones de acceso a las piscinas.",
+        "question": "¿Qué vale la pena observar aquí?",
+        "answer": "El aeroparque combina piscinas recreativas y zonas verdes en el sector de Belén, al occidente del aeropuerto Olaya Herrera.",
+        "context": "",
+        "fieldNotes": ""
+      },
+      "en": {
+        "title": "Juan Pablo II Recreation Park",
+        "history": "The park combines leisure pools and green space in Belén, west of Olaya Herrera Airport.",
+        "walk": "Use Belén as your transit reference. Head to the main gate on Carrera 70, check the pool ticket and swimwear requirements, then choose your first pool from the facility map.",
+        "manager": "Metroparques operates the park and publishes the entry requirements for its pools.",
+        "question": "What should I look for here?",
+        "answer": "The park combines leisure pools and green space in Belén, west of Olaya Herrera Airport.",
+        "context": "",
+        "fieldNotes": ""
+      },
+      "zh": {
+        "title": "若望保禄二世水上休闲公园",
+        "history": "这座公园位于奥拉亚埃雷拉机场以西的贝伦区，把休闲泳池与绿地布置在同一园区。",
+        "walk": "以 Belén 站为公共交通参考点。从第 70 大道主入口到达，先核对泳池票种和泳装要求，再按园区图选第一处泳池。",
+        "manager": "Metroparques 运营公园，并公布泳池开放及入场条件。",
+        "question": "到这里主要看什么？",
+        "answer": "这座公园位于奥拉亚埃雷拉机场以西的贝伦区，把休闲泳池与绿地布置在同一园区。",
+        "context": "",
+        "fieldNotes": ""
+      }
+    }
+  },
+  {
+    "slug": "parque-norte",
+    "name": "Parque Norte J. Emilio Valderrama",
+    "source": "https://medellin.city/listing/parque-norte/",
+    "photoSource": "https://medellin.city/wp-content/uploads/listing-uploads/gallery/2025/04/2023-04-08.jpg",
+    "visitSource": "https://metroparques.gov.co/preguntas-frecuentes-metroparques/",
+    "photo": "/city/parque-norte.webp",
+    "locales": {
+      "es": {
+        "title": "Parque Norte J. Emilio Valderrama",
+        "history": "El lago organiza el recorrido por este parque de atracciones, donde los juegos mecánicos se reparten entre senderos y zonas verdes.",
+        "walk": "Usa Universidad como referencia de transporte. Llega desde Universidad, compara las atracciones en taquilla y oriéntate por el sendero del lago antes de hacer fila.",
+        "manager": "Metroparques administra el parque y publica sus modalidades de entrada y atracciones.",
+        "question": "¿Qué vale la pena observar aquí?",
+        "answer": "El lago organiza el recorrido por este parque de atracciones, donde los juegos mecánicos se reparten entre senderos y zonas verdes.",
+        "context": "",
+        "fieldNotes": ""
+      },
+      "en": {
+        "title": "Parque Norte Amusement Park",
+        "history": "A lake anchors this amusement park, with rides scattered among its paths and lawns.",
+        "walk": "Use Universidad as your transit reference. Arrive from Universidad station, compare ride options at the gate and use the lakeside path to get oriented before queuing.",
+        "manager": "Metroparques runs the park and publishes its admission options and ride information.",
+        "question": "What should I look for here?",
+        "answer": "A lake anchors this amusement park, with rides scattered among its paths and lawns.",
+        "context": "",
+        "fieldNotes": ""
+      },
+      "zh": {
+        "title": "北部游乐公园",
+        "history": "湖泊是游乐公园的中心，机械游乐设施分布在园路与绿地之间。",
+        "walk": "以 Universidad 站为公共交通参考点。从大学站走来，先在售票处比较游乐项目，沿湖边步道认清方向再排队。",
+        "manager": "Metroparques 运营公园，发布票种及游乐项目信息。",
+        "question": "到这里主要看什么？",
+        "answer": "湖泊是游乐公园的中心，机械游乐设施分布在园路与绿地之间。",
+        "context": "",
+        "fieldNotes": ""
+      }
+    }
+  },
+  {
+    "slug": "cerro-de-las-tres-cruces",
+    "name": "Cerro de las Tres Cruces",
+    "source": "https://outandacross.com/cerro-de-las-tres-cruces-medellin/",
+    "photoSource": "https://outandacross.com/wp-content/uploads/2024/02/cerro-de-las-tres-cruces-medellin-1.jpeg",
+    "visitSource": "https://www.medellin.gov.co/es/secretaria-medio-ambiente/medellin-biodiversa/cerro-de-las-tres-cruces/",
+    "photo": "/city/cerro-de-las-tres-cruces.webp",
+    "locales": {
+      "es": {
+        "title": "Cerro de las Tres Cruces",
+        "history": "Las tres cruces marcan la parte alta de una subida empinada con vistas hacia el suroccidente de Medellín.",
+        "walk": "Usa Belén como referencia de transporte. Marca el inicio señalizado en Loma de Los Bernal, haz pausas en la subida y regresa por el mismo sendero.",
+        "manager": "La Alcaldía y el Área Metropolitana participaron en la adquisición de los predios, e INDER ofrece actividades deportivas programadas.",
+        "question": "¿Qué vale la pena observar aquí?",
+        "answer": "Las tres cruces marcan la parte alta de una subida empinada con vistas hacia el suroccidente de Medellín.",
+        "context": "",
+        "fieldNotes": ""
+      },
+      "en": {
+        "title": "Three Crosses Hill",
+        "history": "Three crosses mark the upper end of a steep climb overlooking southwestern Medellín.",
+        "walk": "Use Belén as your transit reference. Set your destination to the signed trailhead in Loma de Los Bernal, take breaks on the incline and return by the same marked path.",
+        "manager": "The city and the metropolitan authority acquired land on the hill, and INDER schedules sporting activities there.",
+        "question": "What should I look for here?",
+        "answer": "Three crosses mark the upper end of a steep climb overlooking southwestern Medellín.",
+        "context": "",
+        "fieldNotes": ""
+      },
+      "zh": {
+        "title": "三十字架山",
+        "history": "三座十字架立在陡坡步道高处，可俯瞰麦德林西南部。",
+        "walk": "以 Belén 站为公共交通参考点。导航到洛斯贝尔纳尔坡的标示登山口，爬坡途中分段休息，再沿原路标识返回。",
+        "manager": "市政府与都会区管理机构共同推进山地用地收购，INDER 在这里安排体育活动。",
+        "question": "到这里主要看什么？",
+        "answer": "三座十字架立在陡坡步道高处，可俯瞰麦德林西南部。",
+        "context": "",
+        "fieldNotes": ""
+      }
+    }
+  },
+  {
+    "slug": "escaleras-comuna-13",
+    "name": "Escaleras Eléctricas de la Comuna 13",
+    "source": "https://www.radionacional.co/cultura/operacion-orion-comuna-13-en-medellin-20-anos-despues",
+    "photoSource": "https://radionacional-v3.s3.amazonaws.com/s3fs-public/inline-images/escaleras-electricas.jpg",
+    "visitSource": "https://colombia.travel/en/medellin",
+    "photo": "/city/escaleras-comuna-13.webp",
+    "locales": {
+      "es": {
+        "title": "Escaleras Eléctricas de la Comuna 13",
+        "history": "Las escaleras al aire libre salvan la pendiente de Las Independencias junto a viviendas, murales y pequeños comercios.",
+        "walk": "Usa San Javier como referencia de transporte. Desde San Javier llega al tramo inferior, sube por secciones y sal de los descansos para tomar fotos sin bloquear el paso.",
+        "manager": "El Distrito impulsó las escaleras como infraestructura pública de movilidad; guías y comercios son servicios independientes.",
+        "question": "¿Qué vale la pena observar aquí?",
+        "answer": "Las escaleras al aire libre salvan la pendiente de Las Independencias junto a viviendas, murales y pequeños comercios.",
+        "context": "",
+        "fieldNotes": ""
+      },
+      "en": {
+        "title": "Comuna 13 Outdoor Escalators",
+        "history": "The outdoor escalators climb Las Independencias past homes, murals and small shops.",
+        "walk": "Use San Javier as your transit reference. From San Javier connect to the lower escalator landing, ride up in stages and step clear of the landings to take photos.",
+        "manager": "The city built the escalators as public transport infrastructure, while guides and shops are independent businesses.",
+        "question": "What should I look for here?",
+        "answer": "The outdoor escalators climb Las Independencias past homes, murals and small shops.",
+        "context": "",
+        "fieldNotes": ""
+      },
+      "zh": {
+        "title": "第 13 区户外扶梯",
+        "history": "户外扶梯沿拉斯因德彭登西亚斯的陡坡上行，旁边是住宅、壁画与小商铺。",
+        "walk": "以 San Javier 站为公共交通参考点。从圣哈维尔站接驳到扶梯下端，分段上行，拍照时走开几步，给上下扶梯的人留出通道。",
+        "manager": "市政府把扶梯作为公共出行设施建设，当地导览和商铺分别经营。",
+        "question": "到这里主要看什么？",
+        "answer": "户外扶梯沿拉斯因德彭登西亚斯的陡坡上行，旁边是住宅、壁画与小商铺。",
+        "context": "",
+        "fieldNotes": ""
+      }
+    }
+  },
+  {
+    "slug": "parque-el-poblado",
+    "name": "Parque de El Poblado",
+    "source": "https://www.expedia.com/Poblado-Park-El-Poblado.d6160683.Vacation-Attraction",
+    "photoSource": "https://images.trvl-media.com/place/6160683/5f402e16-50ab-4b5c-b867-40f6698cda26.jpg",
+    "visitSource": "https://www.metrodemedellin.gov.co/usuarios/que-hacer-y-donde-ir-en-medellin/historia-memoria",
+    "photo": "/city/parque-el-poblado.webp",
+    "locales": {
+      "es": {
+        "title": "Parque de El Poblado",
+        "history": "La iglesia de San José y los árboles de la plaza forman un punto de referencia al subir por la calle 10.",
+        "walk": "Usa Poblado como referencia de transporte. Sube por la calle 10 desde la estación Poblado, cruza la avenida en el semáforo y rodea la plaza antes de continuar hacia Lleras.",
+        "manager": "La plaza es espacio público de Medellín; el templo de San José mantiene su propio horario.",
+        "question": "¿Qué vale la pena observar aquí?",
+        "answer": "La iglesia de San José y los árboles de la plaza forman un punto de referencia al subir por la calle 10.",
+        "context": "",
+        "fieldNotes": ""
+      },
+      "en": {
+        "title": "El Poblado Park",
+        "history": "San José church and the square’s trees form a landmark on the uphill walk along Calle 10.",
+        "walk": "Use Poblado as your transit reference. Walk uphill along Calle 10 from Poblado station, cross Avenida El Poblado at the signal and circle the plaza before continuing toward Lleras.",
+        "manager": "The square is a municipal public space, and San José church follows its own hours.",
+        "question": "What should I look for here?",
+        "answer": "San José church and the square’s trees form a landmark on the uphill walk along Calle 10.",
+        "context": "",
+        "fieldNotes": ""
+      },
+      "zh": {
+        "title": "波夫拉多公园",
+        "history": "沿第 10 街上行，圣何塞教堂与广场上的树木是这段路的明显地标。",
+        "walk": "以 Poblado 站为公共交通参考点。从波夫拉多站沿第 10 街上坡，在信号灯处跨过波夫拉多大道，绕广场一圈后可继续前往列拉斯。",
+        "manager": "广场属于市政公共空间，圣何塞教堂采用自己的开放安排。",
+        "question": "到这里主要看什么？",
+        "answer": "沿第 10 街上行，圣何塞教堂与广场上的树木是这段路的明显地标。",
+        "context": "",
+        "fieldNotes": ""
+      }
+    }
+  },
+  {
+    "slug": "biblioteca-san-javier",
+    "name": "Parque Biblioteca San Javier",
+    "source": "https://colombia.travel/es/medellin/conoce-el-parque-biblioteca-san-javier",
+    "photoSource": "https://colombia.travel/sites/default/files/styles/imagen_650x450_escala_y_recorte/public/actividades/Conoce%20el%20Parque%20Biblioteca%20San%20Javier.jpg.webp?itok=yzO4ZqMI",
+    "visitSource": "https://colombia.travel/es/medellin/conoce-el-parque-biblioteca-san-javier",
+    "photo": "/city/biblioteca-san-javier.webp",
+    "locales": {
+      "es": {
+        "title": "Parque Biblioteca San Javier",
+        "history": "Las terrazas y salas de lectura conectan este equipamiento público con la ladera de San Javier, cerca del enlace entre metro y cable.",
+        "walk": "Usa San Javier como referencia de transporte. Desde la estación San Javier camina hasta la calle 42C, mira hacia la ladera desde la terraza y accede a las salas en el horario de atención.",
+        "manager": "La biblioteca forma parte del Sistema de Bibliotecas Públicas de Medellín.",
+        "question": "¿Qué vale la pena observar aquí?",
+        "answer": "Las terrazas y salas de lectura conectan este equipamiento público con la ladera de San Javier, cerca del enlace entre metro y cable.",
+        "context": "",
+        "fieldNotes": ""
+      },
+      "en": {
+        "title": "San Javier Library Park",
+        "history": "Terraces and reading rooms connect this public library to the San Javier hillside near the metro and cable interchange.",
+        "walk": "Use San Javier as your transit reference. From San Javier station walk to Calle 42C, look back from the library terrace and use the reading rooms during public service hours.",
+        "manager": "The library is part of Medellín’s Public Library System.",
+        "question": "What should I look for here?",
+        "answer": "Terraces and reading rooms connect this public library to the San Javier hillside near the metro and cable interchange.",
+        "context": "",
+        "fieldNotes": ""
+      },
+      "zh": {
+        "title": "圣哈维尔图书公园",
+        "history": "阶梯平台与阅览室把公共图书馆和圣哈维尔的坡地连接起来，附近可换乘地铁与缆车。",
+        "walk": "以 San Javier 站为公共交通参考点。从圣哈维尔站走到第 42C 街，从图书馆露台回望山坡，开放时再进入阅览室。",
+        "manager": "图书馆属于麦德林市公共图书馆系统。",
+        "question": "到这里主要看什么？",
+        "answer": "阶梯平台与阅览室把公共图书馆和圣哈维尔的坡地连接起来，附近可换乘地铁与缆车。",
+        "context": "",
+        "fieldNotes": ""
       }
     }
   }

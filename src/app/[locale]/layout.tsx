@@ -5,7 +5,6 @@ import { routing } from '@/i18n/routing';
 import type { Metadata, Viewport } from 'next';
 import { getBaseUrl, getAdsenseClientId, getGa4Id } from '@/lib/env';
 import { siteConfig } from '@/lib/site-config';
-import { buildTouristAttractionJsonLd, buildFaqJsonLd, buildPueblitoJsonLd } from '@/lib/seo';
 import PwaRegister from '@/components/PwaRegister';
 
 export function generateStaticParams() {
@@ -120,15 +119,8 @@ export default async function LocaleLayout({
     'es': 'es',
   };
 
-  const baseUrl = getBaseUrl();
   const ga4Id = getGa4Id();
   const adsenseClientId = getAdsenseClientId();
-
-  // Localized FAQ items -> FAQPage JSON-LD must mirror the visible FAQ section
-  const faqItems = (messages as any)?.faq?.items as Array<{ question: string; answer: string }> | undefined;
-  const faqJsonLd = Array.isArray(faqItems) && faqItems.length > 0
-    ? buildFaqJsonLd(faqItems)
-    : null;
 
   return (
     <html lang={langMap[locale] || 'zh-CN'} suppressHydrationWarning>
@@ -153,69 +145,6 @@ export default async function LocaleLayout({
         {/* PWA meta (manifest + apple tags are injected by metadata above) */}
         <meta name="mobile-web-app-capable" content="yes" />
         <meta name="format-detection" content="telephone=no" />
-
-        {/* Geo hint for search engines */}
-        <meta name="geo.region" content={`${siteConfig.countryCode}-${siteConfig.city}`} />
-        <meta name="geo.placename" content={`${siteConfig.attractionFullName}, ${siteConfig.city}, ${siteConfig.stateProvince}`} />
-        <meta name="geo.position" content={`${siteConfig.latitude};${siteConfig.longitude}`} />
-        <meta name="ICBM" content={`${siteConfig.latitude}, ${siteConfig.longitude}`} />
-
-        {/* Schema.org — BreadcrumbList (geographic hierarchy) */}
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify({
-              "@context": "https://schema.org",
-              "@type": "BreadcrumbList",
-              "itemListElement": [
-                {
-                  "@type": "ListItem",
-                  "position": 1,
-                  "name": siteConfig.country,
-                  "item": `${baseUrl}/`
-                },
-                {
-                  "@type": "ListItem",
-                  "position": 2,
-                  "name": siteConfig.stateProvince,
-                  "item": `${baseUrl}/`
-                },
-                {
-                  "@type": "ListItem",
-                  "position": 3,
-                  "name": siteConfig.city,
-                  "item": `${baseUrl}/`
-                }
-              ]
-            })
-          }}
-        />
-
-        {/* Schema.org — TouristAttraction entity binding */}
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify(buildTouristAttractionJsonLd(baseUrl)),
-          }}
-        />
-
-        {/* Schema.org — Pueblito Paisa (contained landmark entity) */}
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{
-            __html: JSON.stringify(buildPueblitoJsonLd(baseUrl)),
-          }}
-        />
-
-        {/* Schema.org — FAQPage */}
-        {faqJsonLd && (
-          <script
-            type="application/ld+json"
-            dangerouslySetInnerHTML={{
-              __html: JSON.stringify(faqJsonLd),
-            }}
-          />
-        )}
 
         {/* Inline theme bootstrap (avoids dark-mode flash) */}
         <script
