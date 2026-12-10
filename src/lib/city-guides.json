@@ -2448,5 +2448,141 @@
         "fieldNotes": ""
       }
     }
+  },
+  {
+    "slug": "museo-de-geociencias",
+    "name": "Museo de Geociencias",
+    "source": "https://periodico.unal.edu.co/articulos/facultad-de-minas-de-launal-detras-de-obras-y-soluciones-que-han-transformado-colombia",
+    "photoSource": "https://periodico.unal.edu.co/uploads/2026/abril/PeriodicoUNAL-070426-04-am.jpg",
+    "photo": "/city/museo-de-geociencias.webp",
+    "visitSource": "https://www.medellin.travel/museo-de-geociencias-de-la-universidad-nacional/?lang=en",
+    "locales": {
+      "es": {
+        "title": "Museo de Geociencias",
+        "history": "Las vitrinas de la Facultad de Minas reúnen minerales, rocas y fósiles. Compara dos piezas de aspecto similar y lee su procedencia: el recorrido cuenta tanto la historia de la Tierra como la de la investigación en Colombia.",
+        "walk": "Entra al campus Robledo por la avenida 80, indica que vas al museo y pide orientación hacia el segundo piso del bloque M3.",
+        "manager": "La Facultad de Minas de la Universidad Nacional de Colombia, sede Medellín, custodia las colecciones y atiende el museo.",
+        "question": "¿Es una visita para niños?",
+        "answer": "Sí, elige unas pocas vitrinas y deja que comparen colores, formas y texturas a través del vidrio."
+      },
+      "en": {
+        "title": "Geosciences Museum",
+        "history": "The Faculty of Mines displays minerals, rocks and fossils in glass cases. Compare two similar-looking specimens and read their places of origin. The collection traces the history of both the Earth and scientific fieldwork in Colombia.",
+        "walk": "Enter the Robledo campus from Avenida 80, tell the gate staff you are visiting the museum and ask for the second floor of Block M3.",
+        "manager": "The Faculty of Mines at the National University of Colombia in Medellín runs the museum and cares for its collections.",
+        "question": "Is it suitable for children?",
+        "answer": "Yes. Pick a few cases and let children compare colours, shapes and textures through the glass."
+      },
+      "zh": {
+        "title": "地球科学博物馆",
+        "history": "矿业学院的展柜里陈列着矿物、岩石和化石。挑两块外观相近的标本，看看标签上的产地和成分，就能把地球演化和哥伦比亚的地质考察联系起来。",
+        "walk": "从 80 大道进入罗夫莱多校区，向门岗说明来参观博物馆，再前往 M3 楼二层。",
+        "manager": "哥伦比亚国立大学麦德林校区矿业学院负责博物馆和馆藏。",
+        "question": "适合带小朋友来吗？",
+        "answer": "适合。挑几组有明显差别的展柜，让孩子隔着玻璃比较颜色、形状和纹理。"
+      }
+    }
+  },
+  {
+    "slug": "parque-gabo",
+    "name": "Parque Gabriel García Márquez (Parque GABO)",
+    "source": "https://www.medellin.travel/parque-gabo/",
+    "photoSource": "https://www.medellin.travel/wp-content/uploads/2023/06/ParqueGABO.jpg",
+    "photo": "/city/parque-gabo.webp",
+    "visitSource": "https://telemedellin.tv/wp-content/uploads/2025/03/Politicas-y-condiciones-de-uso_Parque-Telemedellin-1.pdf",
+    "locales": {
+      "es": {
+        "title": "Parque Gabriel García Márquez",
+        "history": "El parque de Telemedellín reúne jardines y recorridos al aire libre junto a la sede del canal. Es una pausa verde entre Ciudad del Río y El Poblado.",
+        "walk": "Desde Industriales, camina hacia el Centro Comercial Automotriz y busca el acceso de la carrera 43F.",
+        "manager": "Telemedellín publica las normas de uso, los horarios del parque y las condiciones para eventos.",
+        "question": "¿El paseo incluye los estudios de televisión?",
+        "answer": "El jardín es de acceso libre. Para conocer las instalaciones del canal, reserva el recorrido de Telemedellín por separado."
+      },
+      "en": {
+        "title": "Gabriel García Márquez Park",
+        "history": "Telemedellín’s gardens and outdoor paths sit beside the broadcaster’s headquarters. The park offers a green break between Ciudad del Río and El Poblado.",
+        "walk": "From Industriales station, walk towards Centro Comercial Automotriz and look for the entrance on Carrera 43F.",
+        "manager": "Telemedellín publishes the park hours, visitor rules and conditions for events.",
+        "question": "Does the park visit include the TV studios?",
+        "answer": "The garden is open to the public. Book a separate Telemedellín tour to see the broadcaster’s facilities."
+      },
+      "zh": {
+        "title": "加夫列尔·加西亚·马尔克斯公园",
+        "history": "这座公园位于麦德林电视台总部旁，花园和户外步道适合在河畔城区与波夫拉多之间留一段休息时间。",
+        "walk": "从 Industriales 站朝 Centro Comercial Automotriz 方向走，找 Carrera 43F 上的公园入口。",
+        "manager": "麦德林电视台 Telemedellín 公布公园开放时段、使用规则和活动安排。",
+        "question": "逛公园可以进电视演播室吗？",
+        "answer": "花园免费开放。想参观电视台设施，可另约 Telemedellín 导览。"
+      }
+    }
+  },
+  {
+    "slug": "ateneo-porfirio",
+    "name": "Ateneo Porfirio Barba Jacob",
+    "source": "https://www.medellin.travel/corporacion-ateneo-porfirio-barba-jacob/",
+    "photoSource": "https://www.medellin.travel/wp-content/uploads/2021/06/0003_Porfirio-Barbajcob.jpg",
+    "photo": "/city/ateneo-porfirio.webp",
+    "visitSource": "https://ateneomedellin.com/",
+    "locales": {
+      "es": {
+        "title": "Ateneo Porfirio Barba Jacob",
+        "history": "Entre las Torres de Bomboná funciona una sala para teatro, conciertos y danza. El Ateneo también dispone de galería y café, con formatos distintos de los del escenario principal.",
+        "walk": "Baja en Pabellón del Agua EPM, sigue hacia Calle 47 y busca el local 9901 de las Torres de Bomboná.",
+        "manager": "La Corporación Ateneo Porfirio Barba Jacob gestiona la sala y su programación cultural.",
+        "question": "¿Qué conviene consultar antes de llegar?",
+        "answer": "Si tienes interés en un montaje concreto, revisa el escenario, el precio y la hora de apertura de puertas."
+      },
+      "en": {
+        "title": "Porfirio Barba Jacob Athenaeum",
+        "history": "The Bomboná Towers house a theatre for plays, concerts and dance. The Athenaeum also has a gallery and café for smaller events away from the main stage.",
+        "walk": "Get off at the Pabellón del Agua EPM tram stop, head towards Calle 47 and look for unit 9901 at Torres de Bomboná.",
+        "manager": "Corporación Ateneo Porfirio Barba Jacob runs the venue and its cultural program.",
+        "question": "What should I check before arriving?",
+        "answer": "For a specific show, check the room, ticket price and when the doors open."
+      },
+      "zh": {
+        "title": "波菲里奥·巴尔瓦·雅各布文化中心",
+        "history": "邦博纳大楼里有一座举办话剧、音乐会和舞蹈演出的剧场。馆内另设展廊和咖啡空间，适合较小规模的文化活动。",
+        "walk": "乘有轨电车到 Pabellón del Agua EPM 站，朝 Calle 47 走，在 Torres de Bomboná 大楼找 9901 号。",
+        "manager": "波菲里奥·巴尔瓦·雅各布文化协会运营场馆并安排文化节目。",
+        "question": "去之前要查什么？",
+        "answer": "想看指定演出时，先看所在厅、票价和开门时间。"
+      }
+    }
+  },
+  {
+    "slug": "homero-manzi",
+    "name": "Casa Cultural del Tango Homero Manzi",
+    "source": "https://www.medellin.travel/casa-cultural-del-tango-homero-manzi/",
+    "photoSource": "https://www.medellin.travel/wp-content/uploads/2022/08/Manzi.jpg",
+    "photo": "/city/homero-manzi.webp",
+    "visitSource": "https://www.instagram.com/homeromanzi1987/",
+    "locales": {
+      "es": {
+        "title": "Casa Cultural del Tango Homero Manzi",
+        "history": "En una esquina del centro, los versos de Homero Manzi y los retratos de intérpretes acompañan la música de la rocola. Es una parada para escuchar el tango y mirar sus huellas en la ciudad.",
+        "walk": "Desde Pabellón del Agua EPM, busca el cruce de Calle 48 y Carrera 41 y entra por el número 41-03.",
+        "manager": "El equipo de la Casa Cultural Homero Manzi atiende el local y anuncia sus actividades.",
+        "question": "¿Hay baile todas las noches?",
+        "answer": "Consulta la programación del local si quieres coincidir con una actividad. La música grabada y la decoración dan contexto al tango durante la visita."
+      },
+      "en": {
+        "title": "Homero Manzi Tango Cultural House",
+        "history": "At a downtown corner, verses by Homero Manzi and portraits of performers line a room where tango plays on the jukebox. It is a stop for listening and seeing how the genre lives in Medellín.",
+        "walk": "From Pabellón del Agua EPM, head for Calle 48 and Carrera 41 and look for number 41-03.",
+        "manager": "The team at Casa Cultural Homero Manzi runs the venue and announces its activities.",
+        "question": "Is there dancing every evening?",
+        "answer": "Check the venue’s program if you want to catch a particular event. The recorded music and décor offer a way into tango on a regular visit."
+      },
+      "zh": {
+        "title": "奥梅罗·曼西探戈文化馆",
+        "history": "老城街角的室内，点唱机播放着探戈，墙上能看到奥梅罗·曼西的诗句和表演者肖像。适合留一段时间听歌，也看看这种音乐在麦德林留下的痕迹。",
+        "walk": "从 Pabellón del Agua EPM 站走到 Calle 48 与 Carrera 41 的交会处，找 41-03 号。",
+        "manager": "奥梅罗·曼西文化馆团队负责场所运营和活动公告。",
+        "question": "每天晚上都有舞蹈活动吗？",
+        "answer": "想看特定活动，先查馆方日程。平时来访也可以通过点唱机和墙上陈设认识探戈。"
+      }
+    }
   }
 ]

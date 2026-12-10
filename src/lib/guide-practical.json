@@ -281,7 +281,7 @@
   "museo-del-agua": {
     "kind": "museum",
     "zone": "centro",
-    "duration": "60–90",
+    "duration": "120",
     "transit": "Plaza Mayor",
     "tips": {
       "es": "Usa la entrada frente al edificio EPM y planifica según la hora del último ingreso, no solo la de cierre.",
@@ -300,16 +300,16 @@
       "zh": "周二至周五 8:30 开馆，15:30 停止入场；周末及节假日 9:30 开馆，16:00 停止入场。每周首个工作日为维护日。"
     },
     "admission": {
-      "es": "La Fundación EPM publica la tarifa general y las condiciones de ingreso subsidiado.",
-      "en": "Fundación EPM publishes general admission prices and eligibility for subsidized entry.",
-      "zh": "普通票价与优惠资格以 EPM 基金会购票说明为准。"
+      "es": "La Fundación EPM publica una tarifa de 8.000 COP para residentes colombianos y 12.000 COP para extranjeros. Consulta también las condiciones de ingreso subsidiado.",
+      "en": "Fundación EPM lists admission at COP 8,000 for Colombian residents and COP 12,000 for international visitors. Check eligibility for subsidised admission separately.",
+      "zh": "EPM 基金会公布的普通票价为哥伦比亚居民 8,000 哥伦比亚比索、外国游客 12,000 哥伦比亚比索。优惠资格见基金会购票说明。"
     }
   },
   "museo-de-ciudad": {
     "kind": "calendar",
     "zone": "belen",
     "duration": "25–45",
-    "transit": "Pueblito Paisa",
+    "transit": "Metro Industriales · Metroplús Nutibara",
     "tips": {
       "es": "Mira la maqueta del museo antes de identificar en el mirador los sectores que ya reconoces.",
       "en": "See the museum’s model before trying to pick out familiar districts from the viewpoint.",
@@ -319,6 +319,17 @@
       "es": "Después de visitar la maqueta, fotografía el sector visible desde el mirador exterior.",
       "en": "After seeing the model, photograph the district visible from the outdoor viewpoint.",
       "zh": "看完城市模型后，到室外观景台拍下能辨认的城区。"
+    },
+    "operator": "https://museopedronelgomez.org/visita/",
+    "hours": {
+      "es": "Lunes a viernes 10:00–18:00. Sábados, domingos y festivos 9:00–19:00.",
+      "en": "Monday to Friday 10 am–6 pm. Saturdays, Sundays and public holidays 9 am–7 pm.",
+      "zh": "周一至周五 10:00–18:00，周六、周日及公共假日 9:00–19:00。"
+    },
+    "admission": {
+      "es": "Entrada al museo: 10.000 COP.",
+      "en": "Museum admission: COP 10,000.",
+      "zh": "博物馆门票为 10,000 哥伦比亚比索。"
     }
   },
   "parque-de-las-luces": {
@@ -1011,5 +1022,113 @@
       "en": "This is a public library. Check whether your workshop requires registration.",
       "zh": "这里是公共图书馆；参加工作坊前查是否需要报名。"
     }
+  },
+  "museo-de-geociencias": {
+    "kind": "campus",
+    "zone": "laureles",
+    "duration": "60",
+    "transit": "Facultad de Minas · Campus Robledo",
+    "tips": {
+      "es": "Lleva identificación para la portería y consulta al museo antes de llevar un grupo.",
+      "en": "Bring identification for the campus gate and contact the museum before taking a group.",
+      "zh": "校门登记时备好身份证件，团体参观请事先联系馆方。"
+    },
+    "photography": {
+      "es": "Prueba un ángulo oblicuo hacia las vitrinas para reducir los reflejos y sigue las indicaciones de sala.",
+      "en": "Angle your camera across the display glass to cut reflections, following gallery rules.",
+      "zh": "拍展柜时从斜侧取景可减少反光，按展厅规定拍摄。"
+    },
+    "hours": {
+      "es": "Lunes y sábado 9:00–14:00. Martes a viernes 9:00–17:00. Consulta los cambios del calendario académico antes de ir.",
+      "en": "Monday and Saturday 9 am–2 pm. Tuesday to Friday 9 am–5 pm. Check for changes during academic breaks.",
+      "zh": "周一、周六 9:00–14:00，周二至周五 9:00–17:00。学校假期出发前查馆方安排。"
+    },
+    "admission": {
+      "es": "Entrada libre.",
+      "en": "Free admission.",
+      "zh": "免费入馆。"
+    },
+    "operator": "https://www.medellin.travel/museo-de-geociencias-de-la-universidad-nacional/?lang=en"
+  },
+  "parque-gabo": {
+    "kind": "park",
+    "zone": "poblado",
+    "duration": "45",
+    "transit": "Metro Industriales · Carrera 43F",
+    "tips": {
+      "es": "Lleva al perro con correa y prescinde de las botellas de vidrio.",
+      "en": "Keep dogs on a leash and leave glass bottles at home.",
+      "zh": "带狗要牵绳，随身饮料避免用玻璃瓶装。"
+    },
+    "photography": {
+      "es": "Desde el borde del sendero encuadra las copas de los árboles y el trazado del paseo sin bloquear el paso.",
+      "en": "Frame the canopy and curves of the paths from the edge of the walk, leaving space for people to pass.",
+      "zh": "从步道边把树冠和蜿蜒的小路一起拍进去，留出行人通道。"
+    },
+    "hours": {
+      "es": "Martes a domingo 9:00–18:00. Si el lunes es festivo, el mantenimiento pasa al martes. Consulta los cierres por eventos.",
+      "en": "Tuesday to Sunday 9 am–6 pm. On Monday public holidays, maintenance moves to Tuesday. Check event closures.",
+      "zh": "周二至周日 9:00–18:00。若周一为公共假日，维护改到周二。遇活动请查闭园公告。"
+    },
+    "admission": {
+      "es": "La entrada al parque es gratuita. El recorrido de Telemedellín se reserva aparte.",
+      "en": "Park admission is free. Telemedellín tours are booked separately.",
+      "zh": "公园免费开放，电视台导览另行预约。"
+    },
+    "operator": "https://telemedellin.tv/wp-content/uploads/2025/03/Politicas-y-condiciones-de-uso_Parque-Telemedellin-1.pdf"
+  },
+  "ateneo-porfirio": {
+    "kind": "event",
+    "zone": "centro",
+    "duration": "90",
+    "transit": "Tranvía · Pabellón del Agua EPM",
+    "tips": {
+      "es": "Guarda los datos de tu función y organiza el regreso antes de entrar a un espectáculo nocturno.",
+      "en": "Save your booking and plan how you will get back before entering an evening performance.",
+      "zh": "看晚场前，把预约凭证和散场后的返程路线存好。"
+    },
+    "photography": {
+      "es": "Fotografía la entrada desde el espacio peatonal y pregunta por las reglas antes de fotografiar una función.",
+      "en": "Photograph the entrance from the pedestrian area and ask about camera rules for the performance.",
+      "zh": "可从公共人行区拍入口；演出期间拍摄前先问场馆工作人员。"
+    },
+    "hours": {
+      "es": "La apertura de puertas se indica en la cartelera de cada función.",
+      "en": "Door opening times are listed for each performance.",
+      "zh": "每场的开门时间见节目单。"
+    },
+    "admission": {
+      "es": "El precio o modalidad de reserva se indica en la ficha de cada evento.",
+      "en": "Check the individual event listing for price or reservation details.",
+      "zh": "票价及预约办法见各场活动页面。"
+    },
+    "operator": "https://ateneomedellin.com/"
+  },
+  "homero-manzi": {
+    "kind": "dining",
+    "zone": "centro",
+    "duration": "60",
+    "transit": "Tranvía · Pabellón del Agua EPM",
+    "tips": {
+      "es": "Consulta la agenda antes de una visita nocturna y decide cómo volver al alojamiento.",
+      "en": "Check the program before an evening visit and plan your ride back.",
+      "zh": "晚上到访前先查节目，并安排好回住宿的交通。"
+    },
+    "photography": {
+      "es": "Si el personal permite fotos, encuadra la rocola y los retratos sin incluir a otras mesas.",
+      "en": "With the staff’s permission, frame the jukebox and portraits while leaving other tables out of the shot.",
+      "zh": "经工作人员同意，可把点唱机和墙上肖像一起拍进去，避开其他桌的客人。"
+    },
+    "hours": {
+      "es": "Consulta el horario y el programa del día directamente con el local.",
+      "en": "Check opening hours and the daily program with the venue.",
+      "zh": "开放时段和当日节目可直接向场馆查询。"
+    },
+    "admission": {
+      "es": "Consulta el precio de la actividad que te interese y cuenta aparte el consumo.",
+      "en": "Check the event price and budget separately for anything you order.",
+      "zh": "指定活动的费用请查馆方公告，饮食消费另计。"
+    },
+    "operator": "https://www.instagram.com/homeromanzi1987/"
   }
 }

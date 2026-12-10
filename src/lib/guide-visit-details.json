@@ -1200,7 +1200,7 @@
     }
   },
   "museo-de-ciudad": {
-    "location": "Cima del Cerro Nutibara, junto al Pueblito Paisa",
+    "location": "Calle 30A #55-64, cima del Cerro Nutibara, junto al Pueblito Paisa",
     "es": {
       "route": [
         "Parte de la plaza del Pueblito Paisa",
@@ -1580,6 +1580,102 @@
         "从阿尔普哈拉走到旧车站",
         "沿立面寻找对公众开放的区域",
         "通过标示过街点返回市政广场"
+      ]
+    }
+  },
+  "museo-de-geociencias": {
+    "location": "Carrera 80 #65-223, Facultad de Minas, bloque M3",
+    "es": {
+      "route": [
+        "Anuncia la visita en la portería de la Facultad de Minas.",
+        "Sube al segundo piso del bloque M3.",
+        "Recorre primero las vitrinas de minerales y termina con los fósiles."
+      ]
+    },
+    "en": {
+      "route": [
+        "Check in at the Faculty of Mines gate.",
+        "Go upstairs to the second floor of Block M3.",
+        "Start with the mineral cases and finish with the fossils."
+      ]
+    },
+    "zh": {
+      "route": [
+        "在矿业学院门岗说明来访。",
+        "前往 M3 楼二层。",
+        "先看矿物展柜，最后看化石。"
+      ]
+    }
+  },
+  "parque-gabo": {
+    "location": "Carrera 43F #18-60, El Poblado",
+    "es": {
+      "route": [
+        "Entra por la carrera 43F.",
+        "Recorre los caminos del jardín y haz una pausa a la sombra.",
+        "Si tienes reserva para el recorrido del canal, sigue al punto de encuentro indicado por Telemedellín."
+      ]
+    },
+    "en": {
+      "route": [
+        "Enter from Carrera 43F.",
+        "Follow the garden paths and stop in the shade.",
+        "For a booked studio tour, continue to the meeting point given by Telemedellín."
+      ]
+    },
+    "zh": {
+      "route": [
+        "从 Carrera 43F 入口入园。",
+        "沿花园步道散步，在树荫下休息。",
+        "预约了电视台导览的话，再去电视台通知的集合点。"
+      ]
+    }
+  },
+  "ateneo-porfirio": {
+    "location": "Calle 47 #42-38, Torres de Bomboná, local 9901",
+    "es": {
+      "route": [
+        "Llega desde la parada del tranvía.",
+        "Busca el local 9901 y revisa la cartelera o la reserva.",
+        "Deja unos minutos para ubicar tu sala antes de que empiece el evento."
+      ]
+    },
+    "en": {
+      "route": [
+        "Walk over from the tram stop.",
+        "Find unit 9901 and check the program or your reservation.",
+        "Allow time to find your room before the event starts."
+      ]
+    },
+    "zh": {
+      "route": [
+        "从有轨电车站步行前往。",
+        "找到 9901 号，查看节目或预约凭证。",
+        "开演前预留时间，确认入场的厅。"
+      ]
+    }
+  },
+  "homero-manzi": {
+    "location": "Calle 48 #41-03, La Candelaria",
+    "es": {
+      "route": [
+        "Llega a la esquina de Calle 48 y Carrera 41.",
+        "Fíjate en los versos y los retratos del salón.",
+        "Escucha una selección de tangos y pregunta por las próximas actividades."
+      ]
+    },
+    "en": {
+      "route": [
+        "Find the corner of Calle 48 and Carrera 41.",
+        "Look for verses and portraits around the room.",
+        "Listen to a few tangos and ask about upcoming events."
+      ]
+    },
+    "zh": {
+      "route": [
+        "走到 Calle 48 与 Carrera 41 的街角。",
+        "进门看墙上的诗句和肖像。",
+        "听几首探戈，顺便问问近期活动。"
       ]
     }
   }

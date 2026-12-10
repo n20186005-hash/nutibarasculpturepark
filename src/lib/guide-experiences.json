@@ -928,5 +928,125 @@
       ]
     },
     "related": "escaleras-comuna-13"
+  },
+  "museo-de-geociencias": {
+    "related": "parque-natural-cerro-el-volador",
+    "es": {
+      "background": "Los ejemplares se incorporaron mediante trabajo de campo, donaciones e intercambios académicos. Las etiquetas ayudan a distinguir un mineral de la roca que lo contiene.",
+      "advice": "Lleva identificación para la portería y consulta al museo antes de llevar un grupo.",
+      "photo": "Prueba un ángulo oblicuo hacia las vitrinas para reducir los reflejos y sigue las indicaciones de sala.",
+      "faq": [
+        "¿Es una visita para niños?",
+        "Sí, elige unas pocas vitrinas y deja que comparen colores, formas y texturas a través del vidrio."
+      ]
+    },
+    "en": {
+      "background": "The specimens came from fieldwork, donations and academic exchanges. The labels help distinguish individual minerals from the rocks that contain them.",
+      "advice": "Bring identification for the campus gate and contact the museum before taking a group.",
+      "photo": "Angle your camera across the display glass to cut reflections, following gallery rules.",
+      "faq": [
+        "Is it suitable for children?",
+        "Yes. Pick a few cases and let children compare colours, shapes and textures through the glass."
+      ]
+    },
+    "zh": {
+      "background": "馆藏来自实地考察、捐赠及学术交换。读标签时，可以对照某种矿物和含有该矿物的岩石。",
+      "advice": "校门登记时备好身份证件，团体参观请事先联系馆方。",
+      "photo": "拍展柜时从斜侧取景可减少反光，按展厅规定拍摄。",
+      "faq": [
+        "适合带小朋友来吗？",
+        "适合。挑几组有明显差别的展柜，让孩子隔着玻璃比较颜色、形状和纹理。"
+      ]
+    }
+  },
+  "parque-gabo": {
+    "related": "mamm",
+    "es": {
+      "background": "El nombre recuerda al escritor Gabriel García Márquez. En una misma salida puedes combinar el paisaje del parque con una actividad sobre cómo se hace televisión.",
+      "advice": "Lleva al perro con correa y prescinde de las botellas de vidrio.",
+      "photo": "Desde el borde del sendero encuadra las copas de los árboles y el trazado del paseo sin bloquear el paso.",
+      "faq": [
+        "¿El paseo incluye los estudios de televisión?",
+        "El jardín es de acceso libre. Para conocer las instalaciones del canal, reserva el recorrido de Telemedellín por separado."
+      ]
+    },
+    "en": {
+      "background": "The name honours writer Gabriel García Márquez. You can pair a garden walk with a visit about how television is made.",
+      "advice": "Keep dogs on a leash and leave glass bottles at home.",
+      "photo": "Frame the canopy and curves of the paths from the edge of the walk, leaving space for people to pass.",
+      "faq": [
+        "Does the park visit include the TV studios?",
+        "The garden is open to the public. Book a separate Telemedellín tour to see the broadcaster’s facilities."
+      ]
+    },
+    "zh": {
+      "background": "公园以作家加夫列尔·加西亚·马尔克斯命名。散步之外，还可以把电视制作导览排进同一天。",
+      "advice": "带狗要牵绳，随身饮料避免用玻璃瓶装。",
+      "photo": "从步道边把树冠和蜿蜒的小路一起拍进去，留出行人通道。",
+      "faq": [
+        "逛公园可以进电视演播室吗？",
+        "花园免费开放。想参观电视台设施，可另约 Telemedellín 导览。"
+      ]
+    }
+  },
+  "ateneo-porfirio": {
+    "related": "la-pascasia",
+    "es": {
+      "background": "La corporación cultural nació en 1994. A sus montajes escénicos se suman actividades editoriales y encuentros musicales.",
+      "advice": "Guarda los datos de tu función y organiza el regreso antes de entrar a un espectáculo nocturno.",
+      "photo": "Fotografía la entrada desde el espacio peatonal y pregunta por las reglas antes de fotografiar una función.",
+      "faq": [
+        "¿Qué conviene consultar antes de llegar?",
+        "Si tienes interés en un montaje concreto, revisa el escenario, el precio y la hora de apertura de puertas."
+      ]
+    },
+    "en": {
+      "background": "The cultural organisation dates to 1994. It hosts music gatherings and publishes books alongside its stage productions.",
+      "advice": "Save your booking and plan how you will get back before entering an evening performance.",
+      "photo": "Photograph the entrance from the pedestrian area and ask about camera rules for the performance.",
+      "faq": [
+        "What should I check before arriving?",
+        "For a specific show, check the room, ticket price and when the doors open."
+      ]
+    },
+    "zh": {
+      "background": "文化协会成立于 1994 年。除了舞台演出，也开展出版和音乐交流活动。",
+      "advice": "看晚场前，把预约凭证和散场后的返程路线存好。",
+      "photo": "可从公共人行区拍入口；演出期间拍摄前先问场馆工作人员。",
+      "faq": [
+        "去之前要查什么？",
+        "想看指定演出时，先看所在厅、票价和开门时间。"
+      ]
+    }
+  },
+  "homero-manzi": {
+    "related": "salon-malaga",
+    "es": {
+      "background": "El nombre homenajea al compositor y poeta argentino. Las letras en las paredes ayudan a relacionar el tango cantado con la poesía.",
+      "advice": "Consulta la agenda antes de una visita nocturna y decide cómo volver al alojamiento.",
+      "photo": "Si el personal permite fotos, encuadra la rocola y los retratos sin incluir a otras mesas.",
+      "faq": [
+        "¿Hay baile todas las noches?",
+        "Consulta la programación del local si quieres coincidir con una actividad. La música grabada y la decoración dan contexto al tango durante la visita."
+      ]
+    },
+    "en": {
+      "background": "The name honours the Argentine composer and poet. Lyrics on the walls connect the songs with their poetic tradition.",
+      "advice": "Check the program before an evening visit and plan your ride back.",
+      "photo": "With the staff’s permission, frame the jukebox and portraits while leaving other tables out of the shot.",
+      "faq": [
+        "Is there dancing every evening?",
+        "Check the venue’s program if you want to catch a particular event. The recorded music and décor offer a way into tango on a regular visit."
+      ]
+    },
+    "zh": {
+      "background": "场馆以阿根廷作曲家、诗人奥梅罗·曼西命名。看过墙上的歌词，再听歌，更容易体会探戈的诗歌传统。",
+      "advice": "晚上到访前先查节目，并安排好回住宿的交通。",
+      "photo": "经工作人员同意，可把点唱机和墙上肖像一起拍进去，避开其他桌的客人。",
+      "faq": [
+        "每天晚上都有舞蹈活动吗？",
+        "想看特定活动，先查馆方日程。平时来访也可以通过点唱机和墙上陈设认识探戈。"
+      ]
+    }
   }
 }

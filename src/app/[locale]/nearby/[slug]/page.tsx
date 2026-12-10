@@ -7,6 +7,7 @@ import Header from '@/components/Header';
 import {getBaseUrl} from '@/lib/env';
 import {guides, labels, locales, type GuideLocale} from '@/lib/city-guides';
 import {accessTypes, guidePractical, lodging} from '@/lib/guide-practical';
+import {formatGuideRating, guideRatings} from '@/lib/guide-ratings';
 import {guideExperiences, visitLabels, visitDetails} from '@/lib/guide-visits';
 
 type Props = {params: Promise<{locale: GuideLocale; slug: string}>};
@@ -51,7 +52,11 @@ export default async function CityGuide({params}: Props) {
   const location = `${visit.location}, Medellín, Antioquia`;
   const official = ('visitSource' in place && place.visitSource) || place.source;
   const operator = practical.operator || official;
-  const map = 'https://www.google.com/maps/search/?api=1&query=' + encodeURIComponent(`${place.name}, ${visit.location}, Medellín, Colombia`);
+  const rating = guideRatings[slug];
+  const ratingText = rating && formatGuideRating(rating, locale);
+  const mapParams = new URLSearchParams({api: '1', query: `${place.name}, ${visit.location}, Medellín, Colombia`});
+  if (rating) mapParams.set('query_place_id', rating.placeId);
+  const map = 'https://www.google.com/maps/search/?' + mapParams;
   const previousAccess = localVisit?.access;
   const previousGeneric = 'Consulta horarios y condiciones de entrada en la ficha del lugar.';
   const hasPreviousAccess = Boolean(previousAccess && visit.es?.access !== previousGeneric);
@@ -102,13 +107,14 @@ export default async function CityGuide({params}: Props) {
         <p className="leading-relaxed mb-3">{hours}</p>
         <div className="flex flex-wrap gap-x-5 gap-y-2 text-sm">
           <a className="underline" href={map}>{t.map} · {text.title}</a>
-          <a className="underline" href={map}>{v.reviewsLink}</a>
+          <a className="underline" href={map}>{ratingText?.summary || v.reviewsLink}</a>
         </div>
       </div>
 
       <section id="about" className="mb-8 rounded-xl border p-5" style={{background:'var(--card-bg)', borderColor:'var(--border-color)'}}>
         <h2 className={headingClass}>{v.about(text.title)}</h2>
         <p className="leading-relaxed">{text.manager}</p>
+        <a className="mt-2 inline-block underline" href={operator}>{v.visitInfo}</a>
       </section>
 
       <figure className="mb-8">
@@ -143,6 +149,7 @@ export default async function CityGuide({params}: Props) {
       </section>
       <section className="mb-8">
         <h2 className={headingClass}>{v.transport}</h2>
+        <p className="font-medium mb-2">{practical.transit}</p>
         <p className="leading-relaxed">{text.walk}</p>
         <a className="underline" href={map}>{t.map}</a>
       </section>
@@ -169,6 +176,7 @@ export default async function CityGuide({params}: Props) {
       </section>
       <section className="mb-8">
         <h2 className={headingClass}>{v.reviews}</h2>
+        {ratingText && <p className="mb-2 leading-relaxed"><strong>{ratingText.summary}</strong> · {ratingText.source}</p>}
         <a className="underline" href={map}>{v.reviewsLink}</a>
       </section>
       <section className="mb-8">
