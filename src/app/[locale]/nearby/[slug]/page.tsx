@@ -48,6 +48,7 @@ export default async function CityGuide({params}: Props) {
   const experience = guideExperiences[slug];
   const localExperience = experience?.[locale];
   const practical = guidePractical[slug];
+  const transit = practical.localizedTransit?.[locale] || practical.transit;
   const observation = featuredGuideDetails[slug as keyof typeof featuredGuideDetails]?.[locale];
   const plan = featuredGuidePlanning[slug as keyof typeof featuredGuidePlanning]?.[locale];
   const detailLabels = {
@@ -85,7 +86,7 @@ export default async function CityGuide({params}: Props) {
     [v.location, location],
     [v.venueType, accessType.type[locale]],
     [v.visitLength, duration],
-    [v.reference, practical.transit],
+    [v.reference, transit],
     [v.official, <a key="official" className="underline" href={official}>{v.visitInfo}</a>],
   ];
   if (plan) {
@@ -195,7 +196,7 @@ export default async function CityGuide({params}: Props) {
       </section>
       <section className="mb-8">
         <h2 className={headingClass}>{v.transport}</h2>
-        <p className="font-medium mb-2">{practical.transit}</p>
+        <p className="font-medium mb-2">{transit}</p>
         <p className="leading-relaxed">{text.walk}</p>
         <a className="underline" href={observation ? directions : map}>{observation ? detailLabels.directions : t.map}</a>
       </section>

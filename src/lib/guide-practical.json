@@ -1048,7 +1048,11 @@
       "en": "Free admission.",
       "zh": "免费入馆。"
     },
-    "operator": "https://www.medellin.travel/museo-de-geociencias-de-la-universidad-nacional/?lang=en"
+    "operator": "https://www.medellin.travel/museo-de-geociencias-de-la-universidad-nacional/?lang=en",
+    "localizedTransit": {
+      "en": "Faculty of Mines · Robledo Campus",
+      "zh": "矿业学院 · 罗夫莱多校区"
+    }
   },
   "parque-gabo": {
     "kind": "park",
@@ -1075,7 +1079,11 @@
       "en": "Park admission is free. Telemedellín tours are booked separately.",
       "zh": "公园免费开放，电视台导览另行预约。"
     },
-    "operator": "https://telemedellin.tv/wp-content/uploads/2025/03/Politicas-y-condiciones-de-uso_Parque-Telemedellin-1.pdf"
+    "operator": "https://telemedellin.tv/wp-content/uploads/2025/03/Politicas-y-condiciones-de-uso_Parque-Telemedellin-1.pdf",
+    "localizedTransit": {
+      "en": "Industriales metro station · Carrera 43F",
+      "zh": "Industriales 地铁站 · Carrera 43F"
+    }
   },
   "ateneo-porfirio": {
     "kind": "event",
@@ -1102,7 +1110,11 @@
       "en": "Check the individual event listing for price or reservation details.",
       "zh": "票价及预约办法见各场活动页面。"
     },
-    "operator": "https://ateneomedellin.com/"
+    "operator": "https://ateneomedellin.com/",
+    "localizedTransit": {
+      "en": "Pabellón del Agua EPM tram stop",
+      "zh": "Pabellón del Agua EPM 有轨电车站"
+    }
   },
   "homero-manzi": {
     "kind": "dining",
@@ -1129,7 +1141,11 @@
       "en": "Check the event price and budget separately for anything you order.",
       "zh": "指定活动的费用请查馆方公告，饮食消费另计。"
     },
-    "operator": "https://www.instagram.com/homeromanzi1987/"
+    "operator": "https://www.instagram.com/homeromanzi1987/",
+    "localizedTransit": {
+      "en": "Pabellón del Agua EPM tram stop",
+      "zh": "Pabellón del Agua EPM 有轨电车站"
+    }
   },
   "parque-lineal-ciudad-del-rio": {
     "kind": "park",
@@ -1146,7 +1162,11 @@
       "en": "For a neighborhood photograph, use the path along the edge to frame the lawn, museum and newer buildings together.",
       "zh": "想拍出街区的变化，可在边缘步道把草坪、博物馆和新楼同时纳入画面。"
     },
-    "operator": "https://www.elmamm.org/alquiler-de-espacios/parque-lineal/"
+    "operator": "https://www.elmamm.org/alquiler-de-espacios/parque-lineal/",
+    "localizedTransit": {
+      "en": "Industriales metro station",
+      "zh": "Industriales 地铁站"
+    }
   },
   "parque-lineal-la-presidenta": {
     "kind": "park",
@@ -1163,7 +1183,11 @@
       "en": "At a marked crossing, frame the creek beneath the branches while keeping the railing clear for people passing.",
       "zh": "从标明的越溪处把树枝下的溪水拍进去，在栏杆旁留足通行空间。"
     },
-    "operator": "https://www.medellin.gov.co/es/?p=531163"
+    "operator": "https://www.medellin.gov.co/es/?p=531163",
+    "localizedTransit": {
+      "en": "El Poblado Park · Avenida El Poblado",
+      "zh": "波夫拉多公园 · Avenida El Poblado"
+    }
   },
   "puente-de-guayaquil": {
     "kind": "street",
@@ -1180,7 +1204,11 @@
       "en": "From the pedestrian approach, an oblique angle separates the bridge's arches visually from the modern roads.",
       "zh": "从行人入口斜侧取景，让桥拱与现代道路在画面中分开。"
     },
-    "operator": "https://www.medellin.gov.co/es/sala-de-prensa/noticias/sabe-cual-es-el-puente-mas-antiguo-de-medellin/"
+    "operator": "https://www.medellin.gov.co/es/sala-de-prensa/noticias/sabe-cual-es-el-puente-mas-antiguo-de-medellin/",
+    "localizedTransit": {
+      "en": "Industriales metro station · Calle 32",
+      "zh": "Industriales 地铁站 · Calle 32"
+    }
   },
   "iglesia-san-antonio-centro": {
     "kind": "church",
@@ -1197,7 +1225,11 @@
       "en": "In the square, align the main doorway with the façade. Ask before photographing the organ indoors.",
       "zh": "在广场对准正门取景。若想拍室内管风琴，先征询堂方意见。"
     },
-    "operator": "https://arqmedellin.co/parroquias/"
+    "operator": "https://arqmedellin.co/parroquias/",
+    "localizedTransit": {
+      "en": "San Antonio metro station",
+      "zh": "San Antonio 地铁站"
+    }
   },
   "iglesia-san-jose-centro": {
     "kind": "church",
@@ -1214,7 +1246,11 @@
       "en": "Put the edge of the fountain in the foreground to give the church scale, keeping off the tram tracks.",
       "zh": "把喷泉边缘放在前景，衬出教堂尺度，取景时站在人行区域。"
     },
-    "operator": "https://arqmedellin.co/parroquias/san-jose-centro/"
+    "operator": "https://arqmedellin.co/parroquias/san-jose-centro/",
+    "localizedTransit": {
+      "en": "San José tram stop",
+      "zh": "San José 有轨电车站"
+    }
   },
   "paraninfo-san-ignacio": {
     "kind": "calendar",
@@ -1231,7 +1267,11 @@
       "en": "From the square, center the main columns and use the trees to either side to frame the façade.",
       "zh": "从广场把正面立柱放在中轴，用两侧树木框住建筑。"
     },
-    "operator": "https://www.udea.edu.co/wps/portal/udea/web/inicio/cultura/centros-cultura/Contenido/asMenuLateral/paraninfo"
+    "operator": "https://www.udea.edu.co/wps/portal/udea/web/inicio/cultura/centros-cultura/Contenido/asMenuLateral/paraninfo",
+    "localizedTransit": {
+      "en": "San José tram stop",
+      "zh": "San José 有轨电车站"
+    }
   },
   "claustro-comfama": {
     "kind": "calendar",
@@ -1253,6 +1293,10 @@
       "es": "Espacios de uso libre: lunes a sábado 8:00–21:00 y domingos 8:00–17:00. Biblioteca: lunes a viernes 8:00–19:00, sábados 8:00–17:00 y domingos 9:00–15:00. Cierra en festivos. Cada actividad sigue su propia agenda.",
       "en": "Public spaces: Monday–Saturday 8 am–9 pm and Sunday 8 am–5 pm. Library: Monday–Friday 8 am–7 pm, Saturday 8 am–5 pm and Sunday 9 am–3 pm. Closed on public holidays. Events follow their own schedules.",
       "zh": "公共空间周一至周六 8:00–21:00、周日 8:00–17:00。图书馆周一至周五 8:00–19:00、周六 8:00–17:00、周日 9:00–15:00。公共假日关闭。各项活动另按对应日程开放。"
+    },
+    "localizedTransit": {
+      "en": "San José tram stop · Pabellón del Agua EPM tram stop",
+      "zh": "San José 有轨电车站 · Pabellón del Agua EPM 有轨电车站"
     }
   },
   "iglesia-san-ignacio-loyola": {
@@ -1270,7 +1314,11 @@
       "en": "From the square, compare a head-on frame of the entrance with a side view that includes its neighbor.",
       "zh": "可在广场拍一张正门正视图，再从侧面把相邻的历史建筑拍进去。"
     },
-    "operator": "https://arqmedellin.co/parroquias/san-ignacio-de-loyola/"
+    "operator": "https://arqmedellin.co/parroquias/san-ignacio-de-loyola/",
+    "localizedTransit": {
+      "en": "San José tram stop",
+      "zh": "San José 有轨电车站"
+    }
   },
   "teatro-matacandelas": {
     "kind": "event",
@@ -1287,7 +1335,11 @@
       "en": "The sign on the Bomboná house identifies the venue in a street photograph. Follow the performance's rules indoors.",
       "zh": "街拍时把邦博纳住宅外的剧院招牌拍进去。进厅后遵守该场演出的拍摄规则。"
     },
-    "operator": "https://www.matacandelas.com/ubicacion/"
+    "operator": "https://www.matacandelas.com/ubicacion/",
+    "localizedTransit": {
+      "en": "San José tram stop",
+      "zh": "San José 有轨电车站"
+    }
   },
   "teatro-popular-medellin": {
     "kind": "event",
@@ -1304,7 +1356,11 @@
       "en": "Frame number 41-13 and the program sign to show the correct venue door.",
       "zh": "拍 41-13 号门牌和剧院节目告示，画面能清楚显示正确入口。"
     },
-    "operator": "https://www.teatropopulardemedellin.com/"
+    "operator": "https://www.teatropopulardemedellin.com/",
+    "localizedTransit": {
+      "en": "Pabellón del Agua EPM tram stop",
+      "zh": "Pabellón del Agua EPM 有轨电车站"
+    }
   },
   "teatro-agite": {
     "kind": "event",
@@ -1321,7 +1377,11 @@
       "en": "The 39A-30 sign is the best arrival marker. If taking children, plan around the advertised show length.",
       "zh": "39A-30 招牌最容易辨认。亲子到访时，可按节目公布的演出时长安排行程。"
     },
-    "operator": "https://www.comfama.com/convenios/cultura/agite-teatro/"
+    "operator": "https://www.comfama.com/convenios/cultura/agite-teatro/",
+    "localizedTransit": {
+      "en": "Bicentenario tram stop",
+      "zh": "Bicentenario 有轨电车站"
+    }
   },
   "palacio-bellas-artes": {
     "kind": "calendar",
@@ -1338,7 +1398,11 @@
       "en": "When the auditorium is open and photography is allowed, the seating area gives a centered view of the ceiling lines.",
       "zh": "礼堂对外开放且允许拍照时，从观众席看天花线条最对称。"
     },
-    "operator": "https://bellasartesmed.edu.co/contact/"
+    "operator": "https://bellasartesmed.edu.co/contact/",
+    "localizedTransit": {
+      "en": "Pabellón del Agua EPM tram stop",
+      "zh": "Pabellón del Agua EPM 有轨电车站"
+    }
   },
   "parque-del-periodista": {
     "kind": "park",
@@ -1435,7 +1499,11 @@
       "en": "Photograph the white front straight on from the forecourt, then step to the side to show the molding in relief.",
       "zh": "在前庭正对教堂拍白色立面，再移向侧边拍出线脚的立体感。"
     },
-    "operator": "https://arqmedellin.co/parroquias/la-veracruz/"
+    "operator": "https://arqmedellin.co/parroquias/la-veracruz/",
+    "localizedTransit": {
+      "en": "Parque Berrío metro station",
+      "zh": "Parque Berrío 地铁站"
+    }
   },
   "edificio-victor-bedout": {
     "kind": "facade",
@@ -1451,6 +1519,10 @@
       "es": "Usa el zoom desde la acera para acercar las tres cabezas sin perder el remate de ladrillo.",
       "en": "Use a zoom from the pavement to bring the three heads closer while keeping the brick crown in the frame.",
       "zh": "站在人行道拉近焦距，拍清三尊头像，也把顶部砖墙留在画面里。"
+    },
+    "localizedTransit": {
+      "en": "Parque Berrío metro station",
+      "zh": "Parque Berrío 地铁站"
     }
   },
   "casa-centro-cultural": {
@@ -1468,7 +1540,11 @@
       "en": "From the pavement, look for a frame that includes both the balcony and the blue window frames.",
       "zh": "在人行道找能同时拍到露台和蓝色窗框的位置。"
     },
-    "operator": "https://www.instagram.com/lacasacentro/"
+    "operator": "https://www.instagram.com/lacasacentro/",
+    "localizedTransit": {
+      "en": "Parque Berrío metro station · Junín",
+      "zh": "Parque Berrío 地铁站 · Junín"
+    }
   },
   "salon-versalles": {
     "kind": "dining",
@@ -1485,7 +1561,11 @@
       "en": "For a photograph, look at the wall details from your table and keep other diners out of the frame.",
       "zh": "可在自己桌边拍墙上陈设，尽量避开其他用餐客人。"
     },
-    "operator": "https://www.medellin.travel/salon-versalles/"
+    "operator": "https://www.medellin.travel/salon-versalles/",
+    "localizedTransit": {
+      "en": "Parque Berrío metro station · Junín pedestrian street",
+      "zh": "Parque Berrío 地铁站 · 胡宁步行街"
+    }
   },
   "reposteria-astor-junin": {
     "kind": "dining",
@@ -1512,6 +1592,10 @@
       "es": "Se paga lo que pidas en mostrador o a la mesa, según el menú de la sucursal Junín.",
       "en": "Pay for what you order at the counter or at a table, at the prices on the Junín branch menu.",
       "zh": "在柜台或入座后按胡宁街分店的菜单点单付费。"
+    },
+    "localizedTransit": {
+      "en": "Parque Berrío metro station · Junín pedestrian street",
+      "zh": "Parque Berrío 地铁站 · 胡宁步行街"
     }
   },
   "solar-del-aguila": {
@@ -1529,7 +1613,11 @@
       "en": "At a public event, frame the garden installations from the path and leave access to the stage clear.",
       "zh": "参加公开活动时，从步道拍花园装置，留出通往演出区的道路。"
     },
-    "operator": "https://infolocal.comfenalcoantioquia.com/index.php/solar-del-aguila"
+    "operator": "https://infolocal.comfenalcoantioquia.com/index.php/solar-del-aguila",
+    "localizedTransit": {
+      "en": "Prado metro station",
+      "zh": "Prado 地铁站"
+    }
   },
   "palacio-egipcio": {
     "kind": "calendar",
@@ -1546,7 +1634,11 @@
       "en": "Step back along the pavement to include the columns and upper façade in a single frame.",
       "zh": "沿人行道后退，让立柱和立面上部进入同一张照片。"
     },
-    "operator": "https://palacioegipcio.wixsite.com/info/somos"
+    "operator": "https://palacioegipcio.wixsite.com/info/somos",
+    "localizedTransit": {
+      "en": "Prado metro station",
+      "zh": "Prado 地铁站"
+    }
   },
   "casa-del-patrimonio-prado": {
     "kind": "calendar",
@@ -1563,7 +1655,11 @@
       "en": "From the corner, frame the house diagonally so the tall windows on both sides are visible.",
       "zh": "在转角斜拍，可同时呈现房屋两面的高窗。"
     },
-    "operator": "https://agenda.patrimoniomedellin.gov.co/programas/casa-del-patrimonio/contacto/"
+    "operator": "https://agenda.patrimoniomedellin.gov.co/programas/casa-del-patrimonio/contacto/",
+    "localizedTransit": {
+      "en": "Prado metro station",
+      "zh": "Prado 地铁站"
+    }
   },
   "iglesia-espiritu-santo-prado": {
     "kind": "church",
@@ -1580,7 +1676,11 @@
       "en": "If photography is allowed indoors, frame the ceiling from the aisle and keep the passage clear during services.",
       "zh": "堂方允许时从过道拍天花，礼拜期间不要占用通行位置。"
     },
-    "operator": "https://arqmedellin.co/parroquias/el-espiritu-santo/"
+    "operator": "https://arqmedellin.co/parroquias/el-espiritu-santo/",
+    "localizedTransit": {
+      "en": "Prado metro station · Calle 63",
+      "zh": "Prado 地铁站 · Calle 63"
+    }
   },
   "casa-tres-patios": {
     "kind": "calendar",
@@ -1597,6 +1697,10 @@
       "en": "Frame the entrance from Carrera 50A. Ask the foundation before photographing a workshop or its participants.",
       "zh": "从 Carrera 50A 拍入口。想拍工作坊或参加者时，先向基金会征询。"
     },
-    "operator": "https://www.casatrespatios.org/"
+    "operator": "https://www.casatrespatios.org/",
+    "localizedTransit": {
+      "en": "Prado metro station · Carrera 50A",
+      "zh": "Prado 地铁站 · Carrera 50A"
+    }
   }
 }

@@ -7,6 +7,7 @@ type Practical = {
   zone: string;
   duration: string;
   transit: string;
+  localizedTransit?: Partial<Localized>;
   tips: Localized;
   photography?: Localized;
   hours?: Localized;

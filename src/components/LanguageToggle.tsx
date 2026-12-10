@@ -1,7 +1,7 @@
 'use client';
 
 import { useLocale } from 'next-intl';
-import { useRouter, usePathname, routing } from '@/i18n/routing';
+import { usePathname, routing } from '@/i18n/routing';
 import { useState, useRef, useEffect } from 'react';
 
 const labels: Record<string, string> = {
@@ -10,10 +10,15 @@ const labels: Record<string, string> = {
   es: 'Español',
 };
 
+const switchLabels: Record<string, string> = {
+  zh: '切换语言',
+  en: 'Switch language',
+  es: 'Cambiar idioma',
+};
+
 export default function LanguageToggle() {
   const locale = useLocale();
   const pathname = usePathname();
-  const router = useRouter();
   const [open, setOpen] = useState(false);
   const ref = useRef<HTMLDivElement>(null);
 
@@ -42,7 +47,7 @@ export default function LanguageToggle() {
           background: 'var(--tag-bg)',
           color: 'var(--tag-text)',
         }}
-        aria-label="Switch language"
+        aria-label={switchLabels[locale]}
       >
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round">
           <circle cx="12" cy="12" r="10"/>
@@ -63,6 +68,7 @@ export default function LanguageToggle() {
           {routing.locales.map((loc) => (
             <button
               key={loc}
+              lang={loc}
               onClick={() => handleLanguageChange(loc)}
               className="w-full text-left px-4 py-2.5 text-sm transition-colors block"
               style={{
