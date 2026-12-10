@@ -1130,5 +1130,456 @@
       "zh": "指定活动的费用请查馆方公告，饮食消费另计。"
     },
     "operator": "https://www.instagram.com/homeromanzi1987/"
+  },
+  "parque-lineal-ciudad-del-rio": {
+    "kind": "park",
+    "zone": "poblado",
+    "duration": "35",
+    "transit": "Metro Industriales",
+    "tips": {
+      "es": "Reserva la franja verde para antes o después de tu entrada al museo; si hay evento al aire libre, verifica qué camino sigue abierto.",
+      "en": "Use the green strip before or after museum admission. During an outdoor event, check which path remains open.",
+      "zh": "把绿地散步安排在进馆前或出馆后。遇到户外活动时，看现场哪些步道可以通行。"
+    },
+    "photography": {
+      "es": "Para una foto del barrio, usa el camino del borde para enmarcar juntos el césped, el museo y los edificios nuevos.",
+      "en": "For a neighborhood photograph, use the path along the edge to frame the lawn, museum and newer buildings together.",
+      "zh": "想拍出街区的变化，可在边缘步道把草坪、博物馆和新楼同时纳入画面。"
+    },
+    "operator": "https://www.elmamm.org/alquiler-de-espacios/parque-lineal/"
+  },
+  "parque-lineal-la-presidenta": {
+    "kind": "park",
+    "zone": "poblado",
+    "duration": "35",
+    "transit": "Parque El Poblado · Avenida El Poblado",
+    "tips": {
+      "es": "Si el camino por la quebrada está mojado, aprovecha los tramos accesibles desde la avenida y evita acercarte al cauce.",
+      "en": "If the creek path is wet, stick to the sections accessible from the avenue and keep clear of the watercourse.",
+      "zh": "溪边步道潮湿时，可选能从大道直接进出的路段，走在指定步道上。"
+    },
+    "photography": {
+      "es": "Desde un cruce señalizado, encuadra el cauce bajo las ramas y deja siempre libre el paso por la baranda.",
+      "en": "At a marked crossing, frame the creek beneath the branches while keeping the railing clear for people passing.",
+      "zh": "从标明的越溪处把树枝下的溪水拍进去，在栏杆旁留足通行空间。"
+    },
+    "operator": "https://www.medellin.gov.co/es/?p=531163"
+  },
+  "puente-de-guayaquil": {
+    "kind": "street",
+    "zone": "belen",
+    "duration": "20",
+    "transit": "Metro Industriales · Calle 32",
+    "tips": {
+      "es": "Distingue el puente histórico del corredor de vehículos en Calle 32; toma el acceso peatonal señalizado.",
+      "en": "Distinguish the historic bridge from the Calle 32 road crossing and use the marked pedestrian approach.",
+      "zh": "留意 Calle 32 的机动车跨河通道和古桥分开，沿标明的行人入口前往。"
+    },
+    "photography": {
+      "es": "Busca un ángulo oblicuo desde la aproximación peatonal para separar visualmente los arcos del puente y las vías modernas.",
+      "en": "From the pedestrian approach, an oblique angle separates the bridge's arches visually from the modern roads.",
+      "zh": "从行人入口斜侧取景，让桥拱与现代道路在画面中分开。"
+    },
+    "operator": "https://www.medellin.gov.co/es/sala-de-prensa/noticias/sabe-cual-es-el-puente-mas-antiguo-de-medellin/"
+  },
+  "iglesia-san-antonio-centro": {
+    "kind": "church",
+    "zone": "centro",
+    "duration": "20",
+    "transit": "Metro San Antonio",
+    "tips": {
+      "es": "Para una visita corta, combina la nave con el espacio de memoria de la plaza y deja las dos paradas para el mismo día.",
+      "en": "For a short visit, pair the nave with the memorial space in the square on the same day.",
+      "zh": "行程紧时，可把中殿与广场上的纪念空间排在同一段步行路线。"
+    },
+    "photography": {
+      "es": "En la plaza, alinea la puerta central con la fachada; dentro, pregunta antes de fotografiar el órgano.",
+      "en": "In the square, align the main doorway with the façade. Ask before photographing the organ indoors.",
+      "zh": "在广场对准正门取景。若想拍室内管风琴，先征询堂方意见。"
+    },
+    "operator": "https://arqmedellin.co/parroquias/"
+  },
+  "iglesia-san-jose-centro": {
+    "kind": "church",
+    "zone": "centro",
+    "duration": "25",
+    "transit": "Tranvía San José",
+    "tips": {
+      "es": "Al combinar templo y tranvía, cruza por el paso peatonal y deja unos minutos para mirar la fuente antes de entrar.",
+      "en": "When combining the church with a tram ride, use a marked crossing and leave a few minutes for the fountain.",
+      "zh": "坐电车去教堂，过街请走指定人行通道，进门前留几分钟看喷泉。"
+    },
+    "photography": {
+      "es": "Incluye el borde de la fuente en primer plano para dar escala a la iglesia, sin usar los carriles del tranvía como punto de toma.",
+      "en": "Put the edge of the fountain in the foreground to give the church scale, keeping off the tram tracks.",
+      "zh": "把喷泉边缘放在前景，衬出教堂尺度，取景时站在人行区域。"
+    },
+    "operator": "https://arqmedellin.co/parroquias/san-jose-centro/"
+  },
+  "paraninfo-san-ignacio": {
+    "kind": "calendar",
+    "zone": "centro",
+    "duration": "35",
+    "transit": "Tranvía San José",
+    "tips": {
+      "es": "Para entrar a un acto universitario, lleva el nombre del evento y confirma el acceso desde la plaza con la organización.",
+      "en": "For a university event, bring the event name and confirm the entrance from the square with its organizers.",
+      "zh": "参加大学活动时存好活动名称，向主办方确认从广场进场的入口。"
+    },
+    "photography": {
+      "es": "Desde la plaza, coloca las columnas centrales en el eje del encuadre y usa los árboles laterales como marco.",
+      "en": "From the square, center the main columns and use the trees to either side to frame the façade.",
+      "zh": "从广场把正面立柱放在中轴，用两侧树木框住建筑。"
+    },
+    "operator": "https://www.udea.edu.co/wps/portal/udea/web/inicio/cultura/centros-cultura/Contenido/asMenuLateral/paraninfo"
+  },
+  "claustro-comfama": {
+    "kind": "calendar",
+    "zone": "centro",
+    "duration": "50",
+    "transit": "Tranvía San José · Pabellón del Agua EPM",
+    "tips": {
+      "es": "El acceso a los espacios de uso libre y la inscripción a un taller se organizan por separado; guarda la reserva si vas a una actividad.",
+      "en": "Public areas and workshop registration work separately. Keep your reservation handy if attending an activity.",
+      "zh": "公共空间可按开放时间到访，工作坊按活动规定报名。参加活动时备好预约凭证。"
+    },
+    "photography": {
+      "es": "Si el patio está abierto, mira desde el borde de la galería para captar el patio y su relación con los corredores.",
+      "en": "If the courtyard is open, stand at the edge of the gallery to capture the court and its surrounding corridors.",
+      "zh": "庭院开放时，在廊边取景，把庭院和周围回廊一起带入画面。"
+    },
+    "operator": "https://www.comfama.com/cultura-y-ocio/centros-culturales/claustro/",
+    "hours": {
+      "es": "Uso libre: lunes a sábado 8:00–21:00 y domingos 8:00–17:00. Cierra en festivos. Biblioteca y actividades tienen horarios propios.",
+      "en": "Public spaces: Monday–Saturday 8 am–9 pm and Sunday 8 am–5 pm. Closed on public holidays. Library and event hours are separate.",
+      "zh": "公共空间周一至周六 8:00–21:00、周日 8:00–17:00，公共假日休息。图书馆和活动另有时段。"
+    }
+  },
+  "iglesia-san-ignacio-loyola": {
+    "kind": "church",
+    "zone": "centro",
+    "duration": "25",
+    "transit": "Tranvía San José",
+    "tips": {
+      "es": "La iglesia tiene su propia puerta entre el Paraninfo y Comfama. Usa el acceso del templo y deja las salas culturales para otra parada.",
+      "en": "The church has its own door between the Paraninfo and Comfama. Use the church entrance and allow a separate stop for the cultural rooms.",
+      "zh": "教堂有单独入口，位于大学礼堂与 Comfama 之间。进教堂走本堂入口，文化场馆另作一站。"
+    },
+    "photography": {
+      "es": "En la plaza, compara una toma frontal de la portada con otra lateral que deje ver el edificio vecino.",
+      "en": "From the square, compare a head-on frame of the entrance with a side view that includes its neighbor.",
+      "zh": "可在广场拍一张正门正视图，再从侧面把相邻的历史建筑拍进去。"
+    },
+    "operator": "https://arqmedellin.co/parroquias/san-ignacio-de-loyola/"
+  },
+  "teatro-matacandelas": {
+    "kind": "event",
+    "zone": "centro",
+    "duration": "90",
+    "transit": "Tranvía San José",
+    "tips": {
+      "es": "Para una función nocturna, guarda el número 43-47 y planea el regreso antes de entrar en la casa.",
+      "en": "For an evening performance, save number 43-47 and plan your ride back before entering the house.",
+      "zh": "看晚场时把 43-47 号存进地图，入场前先安排散场后的返程。"
+    },
+    "photography": {
+      "es": "El aviso de la casa de Bomboná identifica la sede en una toma de calle. Dentro sigue la política de la función.",
+      "en": "The sign on the Bomboná house identifies the venue in a street photograph. Follow the performance's rules indoors.",
+      "zh": "街拍时把邦博纳住宅外的剧院招牌拍进去。进厅后遵守该场演出的拍摄规则。"
+    },
+    "operator": "https://www.matacandelas.com/ubicacion/"
+  },
+  "teatro-popular-medellin": {
+    "kind": "event",
+    "zone": "centro",
+    "duration": "90",
+    "transit": "Tranvía Pabellón del Agua EPM",
+    "tips": {
+      "es": "Los cursos y funciones tienen convocatorias distintas. Comprueba que tu reserva corresponde a la función y al día correctos.",
+      "en": "Courses and performances have separate listings. Check that your reservation matches the right show and date.",
+      "zh": "课程与演出各有报名办法，确认凭证对应的是正确日期和场次。"
+    },
+    "photography": {
+      "es": "Encuadra el número 41-13 y el anuncio de cartelera en vez de usar la fachada del local vecino.",
+      "en": "Frame number 41-13 and the program sign to show the correct venue door.",
+      "zh": "拍 41-13 号门牌和剧院节目告示，画面能清楚显示正确入口。"
+    },
+    "operator": "https://www.teatropopulardemedellin.com/"
+  },
+  "teatro-agite": {
+    "kind": "event",
+    "zone": "centro",
+    "duration": "75",
+    "transit": "Tranvía Bicentenario",
+    "tips": {
+      "es": "Consulta la edad recomendada, especialmente para funciones de teatro gestual en familia.",
+      "en": "Check the recommended age, especially for a family outing to a physical-theater show.",
+      "zh": "带孩子看肢体剧时，先查该场推荐的年龄范围。"
+    },
+    "photography": {
+      "es": "El aviso 39A-30 sirve como referencia de llegada. Si vas con niños, calcula el tiempo según la función anunciada.",
+      "en": "The 39A-30 sign is the best arrival marker. If taking children, plan around the advertised show length.",
+      "zh": "39A-30 招牌最容易辨认。亲子到访时，可按节目公布的演出时长安排行程。"
+    },
+    "operator": "https://www.comfama.com/convenios/cultura/agite-teatro/"
+  },
+  "palacio-bellas-artes": {
+    "kind": "calendar",
+    "zone": "centro",
+    "duration": "40",
+    "transit": "Tranvía Pabellón del Agua EPM",
+    "tips": {
+      "es": "Comprueba que tu evento se celebra en el Palacio de La Playa: Bellas Artes cuenta con más de una sede.",
+      "en": "Check that your event is at the palace on La Playa. Bellas Artes uses more than one site.",
+      "zh": "美术大学基金会有多处校址，要确认所选活动在拉普拉亚大道的美术宫举行。"
+    },
+    "photography": {
+      "es": "Cuando el auditorio esté abierto al público y se permita fotografiar, la platea da una vista centrada de las líneas del techo.",
+      "en": "When the auditorium is open and photography is allowed, the seating area gives a centered view of the ceiling lines.",
+      "zh": "礼堂对外开放且允许拍照时，从观众席看天花线条最对称。"
+    },
+    "operator": "https://bellasartesmed.edu.co/contact/"
+  },
+  "parque-del-periodista": {
+    "kind": "park",
+    "zone": "centro",
+    "duration": "20",
+    "transit": "Avenida La Playa · Carrera 43",
+    "tips": {
+      "es": "Dedica unos minutos a la pieza de Villatina antes de seguir el recorrido de La Playa.",
+      "en": "Spend a few minutes with the Villatina memorial before returning to your La Playa walk.",
+      "zh": "沿拉普拉亚大道继续走之前，可留几分钟安静看比利亚蒂纳纪念像。"
+    },
+    "photography": {
+      "es": "Observa la escultura desde el sendero y deja espacio a quien se acerque a leer o recordar.",
+      "en": "View the sculpture from the path, leaving room for others to come closer to read or reflect.",
+      "zh": "站在步道观察雕像，给近前阅读或悼念的人留出空间。"
+    },
+    "operator": "https://www.medellin.gov.co/es/"
+  },
+  "centro-colombo-americano": {
+    "kind": "calendar",
+    "zone": "centro",
+    "duration": "60",
+    "transit": "Avenida La Playa · Carrera 45",
+    "tips": {
+      "es": "Los horarios de proyección pueden ser distintos de los de recepción. Consulta la sala y el idioma o subtítulos de la película.",
+      "en": "Screening times can differ from reception hours. Check the room, language and subtitles for the film.",
+      "zh": "放映时段可能与接待处办公时段不同，出发前查厅号、影片语言和字幕。"
+    },
+    "photography": {
+      "es": "La marquesina de la entrada permite encuadrar el nombre de la sala y el programa sin fotografiar al público dentro.",
+      "en": "The entrance marquee lets you frame the cinema name and program without including the audience indoors.",
+      "zh": "在入口拍灯光招牌，就能留下影院名称和节目，也不打扰厅内观众。"
+    },
+    "operator": "https://www.colombomedellin.edu.co/"
+  },
+  "centro-cultural-camara": {
+    "kind": "calendar",
+    "zone": "centro",
+    "duration": "35",
+    "transit": "Avenida La Playa · Calle 53",
+    "tips": {
+      "es": "Las citas de trámites empresariales y las actividades culturales usan agendas diferentes. Pregunta por la exposición concreta.",
+      "en": "Business services and cultural activities have separate calendars. Ask for the exhibition by name.",
+      "zh": "企业业务预约与文化活动日程分开，询问时可直接报展览名称。"
+    },
+    "photography": {
+      "es": "Pregunta en recepción qué obras y salas pueden fotografiarse. Para una foto exterior, usa la acera de Calle 53.",
+      "en": "Ask reception which rooms and works allow photography. Use the Calle 53 pavement for an exterior shot.",
+      "zh": "先问接待处哪些展厅和作品可拍摄。拍外观可在 Calle 53 人行道取景。"
+    },
+    "operator": "https://www.camaramedellin.com.co/"
+  },
+  "casa-barrientos": {
+    "kind": "library",
+    "zone": "centro",
+    "duration": "40",
+    "transit": "Avenida La Playa · Carrera 45",
+    "tips": {
+      "es": "Si llegas con un grupo escolar, consulta a la biblioteca cómo inscribirlo. Una visita familiar se puede centrar en la lectura compartida.",
+      "en": "For a school group, ask the library about registration. A family visit can focus on reading together.",
+      "zh": "学校团体先向馆方询问预约办法，家庭到访可留时间一起读书。"
+    },
+    "photography": {
+      "es": "El jardín delantero deja ver la casa completa. Evita incluir a niños que participen en las actividades de lectura.",
+      "en": "The front garden gives a full view of the house. Keep children attending reading activities out of photographs.",
+      "zh": "从前花园能看清房屋全貌，拍摄时避开参加阅读活动的儿童。"
+    },
+    "operator": "https://www.medellin.gov.co/es/sala-de-prensa/noticias/conglo_proyectos_est/restauracion-de-la-casa-barrientos/"
+  },
+  "iglesia-la-veracruz": {
+    "kind": "church",
+    "zone": "centro",
+    "duration": "20",
+    "transit": "Metro Parque Berrío",
+    "tips": {
+      "es": "Si se está celebrando misa, empieza por la portada exterior y deja la nave para cuando termine el oficio.",
+      "en": "If a service is under way, start with the exterior and allow time for it to end before seeing the nave.",
+      "zh": "举行弥撒时先看外部正门，等仪式结束后再考虑进去看中殿。"
+    },
+    "photography": {
+      "es": "La fachada blanca se puede fotografiar de frente desde el atrio. Da un paso lateral para mostrar el relieve de sus molduras.",
+      "en": "Photograph the white front straight on from the forecourt, then step to the side to show the molding in relief.",
+      "zh": "在前庭正对教堂拍白色立面，再移向侧边拍出线脚的立体感。"
+    },
+    "operator": "https://arqmedellin.co/parroquias/la-veracruz/"
+  },
+  "edificio-victor-bedout": {
+    "kind": "facade",
+    "zone": "centro",
+    "duration": "15",
+    "transit": "Metro Parque Berrío",
+    "tips": {
+      "es": "Haz la parada desde la acera. Los comercios y espacios interiores tienen su propio acceso.",
+      "en": "Make this stop from the pavement. Shops and interior spaces have their own entry arrangements.",
+      "zh": "从公共人行道观看即可，店铺和建筑内部按各自规定出入。"
+    },
+    "photography": {
+      "es": "Usa el zoom desde la acera para acercar las tres cabezas sin perder el remate de ladrillo.",
+      "en": "Use a zoom from the pavement to bring the three heads closer while keeping the brick crown in the frame.",
+      "zh": "站在人行道拉近焦距，拍清三尊头像，也把顶部砖墙留在画面里。"
+    }
+  },
+  "casa-centro-cultural": {
+    "kind": "calendar",
+    "zone": "centro",
+    "duration": "40",
+    "transit": "Metro Parque Berrío · Junín",
+    "tips": {
+      "es": "Revisa la agenda del día antes de contar con un taller y pregunta si la entrada es por orden de llegada.",
+      "en": "Check the daily program before planning on a workshop and ask whether admission is first come, first served.",
+      "zh": "想参加工作坊，先查当天日程并询问是否按到场次序入场。"
+    },
+    "photography": {
+      "es": "Desde la acera busca un encuadre que muestre a la vez el balcón y los marcos azules de las ventanas.",
+      "en": "From the pavement, look for a frame that includes both the balcony and the blue window frames.",
+      "zh": "在人行道找能同时拍到露台和蓝色窗框的位置。"
+    },
+    "operator": "https://www.instagram.com/lacasacentro/"
+  },
+  "salon-versalles": {
+    "kind": "dining",
+    "zone": "centro",
+    "duration": "35",
+    "transit": "Metro Parque Berrío · Pasaje Junín",
+    "tips": {
+      "es": "Si vas a sentarte, reserva la pausa para después de recorrer Junín o antes de subir hacia el Parque Bolívar.",
+      "en": "For a sit-down break, stop after exploring Junín or before continuing towards Bolívar Park.",
+      "zh": "想坐下来休息，可安排在逛完胡宁街后，或继续往玻利瓦尔公园前。"
+    },
+    "photography": {
+      "es": "Para una foto, mira primero las paredes desde tu mesa y evita dirigir la cámara a otros comensales.",
+      "en": "For a photograph, look at the wall details from your table and keep other diners out of the frame.",
+      "zh": "可在自己桌边拍墙上陈设，尽量避开其他用餐客人。"
+    },
+    "operator": "https://www.medellin.travel/salon-versalles/"
+  },
+  "reposteria-astor-junin": {
+    "kind": "dining",
+    "zone": "centro",
+    "duration": "25",
+    "transit": "Metro Parque Berrío · Pasaje Junín",
+    "tips": {
+      "es": "Busca la sede Junín: el local Astor Cultural está en otro edificio y tiene un horario distinto.",
+      "en": "Look for the Junín branch. Astor Cultural is in a different building and keeps different hours.",
+      "zh": "导航时选胡宁街分店。Astor Cultural 位于另一栋建筑，营业时间也不同。"
+    },
+    "photography": {
+      "es": "Si el personal lo permite, una toma lateral de la vitrina reduce los reflejos y muestra mejor la forma del moro Sapo.",
+      "en": "If staff allow a photo, an angled shot through the display glass cuts reflections and shows the shape of the moro Sapo.",
+      "zh": "店员同意时，可从侧面拍玻璃柜，减少反光，也更容易拍清蛙形甜点。"
+    },
+    "operator": "https://www.elastor.com.co/sedes/",
+    "hours": {
+      "es": "Lunes a sábado 8:00–18:00. Domingos y festivos cerrado.",
+      "en": "Monday–Saturday 8 am–6 pm. Closed Sundays and public holidays.",
+      "zh": "周一至周六 8:00–18:00，周日及公共假日休息。"
+    }
+  },
+  "solar-del-aguila": {
+    "kind": "calendar",
+    "zone": "centro",
+    "duration": "45",
+    "transit": "Metro Prado",
+    "tips": {
+      "es": "Revisa si la agenda indica El Solar o Teatro Prado. Son espacios con entradas distintas.",
+      "en": "Check whether the event listing says El Solar or Teatro Prado. Each has its own entrance.",
+      "zh": "先看节目单写的是鹰庭还是普拉多剧院，两处各有入口。"
+    },
+    "photography": {
+      "es": "En una actividad abierta, encuadra las instalaciones del jardín desde el sendero y deja libres los accesos a la escena.",
+      "en": "At a public event, frame the garden installations from the path and leave access to the stage clear.",
+      "zh": "参加公开活动时，从步道拍花园装置，留出通往演出区的道路。"
+    },
+    "operator": "https://infolocal.comfenalcoantioquia.com/index.php/solar-del-aguila"
+  },
+  "palacio-egipcio": {
+    "kind": "calendar",
+    "zone": "centro",
+    "duration": "45",
+    "transit": "Metro Prado",
+    "tips": {
+      "es": "Para recorrer el interior, concierta la visita con la fundación y pregunta dónde se reúne el grupo.",
+      "en": "To see inside, arrange the visit with the foundation and ask where the group meets.",
+      "zh": "想进内部参观，可先与基金会联系并确认导览集合点。"
+    },
+    "photography": {
+      "es": "Retrocede dentro de la acera para incluir las columnas y la parte alta de la fachada en la misma toma.",
+      "en": "Step back along the pavement to include the columns and upper façade in a single frame.",
+      "zh": "沿人行道后退，让立柱和立面上部进入同一张照片。"
+    },
+    "operator": "https://palacioegipcio.wixsite.com/info/somos"
+  },
+  "casa-del-patrimonio-prado": {
+    "kind": "calendar",
+    "zone": "centro",
+    "duration": "35",
+    "transit": "Metro Prado",
+    "tips": {
+      "es": "Para consultar documentos o asistir a una actividad, revisa el canal de atención de la Casa antes de caminar desde Prado.",
+      "en": "For documents or an event, check the Heritage House’s visitor information before walking from Prado.",
+      "zh": "想查阅资料或参加活动，从普拉多站出发前可先看文化遗产之家的接待说明。"
+    },
+    "photography": {
+      "es": "Desde el cruce, usa un encuadre diagonal para mostrar los ventanales de los dos frentes de la casa.",
+      "en": "From the corner, frame the house diagonally so the tall windows on both sides are visible.",
+      "zh": "在转角斜拍，可同时呈现房屋两面的高窗。"
+    },
+    "operator": "https://agenda.patrimoniomedellin.gov.co/programas/casa-del-patrimonio/contacto/"
+  },
+  "iglesia-espiritu-santo-prado": {
+    "kind": "church",
+    "zone": "centro",
+    "duration": "20",
+    "transit": "Metro Prado · Calle 63",
+    "tips": {
+      "es": "El horario de despacho y el de las misas son distintos. Consulta la cartelera parroquial para organizar la entrada.",
+      "en": "The parish office and Mass follow separate schedules. Check the parish listing when planning entry.",
+      "zh": "堂区办公室与弥撒时段不同，安排入内参观时可查堂区公告。"
+    },
+    "photography": {
+      "es": "Si hay permiso para fotografiar dentro, centra el techo sobre el pasillo sin ocupar el paso durante el culto.",
+      "en": "If photography is allowed indoors, frame the ceiling from the aisle and keep the passage clear during services.",
+      "zh": "堂方允许时从过道拍天花，礼拜期间不要占用通行位置。"
+    },
+    "operator": "https://arqmedellin.co/parroquias/el-espiritu-santo/"
+  },
+  "casa-tres-patios": {
+    "kind": "calendar",
+    "zone": "centro",
+    "duration": "40",
+    "transit": "Metro Prado · Carrera 50A",
+    "tips": {
+      "es": "Si la actividad es participativa, consulta si requiere inscripción y cuánto dura antes de enlazarla con otra casa de Prado.",
+      "en": "If the activity is participatory, check registration and duration before pairing it with another Prado house.",
+      "zh": "安排工作坊等参与式活动时，先了解是否报名及活动时长，再接普拉多其他地点。"
+    },
+    "photography": {
+      "es": "Encuadra la entrada desde Carrera 50A. Para fotografiar un taller o a sus participantes, consulta primero a la fundación.",
+      "en": "Frame the entrance from Carrera 50A. Ask the foundation before photographing a workshop or its participants.",
+      "zh": "从 Carrera 50A 拍入口。想拍工作坊或参加者时，先向基金会征询。"
+    },
+    "operator": "https://www.casatrespatios.org/"
   }
 }

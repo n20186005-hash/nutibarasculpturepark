@@ -6,7 +6,7 @@ type Visit = {location: string; es?: VisitText; en?: VisitText; zh?: VisitText};
 
 export const visitDetails: Record<string, Visit> = details;
 
-type Experience = {background: string; advice: string; photo: string; faq: string[]};
+type Experience = {background: string; advice?: string; photo?: string; faq?: string[]};
 export const guideExperiences: Partial<Record<string, Record<GuideLocale, Experience> & {related: string}>> = experiences;
 
 export const visitLabels = {

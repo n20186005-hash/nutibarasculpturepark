@@ -2584,5 +2584,890 @@
         "answer": "想看特定活动，先查馆方日程。平时来访也可以通过点唱机和墙上陈设认识探戈。"
       }
     }
+  },
+  {
+    "slug": "parque-lineal-ciudad-del-rio",
+    "name": "Parque Lineal Ciudad del Río",
+    "source": "https://www.elmamm.org/alquiler-de-espacios/parque-lineal/",
+    "photoSource": "https://www.elmamm.org/content/uploads/fly-images/2545/mamm-expansion-foto-parque-lineal-ciudad-del-rio-1600x900-c.jpeg",
+    "photo": "/city/parque-lineal-ciudad-del-rio.webp",
+    "locales": {
+      "es": {
+        "title": "Parque Lineal Ciudad del Río",
+        "history": "La franja verde de Ciudad del Río bordea el MAMM.",
+        "walk": "Cruza hacia la zona verde desde la entrada del museo y recorre el césped por los caminos; en el extremo vuelve por el borde donde se distingue el volumen del MAMM.",
+        "manager": "Espacio público del Distrito. Los eventos requieren permisos del MAMM y la Secretaría de Gobierno.",
+        "question": "¿Qué detalle se aprecia mejor en el lugar?",
+        "answer": "Los caminos y el césped muestran cómo el antiguo sector industrial se abrió a usos residenciales y culturales."
+      },
+      "en": {
+        "title": "Ciudad del Río Linear Park",
+        "history": "The green strip in Ciudad del Río runs beside MAMM.",
+        "walk": "Cross from the museum entrance to the green strip and follow the paths beside the lawn. On the return, take the edge with a clear view of the museum's massing.",
+        "manager": "District public space. Events require clearance from MAMM and the city Secretariat of Government.",
+        "question": "What detail should I look for on site?",
+        "answer": "Paths and lawns show how the former industrial area opened up to residential and cultural uses."
+      },
+      "zh": {
+        "title": "河畔城区线性公园",
+        "history": "河畔城区的绿带沿现代艺术博物馆外缘延伸。",
+        "walk": "从博物馆入口走到绿带，沿草坪边的步道前行；返程走能看清博物馆整体轮廓的一侧。",
+        "manager": "麦德林市公共空间。举办活动须取得现代艺术博物馆及市政府事务部门许可。",
+        "question": "到现场最值得留意什么？",
+        "answer": "从步道和草坪可以看出，这片旧工业区如何转向居住与文化用途。"
+      }
+    },
+    "visitSource": "https://www.elmamm.org/alquiler-de-espacios/parque-lineal/"
+  },
+  {
+    "slug": "parque-lineal-la-presidenta",
+    "name": "Parque Lineal La Presidenta",
+    "source": "https://vivirenelpoblado.com/parque-lineal-la-presidenta-el-corazon-verde-de-el-poblado/",
+    "photoSource": "https://vivirenelpoblado.com/wp-content/uploads/2021/11/Parque-Lineal-La-Presidenta-el-corazon-verde-de-El-Poblado.jpg",
+    "photo": "/city/parque-lineal-la-presidenta.webp",
+    "locales": {
+      "es": {
+        "title": "Parque Lineal La Presidenta",
+        "history": "El sendero acompaña a la quebrada La Presidenta por una franja arbolada de El Poblado.",
+        "walk": "Baja desde la avenida hacia el sendero señalizado, detente junto a una baranda para mirar el agua y regresa por el mismo acceso si prefieres evitar las calles en cuesta.",
+        "manager": "Alcaldía de Medellín.",
+        "question": "¿Qué detalle se aprecia mejor en el lugar?",
+        "answer": "Desde los cruces se aprecia cómo el cauce corta la trama de calles."
+      },
+      "en": {
+        "title": "La Presidenta Linear Park",
+        "history": "A tree-lined path follows La Presidenta creek through El Poblado.",
+        "walk": "Enter from the avenue and follow the marked trail. Pause by a railing to look down at the stream, and double back to the same entrance to avoid the steeper streets.",
+        "manager": "Medellín city government.",
+        "question": "What detail should I look for on site?",
+        "answer": "The crossings reveal how the watercourse cuts through the street grid."
+      },
+      "zh": {
+        "title": "拉普雷西登塔河溪公园",
+        "history": "绿荫步道沿波夫拉多的拉普雷西登塔溪铺开。",
+        "walk": "从大道进入指示明确的步道，在栏杆旁停步看溪水。想少走坡路，可以原路返回大道入口。",
+        "manager": "麦德林市政府。",
+        "question": "到现场最值得留意什么？",
+        "answer": "从跨溪处看，可见河道怎样切过城市街网。"
+      }
+    },
+    "visitSource": "https://www.medellin.gov.co/es/?p=531163"
+  },
+  {
+    "slug": "puente-de-guayaquil",
+    "name": "Puente de Guayaquil",
+    "source": "https://www.elcolombiano.com/multimedia/imagenes/limpieza-y-restauracion-para-el-puente-de-guayaquil-KM25294970",
+    "photoSource": "https://estaticos.elcolombiano.com/binrepository/1280x853/0c67/1280d720/none/11101/XEJE/puente-de-guayaquil-de-medellin-eg-31_45912720_20240827154539.jpg",
+    "photo": "/city/puente-de-guayaquil.webp",
+    "locales": {
+      "es": {
+        "title": "Puente de Guayaquil",
+        "history": "El puente de ladrillo y piedra, construido entre 1877 y 1879, conserva cuatro arcos sobre el río Medellín.",
+        "walk": "Busca el paso peatonal de Calle 32 desde Industriales. Mira primero el perfil de los arcos desde un acceso público y recorre el tablero respetando la señalización del puente histórico.",
+        "manager": "Distrito de Medellín · infraestructura pública patrimonial.",
+        "question": "¿Qué detalle se aprecia mejor en el lugar?",
+        "answer": "Su antigua función de paso del camino al sur se entiende al mirar las dos riberas desde el tablero."
+      },
+      "en": {
+        "title": "Guayaquil Bridge",
+        "history": "Built between 1877 and 1879, the brick-and-stone bridge preserves four arches over the Medellín River.",
+        "walk": "Find the Calle 32 pedestrian approach from Industriales. View the arches from a public approach before walking the deck, following signs on the historic bridge.",
+        "manager": "Medellín District public heritage infrastructure.",
+        "question": "What detail should I look for on site?",
+        "answer": "Looking at both banks from the deck helps explain its role on the old road south."
+      },
+      "zh": {
+        "title": "瓜亚基尔古桥",
+        "history": "这座砖石桥建于 1877 至 1879 年，跨麦德林河保留四孔桥拱。",
+        "walk": "从 Industriales 方向找 Calle 32 的行人入口。先从公共通道看桥拱轮廓，再按古桥标识走上桥面。",
+        "manager": "麦德林市公共历史桥梁。",
+        "question": "到现场最值得留意什么？",
+        "answer": "站在桥面看两岸，可以理解它昔日为何是通向南部道路的过河点。"
+      }
+    },
+    "visitSource": "https://www.medellin.gov.co/es/sala-de-prensa/noticias/sabe-cual-es-el-puente-mas-antiguo-de-medellin/"
+  },
+  {
+    "slug": "iglesia-san-antonio-centro",
+    "name": "Iglesia de San Antonio, Centro",
+    "source": "https://www.medellin.travel/wp-content/uploads/2025/02/Viveelcentro.pdf#page=49",
+    "photoSource": "https://www.medellin.travel/wp-content/uploads/2025/02/Viveelcentro.pdf#page=49",
+    "photo": "/city/iglesia-san-antonio-centro.webp",
+    "locales": {
+      "es": {
+        "title": "Iglesia de San Antonio",
+        "history": "La iglesia se abre al Parque San Antonio.",
+        "walk": "Desde la plaza identifica la puerta del templo y mira primero el edificio desde fuera. Si está abierto, entra en silencio y observa desde el pasillo lateral.",
+        "manager": "Parroquia San Antonio del Centro.",
+        "question": "¿Qué detalle se aprecia mejor en el lugar?",
+        "answer": "En la nave destacan los altares de madera y el órgano, dos detalles que cambian por completo la escala del interior en relación con la plaza."
+      },
+      "en": {
+        "title": "San Antonio Church",
+        "history": "The church opens onto Parque San Antonio.",
+        "walk": "Locate the church doors from the square and take in the exterior first. If the doors are open, enter quietly and look from a side aisle.",
+        "manager": "San Antonio Centro Parish.",
+        "question": "What detail should I look for on site?",
+        "answer": "Wooden altars and an organ draw the eye inside, where the scale feels very different from the square."
+      },
+      "zh": {
+        "title": "圣安东尼奥教堂",
+        "history": "教堂面向圣安东尼奥公园。",
+        "walk": "先从广场辨认教堂入口并观看外观。开门时安静入内，从侧廊观察祭坛。",
+        "manager": "市中心圣安东尼奥堂区。",
+        "question": "到现场最值得留意什么？",
+        "answer": "进入中殿后，可留意高耸的木祭坛和管风琴，感受室内尺度和外面广场的差别。"
+      }
+    },
+    "visitSource": "https://arqmedellin.co/parroquias/"
+  },
+  {
+    "slug": "iglesia-san-jose-centro",
+    "name": "Iglesia de San José, Centro",
+    "source": "https://www.medellin.travel/wp-content/uploads/2025/02/Viveelcentro.pdf#page=52",
+    "photoSource": "https://www.medellin.travel/wp-content/uploads/2025/02/Viveelcentro.pdf#page=52",
+    "photo": "/city/iglesia-san-jose-centro.webp",
+    "locales": {
+      "es": {
+        "title": "Iglesia de San José",
+        "history": "Busca la fuente del atrio, diseñada por Francisco Antonio Cano.",
+        "walk": "Desde la parada San José ubica el atrio, rodea la fuente para ver el conjunto y, fuera del culto, mira hacia el órgano desde la nave.",
+        "manager": "Parroquia San José del Centro.",
+        "question": "¿Qué detalle se aprecia mejor en el lugar?",
+        "answer": "Dentro, el órgano tubular es una segunda parada que permite comparar el arte público con el patrimonio musical del templo."
+      },
+      "en": {
+        "title": "San José Church",
+        "history": "Look for Francisco Antonio Cano's fountain in the forecourt.",
+        "walk": "From San José tram stop, find the forecourt and walk around the fountain for a wider view. Outside services, look towards the organ from the nave.",
+        "manager": "San José Centro Parish.",
+        "question": "What detail should I look for on site?",
+        "answer": "The pipe organ inside offers a second stop, shifting the focus from public sculpture to musical heritage."
+      },
+      "zh": {
+        "title": "圣何塞教堂",
+        "history": "先看弗朗西斯科·安东尼奥·卡诺设计的前庭喷泉。",
+        "walk": "从 San José 电车站到前庭，绕喷泉看完整构图。礼拜以外的开放时段，可从中殿望向管风琴。",
+        "manager": "市中心圣何塞堂区。",
+        "question": "到现场最值得留意什么？",
+        "answer": "入内后再看管风琴，把公共雕塑与教堂的音乐遗产放在同一次参观里。"
+      }
+    },
+    "visitSource": "https://arqmedellin.co/parroquias/san-jose-centro/"
+  },
+  {
+    "slug": "paraninfo-san-ignacio",
+    "name": "Paraninfo de la Universidad de Antioquia",
+    "source": "https://www.medellin.travel/wp-content/uploads/2025/02/Viveelcentro.pdf#page=53",
+    "photoSource": "https://www.medellin.travel/wp-content/uploads/2025/02/Viveelcentro.pdf#page=53",
+    "photo": "/city/paraninfo-san-ignacio.webp",
+    "locales": {
+      "es": {
+        "title": "Paraninfo de la Universidad de Antioquia",
+        "history": "El Paraninfo conserva una sede histórica de la Universidad de Antioquia y ocupa uno de los frentes de la plazuela.",
+        "walk": "Entra a la plazuela desde Ayacucho, encuadra el frente desde el espacio abierto y acércate al acceso universitario si hay una actividad pública.",
+        "manager": "Universidad de Antioquia.",
+        "question": "¿Qué detalle se aprecia mejor en el lugar?",
+        "answer": "Sus columnas y ventanas altas se leen mejor al separarse de la fachada."
+      },
+      "en": {
+        "title": "University of Antioquia Paraninfo",
+        "history": "The Paraninfo is a historic University of Antioquia building facing the square.",
+        "walk": "Enter the square from Ayacucho, look back at the façade from its open center, then approach the university entrance if a public event is on.",
+        "manager": "University of Antioquia.",
+        "question": "What detail should I look for on site?",
+        "answer": "Step back to take in its columns and tall windows together."
+      },
+      "zh": {
+        "title": "安蒂奥基亚大学历史礼堂",
+        "history": "这座礼堂是安蒂奥基亚大学的历史校舍之一，面向圣伊格纳西奥广场。",
+        "walk": "从阿亚库乔街进广场，在开阔处回望校舍正面。若当天有公众活动，再走到大学入口。",
+        "manager": "安蒂奥基亚大学。",
+        "question": "到现场最值得留意什么？",
+        "answer": "退到广场内，能同时看清成排立柱和高窗。"
+      }
+    },
+    "visitSource": "https://www.udea.edu.co/wps/portal/udea/web/inicio/cultura/centros-cultura/Contenido/asMenuLateral/paraninfo"
+  },
+  {
+    "slug": "claustro-comfama",
+    "name": "Claustro Comfama San Ignacio",
+    "source": "https://www.medellin.travel/wp-content/uploads/2025/02/Viveelcentro.pdf#page=54",
+    "photoSource": "https://www.medellin.travel/wp-content/uploads/2025/02/Viveelcentro.pdf#page=54",
+    "photo": "/city/claustro-comfama.webp",
+    "locales": {
+      "es": {
+        "title": "Claustro Comfama San Ignacio",
+        "history": "Los patios del antiguo claustro hoy sirven de antesala a exposiciones, talleres, cine y baile.",
+        "walk": "Desde la plazuela busca el acceso de Comfama. En recepción pregunta en qué patio o sala se celebra tu actividad; deja tiempo para volver por las galerías.",
+        "manager": "Comfama.",
+        "question": "¿Qué detalle se aprecia mejor en el lugar?",
+        "answer": "El paseo permite recorrer una arquitectura de patios antes de entrar a una sala con programación propia."
+      },
+      "en": {
+        "title": "Comfama Cloister at San Ignacio",
+        "history": "The old cloister's courtyards now lead to exhibitions, workshops, screenings and dance events.",
+        "walk": "Find Comfama's entrance from the square. Ask which courtyard or room is hosting your event, and allow time to return through the galleries.",
+        "manager": "Comfama.",
+        "question": "What detail should I look for on site?",
+        "answer": "The courtyard layout is worth noticing on the way to whichever room is hosting your event."
+      },
+      "zh": {
+        "title": "圣伊格纳西奥 Comfama 文化院",
+        "history": "旧修院的院落如今连接展览、工作坊、电影放映和舞蹈活动。",
+        "walk": "由广场寻找 Comfama 入口，到接待处问清活动在哪个院落或厅，回程留一点时间走廊下。",
+        "manager": "Comfama 机构。",
+        "question": "到现场最值得留意什么？",
+        "answer": "走向所选活动厅前，可以先观察围绕庭院布置的空间。"
+      }
+    },
+    "visitSource": "https://www.comfama.com/cultura-y-ocio/centros-culturales/claustro/"
+  },
+  {
+    "slug": "iglesia-san-ignacio-loyola",
+    "name": "Iglesia de San Ignacio de Loyola",
+    "source": "https://www.medellin.travel/wp-content/uploads/2025/02/Viveelcentro.pdf#page=55",
+    "photoSource": "https://www.medellin.travel/wp-content/uploads/2025/02/Viveelcentro.pdf#page=55",
+    "photo": "/city/iglesia-san-ignacio-loyola.webp",
+    "locales": {
+      "es": {
+        "title": "Iglesia de San Ignacio de Loyola",
+        "history": "El templo se empezó a construir en 1803 y queda entre el Paraninfo y el Claustro.",
+        "walk": "Mira desde el centro de la plaza para abarcar la portada. Acércate después a la escalera principal y, si el templo recibe visitantes, observa el interior sin interrumpir el culto.",
+        "manager": "Parroquia San Ignacio de Loyola.",
+        "question": "¿Qué detalle se aprecia mejor en el lugar?",
+        "answer": "La fachada barroca contrasta con los dos edificios vecinos y da un punto de orientación en la plaza."
+      },
+      "en": {
+        "title": "San Ignacio de Loyola Church",
+        "history": "Work on the church began in 1803.",
+        "walk": "Start from the middle of the square to see the whole entrance. Walk up to the main steps, then view the interior quietly if the church is receiving visitors.",
+        "manager": "San Ignacio de Loyola Parish.",
+        "question": "What detail should I look for on site?",
+        "answer": "Between the Paraninfo and cloister, its Baroque front provides a distinct landmark in the square."
+      },
+      "zh": {
+        "title": "圣依纳爵教堂",
+        "history": "教堂于 1803 年开始兴建，位于大学历史礼堂和旧修院之间。",
+        "walk": "先从广场中央看完整正门，再走到主台阶。教堂开放给访客时，可安静入内，不打扰礼拜。",
+        "manager": "圣依纳爵堂区。",
+        "question": "到现场最值得留意什么？",
+        "answer": "巴洛克正面与两侧建筑各具特色，也方便在广场上辨认方向。"
+      }
+    },
+    "visitSource": "https://arqmedellin.co/parroquias/san-ignacio-de-loyola/"
+  },
+  {
+    "slug": "teatro-matacandelas",
+    "name": "Teatro Matacandelas",
+    "source": "https://www.matacandelas.com/casa-matacandelas/",
+    "photoSource": "https://www.matacandelas.com/img/CasaMatacandelas4.jpg",
+    "photo": "/city/teatro-matacandelas.webp",
+    "locales": {
+      "es": {
+        "title": "Teatro Matacandelas",
+        "history": "La sede de Bomboná es una casa adaptada a las artes escénicas.",
+        "walk": "Desde San José camina hacia Calle 47, reconoce la casa por el aviso exterior y llega antes de la función para encontrar la sala desde el patio.",
+        "manager": "Corporación Teatro Matacandelas.",
+        "question": "¿Qué detalle se aprecia mejor en el lugar?",
+        "answer": "El zaguán y el patio enlazan la calle con el teatro y permiten entender el carácter doméstico de la sede."
+      },
+      "en": {
+        "title": "Matacandelas Theatre",
+        "history": "The Bomboná venue began as a house.",
+        "walk": "Walk from San José towards Calle 47, look for the house's theater sign and arrive early enough to find your room from the courtyard.",
+        "manager": "Teatro Matacandelas company.",
+        "question": "What detail should I look for on site?",
+        "answer": "Its entry passage and courtyard connect the street to the theater and reveal the building's domestic layout."
+      },
+      "zh": {
+        "title": "马塔坎德拉斯剧院",
+        "history": "邦博纳街的剧院由住宅改用。",
+        "walk": "从 San José 站走向 Calle 47，认准住宅外的剧院招牌。早点到，从庭院前往节目单标明的厅。",
+        "manager": "马塔坎德拉斯剧团。",
+        "question": "到现场最值得留意什么？",
+        "answer": "入口通道和庭院把街道与演出厅接起来，也让人辨认这栋建筑原来的住宅格局。"
+      }
+    },
+    "visitSource": "https://www.matacandelas.com/ubicacion/"
+  },
+  {
+    "slug": "teatro-popular-medellin",
+    "name": "Teatro Popular de Medellín",
+    "source": "https://www.medellin.travel/wp-content/uploads/2025/02/Viveelcentro.pdf#page=59",
+    "photoSource": "https://www.medellin.travel/wp-content/uploads/2025/02/Viveelcentro.pdf#page=59",
+    "photo": "/city/teatro-popular-medellin.webp",
+    "locales": {
+      "es": {
+        "title": "Teatro Popular de Medellín",
+        "history": "Además de funciones, el TPM mantiene formación escénica.",
+        "walk": "Ve a Calle 48 y busca el 41-13, separado de la entrada del local de tango. Revisa la cartelera en la puerta y localiza la taquilla de tu función.",
+        "manager": "Teatro Popular de Medellín.",
+        "question": "¿Qué detalle se aprecia mejor en el lugar?",
+        "answer": "Su sede está en la misma cuadra del local Homero Manzi, lo que permite seguir una noche de teatro con una parada de tango."
+      },
+      "en": {
+        "title": "Medellín Popular Theatre",
+        "history": "TPM runs performing arts training alongside its shows.",
+        "walk": "Head to 41-13 on Calle 48, a separate doorway from the tango venue. Check the listing at the entrance and find the box office for your show.",
+        "manager": "Teatro Popular de Medellín.",
+        "question": "What detail should I look for on site?",
+        "answer": "Homero Manzi is on the same block, making it straightforward to pair a performance with a tango stop."
+      },
+      "zh": {
+        "title": "麦德林大众剧院",
+        "history": "大众剧院除了演出也开设表演课程。",
+        "walk": "在 Calle 48 找 41-13 号剧院入口，与探戈馆入口区分开。抵达后先看场次和取票位置。",
+        "manager": "麦德林大众剧院团队。",
+        "question": "到现场最值得留意什么？",
+        "answer": "奥梅罗·曼西探戈文化馆就在同一街段，看完戏可接着去听探戈。"
+      }
+    },
+    "visitSource": "https://www.teatropopulardemedellin.com/"
+  },
+  {
+    "slug": "teatro-agite",
+    "name": "Teatro Agité",
+    "source": "https://www.medellin.travel/wp-content/uploads/2025/02/Viveelcentro.pdf#page=11",
+    "photoSource": "https://www.medellin.travel/wp-content/uploads/2025/02/Viveelcentro.pdf#page=11",
+    "photo": "/city/teatro-agite.webp",
+    "locales": {
+      "es": {
+        "title": "Teatro Agité",
+        "history": "La compañía trabaja con máscaras, mimo y otros recursos del teatro gestual.",
+        "walk": "Llega desde Bicentenario a La Playa y busca el letrero «39A-30». Comprueba en la entrada que la función corresponde a Agité y confirma la edad recomendada si vas en familia.",
+        "manager": "Corporación Cultural Agité.",
+        "question": "¿Qué detalle se aprecia mejor en el lugar?",
+        "answer": "La pequeña entrada sobre Calle 52 lleva a un espacio donde suele importar tanto el movimiento como el diálogo."
+      },
+      "en": {
+        "title": "Agité Theatre",
+        "history": "The company works with masks, mime and other forms of physical theater.",
+        "walk": "Approach La Playa from Bicentenario and look for the 39A-30 sign. At the door, confirm the Agité performance and check the recommended ages if bringing children.",
+        "manager": "Corporación Cultural Agité.",
+        "question": "What detail should I look for on site?",
+        "answer": "The small entrance on Calle 52 leads to a venue where movement can matter as much as dialogue."
+      },
+      "zh": {
+        "title": "阿希特剧院",
+        "history": "剧团以面具、默剧和肢体表演见长。",
+        "walk": "从 Bicentenario 到拉普拉亚大道，寻找写有 39A-30 的招牌。进门核对阿希特场次，带孩子时顺便查适龄提示。",
+        "manager": "阿希特文化协会。",
+        "question": "到现场最值得留意什么？",
+        "answer": "Calle 52 上的小入口通往一处剧场，在这里动作和对白同样重要。"
+      }
+    },
+    "visitSource": "https://www.comfama.com/convenios/cultura/agite-teatro/"
+  },
+  {
+    "slug": "palacio-bellas-artes",
+    "name": "Palacio de Bellas Artes",
+    "source": "https://www.medellin.travel/wp-content/uploads/2025/02/Viveelcentro.pdf#page=14",
+    "photoSource": "https://www.medellin.travel/wp-content/uploads/2025/02/Viveelcentro.pdf#page=14",
+    "photo": "/city/palacio-bellas-artes.webp",
+    "locales": {
+      "es": {
+        "title": "Palacio de Bellas Artes",
+        "history": "La sede de Bellas Artes en La Playa reúne enseñanza artística y programación cultural.",
+        "walk": "Sobre La Playa identifica el número 42-08. Consulta qué sala recibe público y, si hay una función, entra con suficiente margen para mirar el techo desde la platea.",
+        "manager": "Fundación Universitaria Bellas Artes.",
+        "question": "¿Qué detalle se aprecia mejor en el lugar?",
+        "answer": "En el auditorio, la iluminación perimetral marca los niveles del techo sobre la platea."
+      },
+      "en": {
+        "title": "Palace of Fine Arts",
+        "history": "The La Playa site combines arts education and public programming.",
+        "walk": "Find number 42-08 on La Playa and ask which room is open to the public. For a performance, arrive early to view the ceiling from the seating area.",
+        "manager": "Bellas Artes University Foundation.",
+        "question": "What detail should I look for on site?",
+        "answer": "In the auditorium, lighting around the perimeter picks out the layered ceiling above the seats."
+      },
+      "zh": {
+        "title": "麦德林美术宫",
+        "history": "拉普拉亚大道上的美术宫兼有艺术教学和活动功能。",
+        "walk": "沿拉普拉亚大道找 42-08 号，先问当天哪间厅对外开放。看演出时提前入场，从观众席抬头看天花。",
+        "manager": "美术大学基金会。",
+        "question": "到现场最值得留意什么？",
+        "answer": "礼堂内环绕式灯带勾勒出观众席上方层叠的天花。"
+      }
+    },
+    "visitSource": "https://bellasartesmed.edu.co/contact/"
+  },
+  {
+    "slug": "parque-del-periodista",
+    "name": "Parque del Periodista",
+    "source": "https://www.medellin.travel/wp-content/uploads/2025/02/Viveelcentro.pdf#page=15",
+    "photoSource": "https://www.medellin.travel/wp-content/uploads/2025/02/Viveelcentro.pdf#page=15",
+    "photo": "/city/parque-del-periodista.webp",
+    "locales": {
+      "es": {
+        "title": "Parque del Periodista y monumento de Villatina",
+        "history": "El monumento a Los Niños de Villatina recuerda a las víctimas jóvenes del barrio.",
+        "walk": "Desde Carrera 43 busca la escultura, detente para mirarla a la altura del sendero y sigue desde allí hacia el Museo Casa de la Memoria.",
+        "manager": "Distrito de Medellín · espacio público.",
+        "question": "¿Qué detalle se aprecia mejor en el lugar?",
+        "answer": "La escultura convierte una pausa en el camino de La Playa en una visita de memoria urbana."
+      },
+      "en": {
+        "title": "Journalists' Park and Villatina Memorial",
+        "history": "The Children of Villatina monument remembers young victims from that neighborhood.",
+        "walk": "Find the sculpture from Carrera 43, pause at path level and continue from there towards the Memory House Museum.",
+        "manager": "Medellín District public space.",
+        "question": "What detail should I look for on site?",
+        "answer": "The sculpture turns a pause off La Playa into a visit about the city's memory."
+      },
+      "zh": {
+        "title": "记者公园与比利亚蒂纳纪念碑",
+        "history": "比利亚蒂纳儿童纪念像悼念该社区的年轻遇难者。",
+        "walk": "从 Carrera 43 找到雕像，在旁边步道停下细看，然后接着走向记忆之家博物馆。",
+        "manager": "麦德林市公共空间。",
+        "question": "到现场最值得留意什么？",
+        "answer": "离开拉普拉亚大道走进这座小公园，可以留几分钟了解城市记忆。"
+      }
+    },
+    "visitSource": "https://www.medellin.gov.co/es/"
+  },
+  {
+    "slug": "centro-colombo-americano",
+    "name": "Centro Colombo Americano Medellín",
+    "source": "https://www.medellin.travel/wp-content/uploads/2025/02/Viveelcentro.pdf#page=16",
+    "photoSource": "https://www.medellin.travel/wp-content/uploads/2025/02/Viveelcentro.pdf#page=16",
+    "photo": "/city/centro-colombo-americano.webp",
+    "locales": {
+      "es": {
+        "title": "Centro Colombo Americano",
+        "history": "La sede del centro combina programación de cine alternativo con exposiciones y música.",
+        "walk": "Sube por Carrera 45 hasta la marquesina. Compara el horario de la película con el de la galería y verifica en recepción la sala antes de subir.",
+        "manager": "Centro Colombo Americano de Medellín.",
+        "question": "¿Qué detalle se aprecia mejor en el lugar?",
+        "answer": "La marquesina iluminada es una buena pista para reconocer la entrada del cine."
+      },
+      "en": {
+        "title": "Colombo Americano Cultural Center",
+        "history": "The downtown venue pairs alternative cinema with exhibitions and music.",
+        "walk": "Walk up Carrera 45 to the marquee. Compare the screening time with the gallery hours, then check in at reception to find the right room.",
+        "manager": "Centro Colombo Americano de Medellín.",
+        "question": "What detail should I look for on site?",
+        "answer": "Its illuminated marquee is a useful landmark for finding the cinema entrance."
+      },
+      "zh": {
+        "title": "哥伦波美洲文化中心",
+        "history": "市中心馆舍兼有独立电影、展览与音乐节目。",
+        "walk": "沿 Carrera 45 走到灯光招牌下。对照电影场次和画廊时段，再向接待处确认厅号。",
+        "manager": "麦德林哥伦波美洲文化中心。",
+        "question": "到现场最值得留意什么？",
+        "answer": "灯光招牌是辨认影院入口的好地标。"
+      }
+    },
+    "visitSource": "https://www.colombomedellin.edu.co/"
+  },
+  {
+    "slug": "centro-cultural-camara",
+    "name": "Centro Cultural Cámara de Comercio de Medellín",
+    "source": "https://www.medellin.travel/wp-content/uploads/2025/02/Viveelcentro.pdf#page=17",
+    "photoSource": "https://www.medellin.travel/wp-content/uploads/2025/02/Viveelcentro.pdf#page=17",
+    "photo": "/city/centro-cultural-camara.webp",
+    "locales": {
+      "es": {
+        "title": "Centro Cultural de la Cámara de Comercio",
+        "history": "La Cámara programa exposiciones y charlas en su sede del centro.",
+        "walk": "Busca el acceso de Calle 53. Indica en recepción qué exposición quieres ver y deja margen si el evento usa un auditorio distinto.",
+        "manager": "Cámara de Comercio de Medellín para Antioquia.",
+        "question": "¿Qué detalle se aprecia mejor en el lugar?",
+        "answer": "El vestíbulo conserva un fresco de Pedro Nel Gómez sobre el desarrollo económico y biológico de Antioquia. Pregunta por el acceso al mural en recepción."
+      },
+      "en": {
+        "title": "Chamber of Commerce Cultural Center",
+        "history": "The Chamber hosts exhibitions and talks at its downtown site.",
+        "walk": "Find the entrance on Calle 53. Tell reception which exhibition you want to see, and leave time to find another auditorium if the event uses one.",
+        "manager": "Medellín Chamber of Commerce for Antioquia.",
+        "question": "What detail should I look for on site?",
+        "answer": "The lobby holds a Pedro Nel Gómez fresco about Antioquia’s economic and biological development. Ask reception about access to the mural."
+      },
+      "zh": {
+        "title": "麦德林商会文化中心",
+        "history": "商会在市中心场所举办展览和讲座。",
+        "walk": "从 Calle 53 找入口，向接待处说明要看哪场展览。若讲座另设会场，留时间找厅。",
+        "manager": "麦德林安蒂奥基亚商会。",
+        "question": "到现场最值得留意什么？",
+        "answer": "大厅保存了佩德罗·内尔·戈麦斯绘制的湿壁画，主题是安蒂奥基亚的经济与生物发展。可询问接待处如何前往壁画所在处。"
+      }
+    },
+    "visitSource": "https://www.camaramedellin.com.co/"
+  },
+  {
+    "slug": "casa-barrientos",
+    "name": "Casa de la Lectura Infantil Casa Barrientos",
+    "source": "https://www.medellin.travel/wp-content/uploads/2025/02/Viveelcentro.pdf#page=18",
+    "photoSource": "https://www.medellin.travel/wp-content/uploads/2025/02/Viveelcentro.pdf#page=18",
+    "photo": "/city/casa-barrientos.webp",
+    "locales": {
+      "es": {
+        "title": "Casa de la Lectura Infantil Casa Barrientos",
+        "history": "La casa quinta de La Playa, restaurada en 2007, aloja un programa de lectura para la infancia.",
+        "walk": "Mira la casa desde el acceso del jardín, pregunta en recepción por la actividad adecuada a la edad de los niños y reserva tiempo para leer juntos.",
+        "manager": "Comfenalco Antioquia.",
+        "question": "¿Qué detalle se aprecia mejor en el lugar?",
+        "answer": "El jardín delantero permite distinguirla de los edificios continuos de la avenida."
+      },
+      "en": {
+        "title": "Casa Barrientos Children's Reading House",
+        "history": "This historic villa on La Playa, restored in 2007, houses a children's reading program.",
+        "walk": "View the house from the garden entrance, ask reception about an activity suited to the children's ages and leave time to read together.",
+        "manager": "Comfenalco Antioquia.",
+        "question": "What detail should I look for on site?",
+        "answer": "Its front garden sets it apart from the continuous street fronts along the avenue."
+      },
+      "zh": {
+        "title": "巴里恩托斯儿童阅读之家",
+        "history": "这座拉普拉亚大道上的旧宅于 2007 年修复，现用于儿童阅读活动。",
+        "walk": "先从花园入口看旧宅，再询问接待处有没有适龄活动，留一点时间和孩子一起阅读。",
+        "manager": "安蒂奥基亚 Comfenalco。",
+        "question": "到现场最值得留意什么？",
+        "answer": "沿大道走时，临街花园让它在连续的建筑立面间格外醒目。"
+      }
+    },
+    "visitSource": "https://www.medellin.gov.co/es/sala-de-prensa/noticias/conglo_proyectos_est/restauracion-de-la-casa-barrientos/",
+    "photoCredit": "Daniel Bustamante · VIZTAZ.org"
+  },
+  {
+    "slug": "iglesia-la-veracruz",
+    "name": "Iglesia de La Veracruz",
+    "source": "https://www.medellin.travel/wp-content/uploads/2025/02/Viveelcentro.pdf#page=31",
+    "photoSource": "https://www.medellin.travel/wp-content/uploads/2025/02/Viveelcentro.pdf#page=31",
+    "photo": "/city/iglesia-la-veracruz.webp",
+    "locales": {
+      "es": {
+        "title": "Iglesia de La Veracruz",
+        "history": "Uno de los templos antiguos del centro se levanta junto al paseo Carabobo.",
+        "walk": "Desde Parque Berrío sigue hacia Carabobo. Detente antes de las puertas para mirar la fachada y continúa hacia Plaza Botero después de la visita.",
+        "manager": "Parroquia La Veracruz.",
+        "question": "¿Qué detalle se aprecia mejor en el lugar?",
+        "answer": "La fachada blanca y su remate escalonado se aprecian mejor desde el atrio."
+      },
+      "en": {
+        "title": "La Veracruz Church",
+        "history": "One of downtown's oldest churches stands by the Carabobo pedestrian corridor.",
+        "walk": "From Parque Berrío walk towards Carabobo. Pause outside the doors for a view of the façade, then continue towards Plaza Botero after the visit.",
+        "manager": "La Veracruz Parish.",
+        "question": "What detail should I look for on site?",
+        "answer": "The white façade and stepped crown are easiest to see from the forecourt."
+      },
+      "zh": {
+        "title": "韦拉克鲁斯教堂",
+        "history": "这座老城古老教堂紧邻卡拉沃沃步行街。",
+        "walk": "从贝里奥公园走向卡拉沃沃步行街。先在门外停步看正面，参观后接着走向博特罗广场。",
+        "manager": "韦拉克鲁斯堂区。",
+        "question": "到现场最值得留意什么？",
+        "answer": "从前庭看，白色立面和逐层收窄的顶部最清楚。"
+      }
+    },
+    "visitSource": "https://arqmedellin.co/parroquias/la-veracruz/"
+  },
+  {
+    "slug": "edificio-victor-bedout",
+    "name": "Edificio Víctor Bedout",
+    "source": "https://www.medellin.travel/wp-content/uploads/2025/02/Viveelcentro.pdf#page=32",
+    "photoSource": "https://www.medellin.travel/wp-content/uploads/2025/02/Viveelcentro.pdf#page=32",
+    "photo": "/city/edificio-victor-bedout.webp",
+    "locales": {
+      "es": {
+        "title": "Edificio Víctor Bedout",
+        "history": "Tres rostros de cemento de Bernardo Vieco rematan el edificio de ladrillo, construido a finales de los años veinte.",
+        "walk": "Busca el 51-75, retrocede por la acera hasta que entren las tres figuras en el encuadre y continúa a pie hacia La Veracruz.",
+        "manager": "Administración del inmueble · visita desde la acera pública.",
+        "question": "¿Qué detalle se aprecia mejor en el lugar?",
+        "answer": "La lectura de las figuras cambia cuando se observan juntas, por encima de los comercios."
+      },
+      "en": {
+        "title": "Víctor Bedout Building",
+        "history": "Three concrete heads by Bernardo Vieco crown the brick building, completed in the late 1920s.",
+        "walk": "Find 51-75, step back along the pavement until all three heads fit in a frame, then continue towards La Veracruz.",
+        "manager": "Building management · viewing from the public pavement.",
+        "question": "What detail should I look for on site?",
+        "answer": "Seen together high above the shops, the figures are easier to compare."
+      },
+      "zh": {
+        "title": "维克托·贝杜特大楼",
+        "history": "这座二十世纪二十年代末建成的砖楼顶部有三尊贝尔纳多·别科创作的水泥头像。",
+        "walk": "找到 51-75 号，沿人行道后退到能同时拍下三尊头像的位置，再继续走去韦拉克鲁斯教堂。",
+        "manager": "楼宇管理方负责内部，游客从公共人行道观看。",
+        "question": "到现场最值得留意什么？",
+        "answer": "从稍远处越过沿街店面一起看，最容易比较三张脸。"
+      }
+    }
+  },
+  {
+    "slug": "casa-centro-cultural",
+    "name": "Casa Centro Cultural",
+    "source": "https://www.medellin.travel/wp-content/uploads/2025/02/Viveelcentro.pdf#page=44",
+    "photoSource": "https://www.medellin.travel/wp-content/uploads/2025/02/Viveelcentro.pdf#page=44",
+    "photo": "/city/casa-centro-cultural.webp",
+    "locales": {
+      "es": {
+        "title": "Casa Centro Cultural",
+        "history": "Sobre Calle 53, el balcón y los marcos azules marcan la fachada de esta casa dedicada a exposiciones, encuentros y talleres.",
+        "walk": "Entra a Calle 53 desde Junín, ubica el balcón y consulta en la puerta qué actividad ocupa las salas ese día.",
+        "manager": "Casa Centro Cultural.",
+        "question": "¿Qué detalle se aprecia mejor en el lugar?",
+        "answer": "La escala doméstica sigue siendo visible desde Junín."
+      },
+      "en": {
+        "title": "Casa Centro Cultural House",
+        "history": "On Calle 53, a balcony and blue window frames mark a house used for exhibitions, gatherings and workshops.",
+        "walk": "Turn off Junín onto Calle 53, look for the balcony and check at the door which event is using the rooms that day.",
+        "manager": "Casa Centro Cultural.",
+        "question": "What detail should I look for on site?",
+        "answer": "Its domestic scale is still apparent from Junín."
+      },
+      "zh": {
+        "title": "老城文化之家",
+        "history": "露台和蓝色窗框标出 Calle 53 上这处文化空间，里面举办展览、交流和工作坊。",
+        "walk": "从胡宁街转进 Calle 53，认准露台，到门口先问当天各厅有哪些活动。",
+        "manager": "老城文化之家团队。",
+        "question": "到现场最值得留意什么？",
+        "answer": "从胡宁街附近仍能看出旧宅的尺度。"
+      }
+    },
+    "visitSource": "https://www.instagram.com/lacasacentro/"
+  },
+  {
+    "slug": "salon-versalles",
+    "name": "Salón Versalles",
+    "source": "https://www.medellin.travel/wp-content/uploads/2025/02/Viveelcentro.pdf#page=45",
+    "photoSource": "https://www.medellin.travel/wp-content/uploads/2025/02/Viveelcentro.pdf#page=45",
+    "photo": "/city/salon-versalles.webp",
+    "locales": {
+      "es": {
+        "title": "Salón Versalles",
+        "history": "En el corredor peatonal de Junín, el salón conserva la experiencia de tomar café sentado durante el paseo por el centro.",
+        "walk": "Entra por Junín y pide una mesa si quieres hacer una pausa larga. Después vuelve a la calle peatonal para seguir hacia el Parque Bolívar.",
+        "manager": "Salón Versalles.",
+        "question": "¿Qué detalle se aprecia mejor en el lugar?",
+        "answer": "Las paredes y el salón principal forman parte de lo que se viene a ver."
+      },
+      "en": {
+        "title": "Versalles Café",
+        "history": "On pedestrian Junín, the café offers a sit-down break on a downtown walk.",
+        "walk": "Enter from Junín and ask for a table if you want a longer pause. Afterwards, return to the pedestrian street to continue towards Bolívar Park.",
+        "manager": "Salón Versalles.",
+        "question": "What detail should I look for on site?",
+        "answer": "The walls and main dining room are part of the experience."
+      },
+      "zh": {
+        "title": "凡尔赛咖啡馆",
+        "history": "在胡宁步行街逛老城，可以到这间老咖啡馆坐下休息。",
+        "walk": "从胡宁街进店，想从容休息就找桌坐下。离店回到步行街，继续往玻利瓦尔公园走。",
+        "manager": "凡尔赛咖啡馆。",
+        "question": "到现场最值得留意什么？",
+        "answer": "墙上陈设与主厅格局，也值得点完咖啡之后慢慢看。"
+      }
+    },
+    "visitSource": "https://www.medellin.travel/salon-versalles/"
+  },
+  {
+    "slug": "reposteria-astor-junin",
+    "name": "Repostería Astor Junín",
+    "source": "https://www.medellin.travel/wp-content/uploads/2025/02/Viveelcentro.pdf#page=46",
+    "photoSource": "https://www.medellin.travel/wp-content/uploads/2025/02/Viveelcentro.pdf#page=46",
+    "photo": "/city/reposteria-astor-junin.webp",
+    "locales": {
+      "es": {
+        "title": "Repostería Astor de Junín",
+        "history": "La sucursal histórica de Junín exhibe chocolates y dulces como el moro Sapo.",
+        "walk": "Recorre Junín hasta el 52-84, mira primero la vitrina y decide si te quedas a tomar algo o llevas un dulce para más tarde.",
+        "manager": "Repostería Astor.",
+        "question": "¿Qué detalle se aprecia mejor en el lugar?",
+        "answer": "El mostrador es el punto de partida para entender sus especialidades antes de pedir."
+      },
+      "en": {
+        "title": "Astor Pastry Shop on Junín",
+        "history": "The historic Junín branch displays chocolates and sweets such as the moro Sapo.",
+        "walk": "Walk along Junín to 52-84. Start with the display case, then decide whether to sit down or buy something for later.",
+        "manager": "Repostería Astor.",
+        "question": "What detail should I look for on site?",
+        "answer": "Start at the counter to see the specialties before ordering."
+      },
+      "zh": {
+        "title": "胡宁街阿斯托糕点店",
+        "history": "胡宁街老店的柜台陈列巧克力和招牌蛙形甜点 moro Sapo。",
+        "walk": "沿胡宁街走到 52-84 号，先看陈列柜，再决定坐下来喝点东西，还是带一份甜点继续走。",
+        "manager": "阿斯托糕点店。",
+        "question": "到现场最值得留意什么？",
+        "answer": "点单前可以先看柜中有哪些样式。"
+      }
+    },
+    "visitSource": "https://www.elastor.com.co/sedes/"
+  },
+  {
+    "slug": "solar-del-aguila",
+    "name": "El Solar del Águila",
+    "source": "https://www.medellin.travel/wp-content/uploads/2025/02/Viveelcentro.pdf#page=64",
+    "photoSource": "https://www.medellin.travel/wp-content/uploads/2025/02/Viveelcentro.pdf#page=64",
+    "photo": "/city/solar-del-aguila.webp",
+    "locales": {
+      "es": {
+        "title": "El Solar del Águila",
+        "history": "En Prado, un jardín con instalaciones y un espacio de escena acompañan la programación del Solar.",
+        "walk": "Desde Metro Prado sube hacia Carrera 45, busca el número 59-77 y pregunta si tu actividad se hace en el jardín o dentro.",
+        "manager": "El Águila Descalza.",
+        "question": "¿Qué detalle se aprecia mejor en el lugar?",
+        "answer": "Su dirección tiene entrada propia, cerca del Teatro Prado El Águila Descalza."
+      },
+      "en": {
+        "title": "El Solar del Águila Cultural Space",
+        "history": "At the Solar in Prado, a garden with installations and a performance area frame the program.",
+        "walk": "From Prado metro climb towards Carrera 45, find 59-77 and ask whether your event is in the garden or indoors.",
+        "manager": "El Águila Descalza.",
+        "question": "What detail should I look for on site?",
+        "answer": "It has its own entrance close to Teatro Prado El Águila Descalza."
+      },
+      "zh": {
+        "title": "鹰庭文化空间",
+        "history": "普拉多区的鹰庭设有带装置作品的花园和独立演出空间。",
+        "walk": "从普拉多地铁站走向 Carrera 45，找到 59-77 号，确认安排的活动在花园还是室内。",
+        "manager": "赤脚鹰剧团。",
+        "question": "到现场最值得留意什么？",
+        "answer": "花园里的装置作品与演出区相邻。从街上辨认鹰庭入口时，可留意它与赤脚鹰剧院分属不同门牌。"
+      }
+    },
+    "visitSource": "https://infolocal.comfenalcoantioquia.com/index.php/solar-del-aguila"
+  },
+  {
+    "slug": "palacio-egipcio",
+    "name": "Palacio Egipcio de Medellín",
+    "source": "https://www.centrodemedellin.co/imagenes/galeria/Gal113Img1861.jpg",
+    "photoSource": "https://www.centrodemedellin.co/imagenes/galeria/Gal113Img1861.jpg",
+    "photo": "/city/palacio-egipcio.webp",
+    "locales": {
+      "es": {
+        "title": "Palacio Egipcio",
+        "history": "La fachada de inspiración egipcia introduce otro lenguaje arquitectónico en Prado.",
+        "walk": "Busca el inmueble en Carrera 47 y mira su frente desde la acera. Si tienes una visita guiada, llega al número de la sede y espera allí al grupo.",
+        "manager": "Fundación Visión Planeta Azul.",
+        "question": "¿Qué detalle se aprecia mejor en el lugar?",
+        "answer": "El edificio funciona como sede de un proyecto cultural que promueve el patrimonio del barrio."
+      },
+      "en": {
+        "title": "Egyptian Palace",
+        "history": "An Egyptian-inspired façade introduces a different architectural vocabulary to Prado.",
+        "walk": "Find the building on Carrera 47 and view the front from the pavement. For a guided visit, go to the venue number and meet the group there.",
+        "manager": "Visión Planeta Azul Foundation.",
+        "question": "What detail should I look for on site?",
+        "answer": "The building houses a cultural project focused on the neighborhood's heritage."
+      },
+      "zh": {
+        "title": "麦德林埃及宫",
+        "history": "仿古埃及风格的立面给普拉多街区带来另一种建筑面貌。",
+        "walk": "到 Carrera 47 找到建筑，从人行道观察外观。预约了导览时，按馆方门牌到入口集合。",
+        "manager": "蓝色星球愿景基金会。",
+        "question": "到现场最值得留意什么？",
+        "answer": "从人行道能同时看到高塔与立柱。建筑内部用于社区文化与历史遗产活动。"
+      }
+    },
+    "visitSource": "https://palacioegipcio.wixsite.com/info/somos"
+  },
+  {
+    "slug": "casa-del-patrimonio-prado",
+    "name": "Casa del Patrimonio Medellín",
+    "source": "https://www.medellin.travel/wp-content/uploads/2025/02/Viveelcentro.pdf#page=70",
+    "photoSource": "https://www.medellin.travel/wp-content/uploads/2025/02/Viveelcentro.pdf#page=70",
+    "photo": "/city/casa-del-patrimonio-prado.webp",
+    "locales": {
+      "es": {
+        "title": "Casa del Patrimonio",
+        "history": "Esta casa de influencia republicana sirve para actividades en torno a la conservación del patrimonio.",
+        "walk": "Desde el barrio Prado recorre Calle 59 hasta la esquina. Observa primero cómo gira la fachada y visita después la actividad a la que el espacio convoque.",
+        "manager": "Alcaldía de Medellín · Secretaría de Cultura Ciudadana.",
+        "question": "¿Qué detalle se aprecia mejor en el lugar?",
+        "answer": "Los ventanales altos y el volumen de esquina se perciben desde ambas calles."
+      },
+      "en": {
+        "title": "Medellín Heritage House",
+        "history": "This Republican-influenced house hosts activities on heritage conservation.",
+        "walk": "Follow Calle 59 through Prado to the corner. Look at the way the façade turns, then join the public activity advertised by the venue.",
+        "manager": "Medellín Secretariat of Civic Culture.",
+        "question": "What detail should I look for on site?",
+        "answer": "Its tall windows and corner volume are visible from both streets."
+      },
+      "zh": {
+        "title": "麦德林文化遗产之家",
+        "history": "这栋带有共和时期建筑风格的房屋用于文化遗产保护活动。",
+        "walk": "沿普拉多区 Calle 59 走到街角，先观察转角立面，再按场所公告参加对外活动。",
+        "manager": "麦德林市公民文化局。",
+        "question": "到现场最值得留意什么？",
+        "answer": "从街角两面都能看到高窗和建筑的转角轮廓。"
+      }
+    },
+    "visitSource": "https://agenda.patrimoniomedellin.gov.co/programas/casa-del-patrimonio/contacto/"
+  },
+  {
+    "slug": "iglesia-espiritu-santo-prado",
+    "name": "Iglesia del Espíritu Santo Prado",
+    "source": "https://www.medellin.travel/wp-content/uploads/2025/02/Viveelcentro.pdf#page=77",
+    "photoSource": "https://www.medellin.travel/wp-content/uploads/2025/02/Viveelcentro.pdf#page=77",
+    "photo": "/city/iglesia-espiritu-santo-prado.webp",
+    "locales": {
+      "es": {
+        "title": "Iglesia del Espíritu Santo de Prado",
+        "history": "El templo de estilo neogótico y sus jardines forman una pausa en la cuadrícula de Prado.",
+        "walk": "Llega por Calle 63, mira el conjunto desde el borde del jardín y entra solo por el acceso que la parroquia tenga abierto.",
+        "manager": "Parroquia del Espíritu Santo de Prado.",
+        "question": "¿Qué detalle se aprecia mejor en el lugar?",
+        "answer": "Si hay acceso, mira el techo desde la nave para distinguir los detalles que no se ven desde la acera."
+      },
+      "en": {
+        "title": "Holy Spirit Church in Prado",
+        "history": "The neo-Gothic church and its gardens make a break in Prado's street grid.",
+        "walk": "Approach on Calle 63, look across the garden and use the entrance currently open to parish visitors.",
+        "manager": "Holy Spirit Parish in Prado.",
+        "question": "What detail should I look for on site?",
+        "answer": "When open, look up from the nave to see details hidden from the pavement."
+      },
+      "zh": {
+        "title": "普拉多圣灵教堂",
+        "history": "这座新哥特式教堂和花园为普拉多棋盘式街道留出一块安静空间。",
+        "walk": "从 Calle 63 靠近，在花园边看教堂整体，从堂区当时对访客开放的入口入内。",
+        "manager": "普拉多圣灵堂区。",
+        "question": "到现场最值得留意什么？",
+        "answer": "开放时可从中殿抬头看天花细部。"
+      }
+    },
+    "visitSource": "https://arqmedellin.co/parroquias/el-espiritu-santo/"
+  },
+  {
+    "slug": "casa-tres-patios",
+    "name": "Casa Tres Patios Medellín",
+    "source": "https://www.medellin.travel/wp-content/uploads/2025/02/Viveelcentro.pdf#page=78",
+    "photoSource": "https://www.medellin.travel/wp-content/uploads/2025/02/Viveelcentro.pdf#page=78",
+    "photo": "/city/casa-tres-patios.webp",
+    "locales": {
+      "es": {
+        "title": "Casa Tres Patios",
+        "history": "En una casa de Prado, la fundación conecta la creación artística con proyectos de educación y comunidad.",
+        "walk": "Busca la entrada sobre Carrera 50A, verifica si tu actividad requiere inscripción y pregunta en qué sala empieza antes de recorrer la casa.",
+        "manager": "Fundación Casa Tres Patios.",
+        "question": "¿Qué detalle se aprecia mejor en el lugar?",
+        "answer": "Un taller o exposición ofrece una forma concreta de entrar en esa programación."
+      },
+      "en": {
+        "title": "Casa Tres Patios Arts Center",
+        "history": "In a Prado house, the foundation links art practice with education and community projects.",
+        "walk": "Find the entrance on Carrera 50A, check whether your activity requires registration and ask which room it starts in before exploring the house.",
+        "manager": "Casa Tres Patios Foundation.",
+        "question": "What detail should I look for on site?",
+        "answer": "A workshop or exhibition offers a practical way to experience that work."
+      },
+      "zh": {
+        "title": "三庭艺术中心",
+        "history": "基金会在普拉多一栋住宅里把艺术创作与教育和社区项目结合起来。",
+        "walk": "从 Carrera 50A 找入口，核对所选活动是否要报名，进屋参观前先问活动从哪个房间开始。",
+        "manager": "三庭艺术中心基金会。",
+        "question": "到现场最值得留意什么？",
+        "answer": "选一场工作坊或展览，最容易了解这里的活动。"
+      }
+    },
+    "visitSource": "https://www.casatrespatios.org/",
+    "photoCredit": "Fundación Casa Tres Patios"
   }
 ]

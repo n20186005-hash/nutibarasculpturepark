@@ -1048,5 +1048,317 @@
         "想看特定活动，先查馆方日程。平时来访也可以通过点唱机和墙上陈设认识探戈。"
       ]
     }
+  },
+  "parque-lineal-ciudad-del-rio": {
+    "related": "mamm",
+    "es": {
+      "background": "Los caminos y el césped muestran cómo el antiguo sector industrial se abrió a usos residenciales y culturales."
+    },
+    "en": {
+      "background": "Paths and lawns show how the former industrial area opened up to residential and cultural uses."
+    },
+    "zh": {
+      "background": "从步道和草坪可以看出，这片旧工业区如何转向居住与文化用途。"
+    }
+  },
+  "parque-lineal-la-presidenta": {
+    "related": "parque-el-poblado",
+    "es": {
+      "background": "Desde los cruces se aprecia cómo el cauce corta la trama de calles."
+    },
+    "en": {
+      "background": "The crossings reveal how the watercourse cuts through the street grid."
+    },
+    "zh": {
+      "background": "从跨溪处看，可见河道怎样切过城市街网。"
+    }
+  },
+  "puente-de-guayaquil": {
+    "related": "pueblito-paisa-cerro-nutibara",
+    "es": {
+      "background": "Su antigua función de paso del camino al sur se entiende al mirar las dos riberas desde el tablero."
+    },
+    "en": {
+      "background": "Looking at both banks from the deck helps explain its role on the old road south."
+    },
+    "zh": {
+      "background": "站在桥面看两岸，可以理解它昔日为何是通向南部道路的过河点。"
+    }
+  },
+  "iglesia-san-antonio-centro": {
+    "related": "parque-san-antonio",
+    "es": {
+      "background": "En la nave destacan los altares de madera y el órgano, dos detalles que cambian por completo la escala del interior en relación con la plaza."
+    },
+    "en": {
+      "background": "Wooden altars and an organ draw the eye inside, where the scale feels very different from the square."
+    },
+    "zh": {
+      "background": "进入中殿后，可留意高耸的木祭坛和管风琴，感受室内尺度和外面广场的差别。"
+    }
+  },
+  "iglesia-san-jose-centro": {
+    "related": "paraninfo-san-ignacio",
+    "es": {
+      "background": "Dentro, el órgano tubular es una segunda parada que permite comparar el arte público con el patrimonio musical del templo."
+    },
+    "en": {
+      "background": "The pipe organ inside offers a second stop, shifting the focus from public sculpture to musical heritage."
+    },
+    "zh": {
+      "background": "入内后再看管风琴，把公共雕塑与教堂的音乐遗产放在同一次参观里。"
+    }
+  },
+  "paraninfo-san-ignacio": {
+    "related": "claustro-comfama",
+    "es": {
+      "background": "Sus columnas y ventanas altas se leen mejor al separarse de la fachada."
+    },
+    "en": {
+      "background": "Step back to take in its columns and tall windows together."
+    },
+    "zh": {
+      "background": "退到广场内，能同时看清成排立柱和高窗。"
+    }
+  },
+  "claustro-comfama": {
+    "related": "iglesia-san-ignacio-loyola",
+    "es": {
+      "background": "El paseo permite recorrer una arquitectura de patios antes de entrar a una sala con programación propia."
+    },
+    "en": {
+      "background": "The courtyard layout is worth noticing on the way to whichever room is hosting your event."
+    },
+    "zh": {
+      "background": "走向所选活动厅前，可以先观察围绕庭院布置的空间。"
+    }
+  },
+  "iglesia-san-ignacio-loyola": {
+    "related": "claustro-comfama",
+    "es": {
+      "background": "La fachada barroca contrasta con los dos edificios vecinos y da un punto de orientación en la plaza."
+    },
+    "en": {
+      "background": "Between the Paraninfo and cloister, its Baroque front provides a distinct landmark in the square."
+    },
+    "zh": {
+      "background": "巴洛克正面与两侧建筑各具特色，也方便在广场上辨认方向。"
+    }
+  },
+  "teatro-matacandelas": {
+    "related": "ateneo-porfirio",
+    "es": {
+      "background": "El zaguán y el patio enlazan la calle con el teatro y permiten entender el carácter doméstico de la sede."
+    },
+    "en": {
+      "background": "Its entry passage and courtyard connect the street to the theater and reveal the building's domestic layout."
+    },
+    "zh": {
+      "background": "入口通道和庭院把街道与演出厅接起来，也让人辨认这栋建筑原来的住宅格局。"
+    }
+  },
+  "teatro-popular-medellin": {
+    "related": "homero-manzi",
+    "es": {
+      "background": "Su sede está en la misma cuadra del local Homero Manzi, lo que permite seguir una noche de teatro con una parada de tango."
+    },
+    "en": {
+      "background": "Homero Manzi is on the same block, making it straightforward to pair a performance with a tango stop."
+    },
+    "zh": {
+      "background": "奥梅罗·曼西探戈文化馆就在同一街段，看完戏可接着去听探戈。"
+    }
+  },
+  "teatro-agite": {
+    "related": "teatro-pablo-tobon-uribe",
+    "es": {
+      "background": "La pequeña entrada sobre Calle 52 lleva a un espacio donde suele importar tanto el movimiento como el diálogo."
+    },
+    "en": {
+      "background": "The small entrance on Calle 52 leads to a venue where movement can matter as much as dialogue."
+    },
+    "zh": {
+      "background": "Calle 52 上的小入口通往一处剧场，在这里动作和对白同样重要。"
+    }
+  },
+  "palacio-bellas-artes": {
+    "related": "pequeno-teatro",
+    "es": {
+      "background": "En el auditorio, la iluminación perimetral marca los niveles del techo sobre la platea."
+    },
+    "en": {
+      "background": "In the auditorium, lighting around the perimeter picks out the layered ceiling above the seats."
+    },
+    "zh": {
+      "background": "礼堂内环绕式灯带勾勒出观众席上方层叠的天花。"
+    }
+  },
+  "parque-del-periodista": {
+    "related": "museo-casa-de-la-memoria",
+    "es": {
+      "background": "La escultura convierte una pausa en el camino de La Playa en una visita de memoria urbana."
+    },
+    "en": {
+      "background": "The sculpture turns a pause off La Playa into a visit about the city's memory."
+    },
+    "zh": {
+      "background": "离开拉普拉亚大道走进这座小公园，可以留几分钟了解城市记忆。"
+    }
+  },
+  "centro-colombo-americano": {
+    "related": "casa-barrientos",
+    "es": {
+      "background": "La marquesina iluminada es una buena pista para reconocer la entrada del cine."
+    },
+    "en": {
+      "background": "Its illuminated marquee is a useful landmark for finding the cinema entrance."
+    },
+    "zh": {
+      "background": "灯光招牌是辨认影院入口的好地标。"
+    }
+  },
+  "centro-cultural-camara": {
+    "related": "centro-colombo-americano",
+    "es": {
+      "background": "En el vestíbulo se conserva un fresco de Pedro Nel Gómez sobre el desarrollo económico y biológico de Antioquia."
+    },
+    "en": {
+      "background": "The lobby holds a Pedro Nel Gómez fresco about Antioquia’s economic and biological development."
+    },
+    "zh": {
+      "background": "大厅保存着佩德罗·内尔·戈麦斯的湿壁画，描绘安蒂奥基亚的经济与生物发展。"
+    }
+  },
+  "casa-barrientos": {
+    "related": "palacio-bellas-artes",
+    "es": {
+      "background": "El jardín delantero permite distinguirla de los edificios continuos de la avenida."
+    },
+    "en": {
+      "background": "Its front garden sets it apart from the continuous street fronts along the avenue."
+    },
+    "zh": {
+      "background": "沿大道走时，临街花园让它在连续的建筑立面间格外醒目。"
+    }
+  },
+  "iglesia-la-veracruz": {
+    "related": "plaza-botero",
+    "es": {
+      "background": "La fachada blanca y su remate escalonado se aprecian mejor desde el atrio."
+    },
+    "en": {
+      "background": "The white façade and stepped crown are easiest to see from the forecourt."
+    },
+    "zh": {
+      "background": "从前庭看，白色立面和逐层收窄的顶部最清楚。"
+    }
+  },
+  "edificio-victor-bedout": {
+    "related": "iglesia-la-veracruz",
+    "es": {
+      "background": "La lectura de las figuras cambia cuando se observan juntas, por encima de los comercios."
+    },
+    "en": {
+      "background": "Seen together high above the shops, the figures are easier to compare."
+    },
+    "zh": {
+      "background": "从稍远处越过沿街店面一起看，最容易比较三张脸。"
+    }
+  },
+  "casa-centro-cultural": {
+    "related": "pasaje-junin",
+    "es": {
+      "background": "La escala doméstica sigue siendo visible desde Junín."
+    },
+    "en": {
+      "background": "Its domestic scale is still apparent from Junín."
+    },
+    "zh": {
+      "background": "从胡宁街附近仍能看出旧宅的尺度。"
+    }
+  },
+  "salon-versalles": {
+    "related": "reposteria-astor-junin",
+    "es": {
+      "background": "Las paredes y el salón principal forman parte de lo que se viene a ver."
+    },
+    "en": {
+      "background": "The walls and main dining room are part of the experience."
+    },
+    "zh": {
+      "background": "墙上陈设与主厅格局，也值得点完咖啡之后慢慢看。"
+    }
+  },
+  "reposteria-astor-junin": {
+    "related": "salon-versalles",
+    "es": {
+      "background": "El mostrador es el punto de partida para entender sus especialidades antes de pedir."
+    },
+    "en": {
+      "background": "Start at the counter to see the specialties before ordering."
+    },
+    "zh": {
+      "background": "点单前可以先看柜中有哪些样式。"
+    }
+  },
+  "solar-del-aguila": {
+    "related": "teatro-prado-el-aguila-descalza",
+    "es": {
+      "background": "Su dirección tiene entrada propia, cerca del Teatro Prado El Águila Descalza."
+    },
+    "en": {
+      "background": "It has its own entrance close to Teatro Prado El Águila Descalza."
+    },
+    "zh": {
+      "background": "花园里的装置作品与演出区相邻。从街上辨认鹰庭入口时，可留意它与赤脚鹰剧院分属不同门牌。"
+    }
+  },
+  "palacio-egipcio": {
+    "related": "casa-del-patrimonio-prado",
+    "es": {
+      "background": "El edificio funciona como sede de un proyecto cultural que promueve el patrimonio del barrio."
+    },
+    "en": {
+      "background": "The building houses a cultural project focused on the neighborhood's heritage."
+    },
+    "zh": {
+      "background": "从人行道能同时看到高塔与立柱。建筑内部用于社区文化与历史遗产活动。"
+    }
+  },
+  "casa-del-patrimonio-prado": {
+    "related": "palacio-egipcio",
+    "es": {
+      "background": "Los ventanales altos y el volumen de esquina se perciben desde ambas calles."
+    },
+    "en": {
+      "background": "Its tall windows and corner volume are visible from both streets."
+    },
+    "zh": {
+      "background": "从街角两面都能看到高窗和建筑的转角轮廓。"
+    }
+  },
+  "iglesia-espiritu-santo-prado": {
+    "related": "casa-tres-patios",
+    "es": {
+      "background": "Si hay acceso, mira el techo desde la nave para distinguir los detalles que no se ven desde la acera."
+    },
+    "en": {
+      "background": "When open, look up from the nave to see details hidden from the pavement."
+    },
+    "zh": {
+      "background": "开放时可从中殿抬头看天花细部。"
+    }
+  },
+  "casa-tres-patios": {
+    "related": "iglesia-espiritu-santo-prado",
+    "es": {
+      "background": "Un taller o exposición ofrece una forma concreta de entrar en esa programación."
+    },
+    "en": {
+      "background": "A workshop or exhibition offers a practical way to experience that work."
+    },
+    "zh": {
+      "background": "选一场工作坊或展览，最容易了解这里的活动。"
+    }
   }
 }

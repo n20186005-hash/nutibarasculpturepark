@@ -49,6 +49,10 @@ export default async function CityGuide({params}: Props) {
   const accessType = accessTypes[practical.kind];
   const nearby = guides.find(guide => guide.slug === experience?.related);
   const next = guides[(index + 1) % guides.length];
+  const linkedGuides = guides.filter(guide =>
+    guide.slug !== nearby?.slug && guide.slug !== next.slug && guideExperiences[guide.slug]?.related === slug,
+  );
+  const photoCredit = 'photoCredit' in place ? place.photoCredit : undefined;
   const location = `${visit.location}, Medellín, Antioquia`;
   const official = ('visitSource' in place && place.visitSource) || place.source;
   const operator = practical.operator || official;
@@ -72,7 +76,7 @@ export default async function CityGuide({params}: Props) {
     [v.official, <a key="official" className="underline" href={official}>{v.visitInfo}</a>],
   ];
   const faqs: Array<[string, ReactNode]> = [
-    localExperience ? [localExperience.faq[0], localExperience.faq[1]] : [text.question, text.answer],
+    localExperience?.faq ? [localExperience.faq[0], localExperience.faq[1]] : [text.question, text.answer],
     [v.timeQuestion, duration],
     [v.planQuestion, practical.tips[locale]],
     [t.arrival, text.walk],
@@ -119,7 +123,7 @@ export default async function CityGuide({params}: Props) {
 
       <figure className="mb-8">
         <img src={place.photo} alt={text.title} className="w-full max-h-[480px] object-contain rounded-xl" />
-        <figcaption className="mt-2 text-sm"><a href={place.source}>{new URL(place.source).hostname === 'www.medellin.travel' ? t.source : v.photoInfo}</a></figcaption>
+        <figcaption className="mt-2 text-sm"><a href={place.source}>{photoCredit || (new URL(place.source).hostname === 'www.medellin.travel' ? t.source : v.photoInfo)}</a></figcaption>
       </figure>
       <section className="mb-8">
         <h2 className={headingClass}>{v.explore}</h2>
@@ -188,6 +192,12 @@ export default async function CityGuide({params}: Props) {
         <h2 className={headingClass}>{t.faq}</h2>
         <dl className="space-y-4">{faqs.map(([question, answer]) => <div key={question}><dt className="font-semibold">{question}</dt><dd>{answer}</dd></div>)}</dl>
       </section>
+      {linkedGuides.length > 0 && <nav className="mt-8" aria-label={t.nearby}>
+        <h2 className={headingClass}>{t.nearby}</h2>
+        <ul className="space-y-2">{linkedGuides.map(guide => <li key={guide.slug}>
+          <a className="underline" href={`/${locale}/nearby/${guide.slug}`}>{guide.locales[locale].title}</a>
+        </li>)}</ul>
+      </nav>}
       <p className="mt-8">{t.next} · <a className="underline" href={`/${locale}/nearby/${next.slug}`}>{next.locales[locale].title}</a></p>
     </main>
     <Footer/>
