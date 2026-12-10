@@ -9,6 +9,7 @@ import {guides, labels, locales, type GuideLocale} from '@/lib/city-guides';
 import {accessTypes, guidePractical, lodging} from '@/lib/guide-practical';
 import {formatGuideRating, guideRatings} from '@/lib/guide-ratings';
 import featuredGuideDetails from '@/lib/featured-guide-details.json';
+import featuredGuidePlanning from '@/lib/featured-guide-planning.json';
 import {guideExperiences, visitLabels, visitDetails} from '@/lib/guide-visits';
 
 type Props = {params: Promise<{locale: GuideLocale; slug: string}>};
@@ -48,10 +49,11 @@ export default async function CityGuide({params}: Props) {
   const localExperience = experience?.[locale];
   const practical = guidePractical[slug];
   const observation = featuredGuideDetails[slug as keyof typeof featuredGuideDetails]?.[locale];
+  const plan = featuredGuidePlanning[slug as keyof typeof featuredGuidePlanning]?.[locale];
   const detailLabels = {
-    es: {observation: 'Qué observar', management: 'Fuente de gestión y visita', directions: 'Cómo llegar con Google Maps', orientation: '¿Dónde empiezo el recorrido?'},
-    en: {observation: 'What to look for', management: 'Management and visitor information', directions: 'Get directions in Google Maps', orientation: 'Where should I start my walk?'},
-    zh: {observation: '现场观察重点', management: '管理与参观资料', directions: '在 Google 地图规划路线', orientation: '从哪里开始步行游览？'},
+    es: {observation: 'Qué observar', management: 'Fuente de gestión y visita', directions: 'Cómo llegar con Google Maps', orientation: '¿Dónde empiezo el recorrido?', localName: 'Nombre local', manager: 'Gestión del lugar', highlights: 'Lo más destacado', photoQuestion: '¿Desde dónde conviene tomar una foto?', more: 'Más lugares para visitar'},
+    en: {observation: 'What to look for', management: 'Management and visitor information', directions: 'Get directions in Google Maps', orientation: 'Where should I start my walk?', localName: 'Local name', manager: 'Site management', highlights: 'Highlights', photoQuestion: 'Where is a good place to take a photo?', more: 'More places to visit'},
+    zh: {observation: '现场观察重点', management: '管理与参观资料', directions: '在 Google 地图规划路线', orientation: '从哪里开始步行游览？', localName: '当地名称', manager: '管理主体与参观范围', highlights: '景区特色', photoQuestion: '在哪里拍照最合适？', more: '更多周边专页'},
   }[locale];
   const accessType = accessTypes[practical.kind];
   const nearby = guides.find(guide => guide.slug === experience?.related);
@@ -63,6 +65,7 @@ export default async function CityGuide({params}: Props) {
   const location = `${visit.location}, Medellín, Antioquia`;
   const official = ('visitSource' in place && place.visitSource) || place.source;
   const operator = practical.operator || official;
+  const scheduleSource = practical.hoursSource || operator;
   const rating = guideRatings[slug];
   const ratingText = rating && formatGuideRating(rating, locale);
   const mapParams = new URLSearchParams({api: '1', query: `${place.name}, ${visit.location}, Medellín, Colombia`});
@@ -85,6 +88,19 @@ export default async function CityGuide({params}: Props) {
     [v.reference, practical.transit],
     [v.official, <a key="official" className="underline" href={official}>{v.visitInfo}</a>],
   ];
+  if (plan) {
+    facts.unshift([detailLabels.localName, place.name]);
+    facts.push(
+      [v.hours, hours],
+      [v.admission, admission],
+      [detailLabels.manager, <a key="management" className="underline" href="#about">{text.manager}</a>],
+    );
+    if (ratingText) {
+      facts.push([v.reviews, <a key="rating" className="underline" href={map}>{ratingText.summary} · {ratingText.source}</a>]);
+    }
+  }
+
+  const previousAdvice = localExperience?.advice || text.fieldNotes;
   const faqs: Array<[string, ReactNode]> = [
     localExperience?.faq ? [localExperience.faq[0], localExperience.faq[1]] : [text.question, text.answer],
     [v.timeQuestion, duration],
@@ -92,8 +108,12 @@ export default async function CityGuide({params}: Props) {
     observation && localVisit?.route?.[0] ? [detailLabels.orientation, localVisit.route[0]] : [t.arrival, text.walk],
     [v.whereQuestion, location],
     [v.ticketQuestion, admission],
-    [v.scheduleQuestion, <a className="underline" href={operator}>{v.visitInfo}</a>],
+    [v.scheduleQuestion, <a className="underline" href={scheduleSource}>{v.visitInfo}</a>],
   ];
+  if (plan) {
+    faqs.unshift([plan.question, plan.answer]);
+    if (photography) faqs.push([detailLabels.photoQuestion, photography]);
+  }
   if (nearby) faqs.push([v.nearbyQuestion, <a className="underline" href={`/${locale}/nearby/${nearby.slug}`}>{nearby.locales[locale].title}</a>]);
 
   const structured = {
@@ -107,6 +127,15 @@ export default async function CityGuide({params}: Props) {
     address: {'@type': 'PostalAddress', streetAddress: visit.location, addressLocality: 'Medellín', addressRegion: 'Antioquia', addressCountry: 'CO'},
   };
 
+  const aboutSection = (
+    <section id="about" className="mb-8 rounded-xl border p-5" style={{background:'var(--card-bg)', borderColor:'var(--border-color)'}}>
+      <h2 className={headingClass}>{v.about(text.title)}</h2>
+      <p className="leading-relaxed">{text.manager}</p>
+      {plan && <p className="mt-3 leading-relaxed">{accessType.type[locale]} · {location}</p>}
+      <a className="mt-2 inline-block underline" href={operator}>{observation ? detailLabels.management : v.visitInfo}</a>
+    </section>
+  );
+
   return <>
     <Header solid />
     <main className="max-w-4xl mx-auto px-4 sm:px-6 pt-24 pb-16" style={{color:'var(--text-primary)'}}>
@@ -117,7 +146,7 @@ export default async function CityGuide({params}: Props) {
       <script type="application/ld+json" dangerouslySetInnerHTML={{__html: JSON.stringify(structured).replace(/</g, '\\u003c')}} />
       <div className="mb-8">
         <h1 className="font-display text-3xl sm:text-5xl font-semibold mb-3">{text.title}</h1>
-        <p className="font-medium mb-3">{accessType.type[locale]} · Medellín</p>
+        <p className="font-medium mb-3">{plan?.tagline || `${accessType.type[locale]} · Medellín`}</p>
         <p className="leading-relaxed mb-3">{hours}</p>
         <div className="flex flex-wrap gap-x-5 gap-y-2 text-sm">
           <a className="underline" href={map}>{t.map} · {text.title}</a>
@@ -125,25 +154,27 @@ export default async function CityGuide({params}: Props) {
         </div>
       </div>
 
-      <section id="about" className="mb-8 rounded-xl border p-5" style={{background:'var(--card-bg)', borderColor:'var(--border-color)'}}>
-        <h2 className={headingClass}>{v.about(text.title)}</h2>
-        <p className="leading-relaxed">{text.manager}</p>
-        {observation && <p className="mt-3 leading-relaxed">{text.history}</p>}
-        <a className="mt-2 inline-block underline" href={operator}>{observation ? detailLabels.management : v.visitInfo}</a>
-      </section>
+      {!plan && aboutSection}
 
       <figure className="mb-8">
         <img src={place.photo} alt={text.title} className="w-full max-h-[480px] object-contain rounded-xl" />
         <figcaption className="mt-2 text-sm"><a href={place.source}>{photoCredit || (new URL(place.source).hostname === 'www.medellin.travel' ? t.source : v.photoInfo)}</a></figcaption>
       </figure>
       <section className="mb-8">
-        <h2 className={headingClass}>{observation ? detailLabels.observation : v.explore}</h2>
-        <p className="leading-relaxed">{observation || text.history}</p>
+        <h2 className={headingClass}>{v.explore}</h2>
+        <p className="leading-relaxed">{plan ? text.history : (observation || text.history)}</p>
       </section>
       <section className="mb-8">
         <h2 className={headingClass}>{v.advice}</h2>
-        <p className="leading-relaxed">{localExperience?.advice || text.fieldNotes || practical.tips[locale]}</p>
+        <p className="leading-relaxed">{previousAdvice || plan?.answer || practical.tips[locale]}</p>
+        {plan && previousAdvice && <p className="mt-2 leading-relaxed">{plan.answer}</p>}
+        {plan && <p className="mt-2 leading-relaxed">{v.visitLength} · {duration}</p>}
       </section>
+      {plan && <section className="mb-8">
+        <h2 className={headingClass}>{detailLabels.highlights}</h2>
+        <p className="leading-relaxed">{observation}</p>
+      </section>}
+      {plan && aboutSection}
       <section className="mb-8">
         <h2 className={headingClass}>{v.facts}</h2>
         <dl className="divide-y rounded-xl border" style={{borderColor:'var(--border-color)'}}>
@@ -156,7 +187,7 @@ export default async function CityGuide({params}: Props) {
         <h2 className={headingClass}>{v.hours}</h2>
         <p className="leading-relaxed">{hours}</p>
         {hasPreviousAccess && previousAccess !== hours && <p className="mt-2 leading-relaxed">{previousAccess}</p>}
-        <a className="underline" href={operator}>{v.visitInfo}</a>
+        <a className="underline" href={scheduleSource}>{v.visitInfo}</a>
       </section>
       <section className="mb-8">
         <h2 className={headingClass}>{v.admission}</h2>
@@ -203,13 +234,19 @@ export default async function CityGuide({params}: Props) {
         <h2 className={headingClass}>{t.faq}</h2>
         <dl className="space-y-4">{faqs.map(([question, answer]) => <div key={question}><dt className="font-semibold">{question}</dt><dd>{answer}</dd></div>)}</dl>
       </section>
-      {linkedGuides.length > 0 && <nav className="mt-8" aria-label={t.nearby}>
-        <h2 className={headingClass}>{t.nearby}</h2>
-        <ul className="space-y-2">{linkedGuides.map(guide => <li key={guide.slug}>
+      {(plan || linkedGuides.length > 0) && <nav className="mt-8" aria-label={t.nearby}>
+        <h2 className={headingClass}>{plan ? detailLabels.more : t.nearby}</h2>
+        <ul className="space-y-2">
+          {plan && nearby && nearby.slug !== next.slug && <li>
+            <a className="underline" href={`/${locale}/nearby/${nearby.slug}`}>{nearby.locales[locale].title}</a>
+          </li>}
+          {linkedGuides.map(guide => <li key={guide.slug}>
           <a className="underline" href={`/${locale}/nearby/${guide.slug}`}>{guide.locales[locale].title}</a>
-        </li>)}</ul>
+        </li>)}
+          {plan && <li><a className="underline" href={`/${locale}/nearby/${next.slug}`}>{next.locales[locale].title}</a></li>}
+        </ul>
       </nav>}
-      <p className="mt-8">{t.next} · <a className="underline" href={`/${locale}/nearby/${next.slug}`}>{next.locales[locale].title}</a></p>
+      {!plan && <p className="mt-8">{t.next} · <a className="underline" href={`/${locale}/nearby/${next.slug}`}>{next.locales[locale].title}</a></p>}
     </main>
     <Footer/>
   </>;

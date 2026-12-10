@@ -1,0 +1,512 @@
+{
+  "museo-de-geociencias": {
+    "es": {
+      "tagline": "Minerales y fósiles en la Facultad de Minas",
+      "question": "¿Qué entrada uso dentro del campus?",
+      "answer": "Identifícate en la portería de la Facultad de Minas y pide orientación al bloque M3; el museo queda en el segundo piso."
+    },
+    "en": {
+      "tagline": "Minerals and fossils at the Faculty of Mines",
+      "question": "Which entrance do I use on campus?",
+      "answer": "Check in at the Faculty of Mines gate and ask for Block M3. The museum is on the second floor."
+    },
+    "zh": {
+      "tagline": "走进矿业学院看矿物与化石",
+      "question": "进校后从哪里进馆？",
+      "answer": "先在矿业学院门岗说明来访目的，再找 M3 楼，博物馆在二楼。"
+    }
+  },
+  "parque-gabo": {
+    "es": {
+      "tagline": "Jardines para pasear junto a Telemedellín",
+      "question": "¿Puedo visitar solo el jardín?",
+      "answer": "Sí. Usa la entrada de Carrera 43F para el paseo libre; reserva aparte si quieres el recorrido por los estudios."
+    },
+    "en": {
+      "tagline": "Garden paths beside Telemedellín",
+      "question": "Can I visit just the garden?",
+      "answer": "Yes. Use the Carrera 43F entrance for the free garden visit. Book the studio tour separately."
+    },
+    "zh": {
+      "tagline": "在麦德林电视台旁逛花园",
+      "question": "可以只逛花园吗？",
+      "answer": "可以。从 Carrera 43F 入口进去可免费逛花园，参观电视演播室要另约导览。"
+    }
+  },
+  "ateneo-porfirio": {
+    "es": {
+      "tagline": "Funciones y talleres dentro de Torres de Bomboná",
+      "question": "¿Cuál es la referencia para encontrar la sala?",
+      "answer": "Busca el local 9901 dentro de Torres de Bomboná. Lleva el nombre de la función para que te indiquen la sala correspondiente."
+    },
+    "en": {
+      "tagline": "Performances and workshops inside Torres de Bomboná",
+      "question": "How do I find the auditorium?",
+      "answer": "Look for unit 9901 inside Torres de Bomboná. Have the show name handy so staff can direct you to the right room."
+    },
+    "zh": {
+      "tagline": "到邦博纳大楼里看演出、参加工作坊",
+      "question": "怎样找到演出厅入口？",
+      "answer": "进邦博纳大楼后找 9901 号铺位，准备好节目名称，方便工作人员指引到对应的厅。"
+    }
+  },
+  "homero-manzi": {
+    "es": {
+      "tagline": "Tango en un salón de La Candelaria",
+      "question": "¿Cómo combino el salón con una función de teatro?",
+      "answer": "El Teatro Popular está en la misma cuadra de Calle 48. Empieza por la actividad con horario fijo y deja el otro local para la salida."
+    },
+    "en": {
+      "tagline": "Tango in a La Candelaria listening room",
+      "question": "How can I pair the tango room with a theater show?",
+      "answer": "Teatro Popular is on the same block of Calle 48. Start with whichever event has a fixed time and visit the other venue afterwards."
+    },
+    "zh": {
+      "tagline": "在老城的小厅里听探戈",
+      "question": "怎样把探戈馆和剧院排在同一天？",
+      "answer": "大众剧院就在 Calle 48 同一街段。先排有固定开场时间的活动，散场后再去另一家。"
+    }
+  },
+  "parque-lineal-ciudad-del-rio": {
+    "es": {
+      "tagline": "Un paseo verde frente al Museo de Arte Moderno",
+      "question": "¿El paseo forma parte de la entrada al museo?",
+      "answer": "El paseo exterior sirve como parada propia. Si también quieres ver salas, organiza la entrada del MAMM como una visita aparte."
+    },
+    "en": {
+      "tagline": "A green walk beside the Museum of Modern Art",
+      "question": "Is the park walk part of museum admission?",
+      "answer": "The outdoor paths are a stop of their own. If you also want to see the galleries, plan MAMM admission separately."
+    },
+    "zh": {
+      "tagline": "沿现代艺术博物馆外的绿地散步",
+      "question": "逛绿地要买美术馆门票吗？",
+      "answer": "室外步道可单独游览。还想看美术馆展厅时，另按馆方的开放和购票安排。"
+    }
+  },
+  "parque-lineal-la-presidenta": {
+    "es": {
+      "tagline": "Sendero arbolado junto a la quebrada La Presidenta",
+      "question": "¿Cómo hago un paseo corto sin sumar más cuestas?",
+      "answer": "Baja por el acceso señalizado desde Avenida El Poblado, para junto a la baranda y vuelve por el mismo camino."
+    },
+    "en": {
+      "tagline": "A tree-lined walk beside La Presidenta creek",
+      "question": "How do I keep the walk short and avoid extra hills?",
+      "answer": "Take the marked access from Avenida El Poblado, pause at the railing and return by the same path."
+    },
+    "zh": {
+      "tagline": "沿拉普雷西登塔溪走绿荫步道",
+      "question": "怎样走一小段、少爬坡？",
+      "answer": "从波夫拉多大道沿指示进入步道，到栏杆旁看看溪流，然后原路返回。"
+    }
+  },
+  "puente-de-guayaquil": {
+    "es": {
+      "tagline": "Cuatro arcos del siglo XIX sobre el río Medellín",
+      "question": "¿Dónde veo los arcos completos?",
+      "answer": "Míralos en diagonal desde el acceso peatonal de Calle 32 antes de subir al tablero. Los arcos se ven mejor desde el lado."
+    },
+    "en": {
+      "tagline": "Four nineteenth-century arches over the Medellín River",
+      "question": "Where is the best view of the full arches?",
+      "answer": "View them diagonally from the Calle 32 pedestrian approach before stepping onto the deck. The side angle shows the arches clearly."
+    },
+    "zh": {
+      "tagline": "看麦德林河上的十九世纪四孔古桥",
+      "question": "在哪里看得清完整桥拱？",
+      "answer": "上桥前，在 Calle 32 行人入口斜侧看向桥身。侧面的角度更容易看清桥拱。"
+    }
+  },
+  "iglesia-san-antonio-centro": {
+    "es": {
+      "tagline": "Una iglesia histórica junto al Parque San Antonio",
+      "question": "¿Qué hago si llego durante un oficio?",
+      "answer": "Recorre primero la plaza y observa la fachada desde el atrio. Deja el interior para cuando se reanude el acceso de visitantes."
+    },
+    "en": {
+      "tagline": "A historic church beside Parque San Antonio",
+      "question": "What can I do if a service is in progress?",
+      "answer": "Walk around the square first and look at the church from the forecourt. Save the interior for when visitor access resumes."
+    },
+    "zh": {
+      "tagline": "从圣安东尼奥公园步入历史教堂",
+      "question": "赶上礼拜时怎么游览？",
+      "answer": "先逛广场，从教堂前庭观察外观。等堂方恢复访客入内后再看中殿。"
+    }
+  },
+  "iglesia-san-jose-centro": {
+    "es": {
+      "tagline": "Fuente, fachada y órgano en el centro histórico",
+      "question": "¿Cuál es la primera parada al bajar del tranvía?",
+      "answer": "Ve al atrio de la iglesia y rodea la fuente de Francisco Antonio Cano. Desde allí puedes comparar la escala de la fuente con la fachada."
+    },
+    "en": {
+      "tagline": "A fountain, church front and organ in the old town",
+      "question": "What should I see first after getting off the tram?",
+      "answer": "Go to the forecourt and walk around Francisco Antonio Cano’s fountain. From there, compare the scale of the fountain and church front."
+    },
+    "zh": {
+      "tagline": "沿喷泉和立面看进教堂中殿",
+      "question": "下电车后先看什么？",
+      "answer": "走到教堂前庭，绕弗朗西斯科·安东尼奥·卡诺的喷泉看一圈，在这里对照喷泉与教堂立面的尺度。"
+    }
+  },
+  "paraninfo-san-ignacio": {
+    "es": {
+      "tagline": "El frente histórico de la Universidad de Antioquia",
+      "question": "¿Puedo llegar sin reservar una actividad?",
+      "answer": "Puedes ver el frente desde la plazuela. Para entrar a un acto, confirma con la Universidad la sala y el acceso indicados para ese día."
+    },
+    "en": {
+      "tagline": "The historic University of Antioquia frontage",
+      "question": "Can I come without booking an event?",
+      "answer": "You can view the building from the square. For an event, check that day’s university listing for the room and entrance."
+    },
+    "zh": {
+      "tagline": "从圣伊格纳西奥广场看大学旧校舍",
+      "question": "没预约活动也能来看吗？",
+      "answer": "可以从广场看建筑正面。想参加活动时，先查大学当天安排的厅号和入口。"
+    }
+  },
+  "claustro-comfama": {
+    "es": {
+      "tagline": "Patios, biblioteca y programación cultural en San Ignacio",
+      "question": "¿La biblioteca y los talleres tienen el mismo horario que los patios?",
+      "answer": "Los patios tienen horario de uso libre; consulta por separado el horario de biblioteca y la ficha del taller, con inscripción cuando se indique."
+    },
+    "en": {
+      "tagline": "Courtyards, a library and cultural events in San Ignacio",
+      "question": "Do the library and workshops follow courtyard hours?",
+      "answer": "Courtyards have public opening hours. Check the library and workshop listings separately, and register when the workshop requires it."
+    },
+    "zh": {
+      "tagline": "逛圣伊格纳西奥的回廊、图书馆与活动空间",
+      "question": "图书馆和工作坊与庭院同一时段开放吗？",
+      "answer": "庭院按公共开放时段参观。图书馆和工作坊另查各自的时段，工作坊注明须报名时请提前登记。"
+    }
+  },
+  "iglesia-san-ignacio-loyola": {
+    "es": {
+      "tagline": "Portada de templo y plazas del conjunto San Ignacio",
+      "question": "¿Cómo distingo el acceso de la iglesia del de Comfama?",
+      "answer": "Busca la portada y la escalera principal entre el Paraninfo y el Claustro. Cada edificio tiene su propio acceso desde la plaza."
+    },
+    "en": {
+      "tagline": "A church portal on San Ignacio Square",
+      "question": "How do I distinguish the church entrance from Comfama’s?",
+      "answer": "Look for the church portal and main steps between the Paraninfo and the Claustro. Each building has its own entrance from the square."
+    },
+    "zh": {
+      "tagline": "在圣伊格纳西奥广场看教堂门廊",
+      "question": "怎么区分教堂和 Comfama 的入口？",
+      "answer": "找大学礼堂和旧修院之间的教堂正门及主台阶。三处建筑在广场上各有入口。"
+    }
+  },
+  "teatro-matacandelas": {
+    "es": {
+      "tagline": "Teatro en una casa de Bomboná",
+      "question": "¿A qué dirección debo llegar para la función?",
+      "answer": "Busca el letrero en Calle 47 #43-47. Entra por el zaguán y deja margen para ubicar la sala desde el patio."
+    },
+    "en": {
+      "tagline": "A theater inside a Bomboná house",
+      "question": "Which address should I use for a performance?",
+      "answer": "Look for the sign at Calle 47 #43-47. Enter through the passage and leave time to find the room from the courtyard."
+    },
+    "zh": {
+      "tagline": "到邦博纳旧宅里看戏",
+      "question": "看演出要导航到哪个门牌？",
+      "answer": "在 Calle 47 #43-47 找剧院招牌，从门厅进去，留几分钟从庭院找演出厅。"
+    }
+  },
+  "teatro-popular-medellin": {
+    "es": {
+      "tagline": "Cartelera y formación escénica en Calle 48",
+      "question": "¿Cómo evito confundirlo con el salón de tango?",
+      "answer": "La entrada teatral lleva el número 41-13. Comprueba el teatro y la función en la cartelera antes de buscar la taquilla."
+    },
+    "en": {
+      "tagline": "Stage shows and theater training on Calle 48",
+      "question": "How do I tell it apart from the tango room?",
+      "answer": "The theater entrance is number 41-13. Check the theater name and show on the program before heading to the box office."
+    },
+    "zh": {
+      "tagline": "沿 Calle 48 看剧场节目与表演活动",
+      "question": "怎样避免走进隔壁探戈馆？",
+      "answer": "剧院门牌是 41-13。找售票处前先在节目牌核对剧院名称和场次。"
+    }
+  },
+  "teatro-agite": {
+    "es": {
+      "tagline": "Teatro gestual desde la Avenida La Playa",
+      "question": "¿Cómo elijo una función para ir en familia?",
+      "answer": "Empieza por la edad recomendada en la ficha y revisa la duración antes de reservar. El acceso lleva el número 39A-30."
+    },
+    "en": {
+      "tagline": "Physical theater off Avenida La Playa",
+      "question": "How do I choose a show for a family outing?",
+      "answer": "Start with the recommended age in the show listing and check the running time before booking. The entrance is number 39A-30."
+    },
+    "zh": {
+      "tagline": "从拉普拉亚大道走去看肢体剧",
+      "question": "带孩子一起看该怎样选场次？",
+      "answer": "先看场次介绍的推荐年龄，再核对演出时长后预约。入口门牌为 39A-30。"
+    }
+  },
+  "palacio-bellas-artes": {
+    "es": {
+      "tagline": "Un auditorio y una fachada histórica sobre La Playa",
+      "question": "¿Puedo ver el auditorio desde la calle?",
+      "answer": "Desde la calle se ve la fachada. Para mirar la platea y el techo, elige una actividad abierta al público en la sala del Palacio."
+    },
+    "en": {
+      "tagline": "An auditorium and historic façade on La Playa",
+      "question": "Can I see the auditorium from the street?",
+      "answer": "From the street you can see the façade. To see the seating and ceiling, choose a public event in the Palacio’s auditorium."
+    },
+    "zh": {
+      "tagline": "沿拉普拉亚大道看历史建筑与礼堂",
+      "question": "从街上能看到礼堂吗？",
+      "answer": "街上能看到外立面。要看观众席和天花，可选择在宫内礼堂举办的公开活动。"
+    }
+  },
+  "parque-del-periodista": {
+    "es": {
+      "tagline": "Una parada de memoria junto al corredor de La Playa",
+      "question": "¿Dónde conviene parar ante la escultura de Villatina?",
+      "answer": "Acércate por el sendero de la plaza desde Carrera 43. Colócate a un lado, dejando paso a quienes cruzan la plaza."
+    },
+    "en": {
+      "tagline": "A place of remembrance off La Playa",
+      "question": "Where should I pause at the Villatina memorial?",
+      "answer": "Approach along the square’s path from Carrera 43. Pause to one side so people can continue across the square."
+    },
+    "zh": {
+      "tagline": "在拉普拉亚大道旁停步看纪念雕塑",
+      "question": "在哪里停下看比利亚蒂纳纪念像？",
+      "answer": "从 Carrera 43 沿广场步道走近雕像，在步道一侧停下，留出通行空间。"
+    }
+  },
+  "centro-colombo-americano": {
+    "es": {
+      "tagline": "Cine y exposiciones en el centro de Medellín",
+      "question": "¿Una entrada de cine cubre la galería?",
+      "answer": "Organiza cada visita según su propia agenda; revisa la hora de la película y la de la galería antes de elegir el orden."
+    },
+    "en": {
+      "tagline": "Cinema and exhibitions in downtown Medellín",
+      "question": "Does a cinema ticket cover the gallery?",
+      "answer": "Plan each visit from its own schedule. Compare the screening time and the gallery hours before deciding which to do first."
+    },
+    "zh": {
+      "tagline": "到麦德林老城看电影和展览",
+      "question": "买电影票就能一起看展吗？",
+      "answer": "电影与展览按各自安排参观。先对照放映时间和画廊开放时段，再决定先去哪一处。"
+    }
+  },
+  "centro-cultural-camara": {
+    "es": {
+      "tagline": "Un fresco de Pedro Nel Gómez en el vestíbulo",
+      "question": "¿Qué debo pedir al entrar por Calle 53?",
+      "answer": "Indica si vas al fresco o a una exposición concreta. En recepción pueden orientarte hacia el vestíbulo o el auditorio del evento."
+    },
+    "en": {
+      "tagline": "A Pedro Nel Gómez fresco in the lobby",
+      "question": "What should I ask for at the Calle 53 entrance?",
+      "answer": "Say whether you are there for the fresco or for a particular exhibition. Reception can direct you to the lobby or the event auditorium."
+    },
+    "zh": {
+      "tagline": "到商会大厅看佩德罗·内尔·戈麦斯壁画",
+      "question": "从 Calle 53 进去后询问什么？",
+      "answer": "向前台说明是要看湿壁画，还是参加指定展览，再按指引到大厅或对应会场。"
+    }
+  },
+  "casa-barrientos": {
+    "es": {
+      "tagline": "Una casa con jardín para leer en familia",
+      "question": "¿Cómo escojo una actividad para un niño?",
+      "answer": "En recepción indica la edad del niño. Reserva tiempo para leer juntos y comprueba si la actividad del día requiere inscripción."
+    },
+    "en": {
+      "tagline": "A garden house for reading together",
+      "question": "How do I choose an activity for a child?",
+      "answer": "Give the child’s age at reception. Leave time to read together and check whether that day’s activity requires sign-up."
+    },
+    "zh": {
+      "tagline": "走进花园旧宅，和孩子一起读书",
+      "question": "怎样给孩子挑合适的活动？",
+      "answer": "到前台报孩子的年龄，看看当天活动是否需要报名，并留一段时间一起读书。"
+    }
+  },
+  "iglesia-la-veracruz": {
+    "es": {
+      "tagline": "Una iglesia histórica junto al paseo Carabobo",
+      "question": "¿Cómo enlazo La Veracruz con Plaza Botero?",
+      "answer": "Mira primero la fachada desde Carabobo y entra por la puerta habilitada si hay visita. Al salir, continúa por el sector peatonal hacia Plaza Botero."
+    },
+    "en": {
+      "tagline": "A historic church beside the Carabobo walk",
+      "question": "How do I connect La Veracruz with Plaza Botero?",
+      "answer": "View the façade from Carabobo first and use the open door if visits are taking place. Afterwards, follow the pedestrian area towards Plaza Botero."
+    },
+    "zh": {
+      "tagline": "在卡拉沃沃步行街看老教堂",
+      "question": "如何把韦拉克鲁斯教堂和博特罗广场串在一起？",
+      "answer": "先从卡拉沃沃步行街看正面，堂方接待访客时再从开放的门进入。出来后沿步行区前往博特罗广场。"
+    }
+  },
+  "edificio-victor-bedout": {
+    "es": {
+      "tagline": "Tres rostros sobre una fachada de ladrillo",
+      "question": "¿Cuál es el mejor lugar para ver juntas las tres figuras?",
+      "answer": "Localiza el 51-75 de Calle 51 y retrocede por la misma acera hasta abarcar las tres figuras por encima de los comercios."
+    },
+    "en": {
+      "tagline": "Three faces above a brick frontage",
+      "question": "Where can I see all three figures together?",
+      "answer": "Find number 51-75 on Calle 51 and step back along the pavement until you can frame all three figures above the shops."
+    },
+    "zh": {
+      "tagline": "抬头找砖砌立面上的三张脸",
+      "question": "在哪里能同时看到三座头像？",
+      "answer": "找到 Calle 51 的 51-75 号，沿同侧人行道后退，直到店铺上方三座头像都进入视野。"
+    }
+  },
+  "casa-centro-cultural": {
+    "es": {
+      "tagline": "Una casa cultural a unos pasos de Junín",
+      "question": "¿Qué referencia visual identifica la entrada?",
+      "answer": "En Calle 53 busca el balcón y los marcos azules. Comprueba el programa en la puerta antes de subir hacia las salas."
+    },
+    "en": {
+      "tagline": "A cultural house a short walk from Junín",
+      "question": "What visual cue marks the entrance?",
+      "answer": "On Calle 53, look for the balcony and blue frames. Check the program at the door before going up to the rooms."
+    },
+    "zh": {
+      "tagline": "从胡宁步行街拐进一处老宅文化空间",
+      "question": "认入口时看什么标志？",
+      "answer": "在 Calle 53 找露台和蓝色窗框。进门后先看节目与开放安排，再上楼找活动厅。"
+    }
+  },
+  "salon-versalles": {
+    "es": {
+      "tagline": "Una parada de café en el paseo de Junín",
+      "question": "¿Cómo encaja Versalles en un paseo sin prisa?",
+      "answer": "Haz la pausa después de recorrer Junín desde Parque Berrío. Si vas a sentarte, deja el Parque Bolívar para después del café."
+    },
+    "en": {
+      "tagline": "A coffee stop along the Junín walk",
+      "question": "How can I fit Versalles into an unhurried walk?",
+      "answer": "Take the break after walking Junín from Parque Berrío. If you plan to sit down, save Bolívar Park for after coffee."
+    },
+    "zh": {
+      "tagline": "在胡宁步行街坐下喝杯咖啡",
+      "question": "怎样把凡尔赛咖啡馆排进轻松的步行行程？",
+      "answer": "从贝里奥公园沿胡宁街走过来，坐下喝杯咖啡，再接着去玻利瓦尔公园。"
+    }
+  },
+  "reposteria-astor-junin": {
+    "es": {
+      "tagline": "Vitrinas de dulces en la sucursal histórica de Junín",
+      "question": "¿Cuál de las sucursales debo seleccionar en el mapa?",
+      "answer": "Elige Astor Junín, Carrera 49 #52-84. Astor Cultural funciona en otra dirección y tiene su propio horario."
+    },
+    "en": {
+      "tagline": "Pastry counters at the historic Junín branch",
+      "question": "Which branch should I select on the map?",
+      "answer": "Choose Astor Junín, Carrera 49 #52-84. Astor Cultural has a different address and its own opening hours."
+    },
+    "zh": {
+      "tagline": "到胡宁街老店看糕点柜台",
+      "question": "地图上应该选哪一家分店？",
+      "answer": "选 Astor Junín，地址是 Carrera 49 #52-84。Astor Cultural 是另一处店址，时段也另行安排。"
+    }
+  },
+  "solar-del-aguila": {
+    "es": {
+      "tagline": "Jardín, instalaciones y escena en Prado",
+      "question": "¿Entro por la puerta del Teatro Prado?",
+      "answer": "Para El Solar busca Carrera 45 #59-77. Si vas a una función, comprueba en el programa a cuál de las dos sedes corresponde."
+    },
+    "en": {
+      "tagline": "Garden, installations and performance in Prado",
+      "question": "Should I use the Teatro Prado entrance?",
+      "answer": "For El Solar use Carrera 45 #59-77. If you have a performance ticket, check which of the two venues is listed."
+    },
+    "zh": {
+      "tagline": "在普拉多看花园装置与表演",
+      "question": "要从普拉多剧院的门进去吗？",
+      "answer": "去鹰庭文化空间请找 Carrera 45 #59-77。要看演出时，先在节目单核对写的是哪处场馆。"
+    }
+  },
+  "palacio-egipcio": {
+    "es": {
+      "tagline": "Arquitectura de inspiración egipcia en las calles de Prado",
+      "question": "¿Dónde espera el visitante para la visita guiada?",
+      "answer": "Identifica el palacio en Carrera 47 #59-54 y sigue el punto de encuentro indicado por la fundación al confirmar el turno."
+    },
+    "en": {
+      "tagline": "Egyptian-inspired architecture on Prado’s streets",
+      "question": "Where should I wait for a guided visit?",
+      "answer": "Find the palace at Carrera 47 #59-54 and use the meeting point the foundation gives you when confirming the tour."
+    },
+    "zh": {
+      "tagline": "在普拉多街边看仿古埃及建筑",
+      "question": "预约导览后在哪里等候？",
+      "answer": "先到 Carrera 47 #59-54 辨认建筑，再按基金会确认导览时告知的集合点等候。"
+    }
+  },
+  "casa-del-patrimonio-prado": {
+    "es": {
+      "tagline": "Casa de esquina y patrimonio de barrio en Prado",
+      "question": "¿Cómo organizo una visita para consultar documentos?",
+      "answer": "Usa el canal de atención de la Casa y pregunta antes de ir qué servicio corresponde a la consulta. Deja la fachada como primera parada del recorrido."
+    },
+    "en": {
+      "tagline": "A corner house and neighborhood heritage in Prado",
+      "question": "How do I arrange a visit to consult documents?",
+      "answer": "Contact the Heritage House before visiting and ask which service handles your request. Make the exterior your first stop on arrival."
+    },
+    "zh": {
+      "tagline": "从街角旧宅认识普拉多的建筑遗产",
+      "question": "想查阅资料怎样安排到访？",
+      "answer": "出发前用文化遗产之家的接待渠道询问由谁处理资料查阅，到达后可先从街角看外观。"
+    }
+  },
+  "iglesia-espiritu-santo-prado": {
+    "es": {
+      "tagline": "Una iglesia neogótica y su jardín en Prado",
+      "question": "¿Qué puedo ver durante la misa?",
+      "answer": "Empieza por el borde del jardín para ver la altura del templo. Consulta en el acceso parroquial cuándo se puede pasar a la nave como visitante."
+    },
+    "en": {
+      "tagline": "A neo-Gothic church and its garden in Prado",
+      "question": "What can I see while Mass is taking place?",
+      "answer": "Start at the edge of the garden for a view of the church’s height. Ask at the parish entrance when visitors can enter the nave."
+    },
+    "zh": {
+      "tagline": "在普拉多看新哥特教堂与花园",
+      "question": "弥撒期间可以看哪里？",
+      "answer": "可先从花园边缘看教堂高度，再问堂区入口的工作人员何时方便访客进入中殿。"
+    }
+  },
+  "casa-tres-patios": {
+    "es": {
+      "tagline": "Talleres y arte comunitario en una casa de Prado",
+      "question": "¿Cómo elijo entre ver una muestra y asistir a un taller?",
+      "answer": "Compara la duración y el requisito de inscripción de la actividad. Si vas a un taller, reserva primero ese horario y organiza el resto del paseo alrededor."
+    },
+    "en": {
+      "tagline": "Workshops and community art in a Prado house",
+      "question": "How do I choose between an exhibition and a workshop?",
+      "answer": "Compare the time commitment and registration requirements. If you choose a workshop, book its time first and plan the rest of the walk around it."
+    },
+    "zh": {
+      "tagline": "在普拉多老宅参加艺术活动",
+      "question": "看展和参加工作坊，怎样选？",
+      "answer": "先比较活动时长和报名要求。选工作坊时先把活动时间定下，再安排前后步行游览。"
+    }
+  }
+}

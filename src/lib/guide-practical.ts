@@ -10,6 +10,7 @@ type Practical = {
   tips: Localized;
   photography?: Localized;
   hours?: Localized;
+  hoursSource?: string;
   admission?: Localized;
   operator?: string;
 };

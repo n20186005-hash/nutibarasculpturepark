@@ -1250,9 +1250,9 @@
     },
     "operator": "https://www.comfama.com/cultura-y-ocio/centros-culturales/claustro/",
     "hours": {
-      "es": "Uso libre: lunes a sábado 8:00–21:00 y domingos 8:00–17:00. Cierra en festivos. Biblioteca y actividades tienen horarios propios.",
-      "en": "Public spaces: Monday–Saturday 8 am–9 pm and Sunday 8 am–5 pm. Closed on public holidays. Library and event hours are separate.",
-      "zh": "公共空间周一至周六 8:00–21:00、周日 8:00–17:00，公共假日休息。图书馆和活动另有时段。"
+      "es": "Espacios de uso libre: lunes a sábado 8:00–21:00 y domingos 8:00–17:00. Biblioteca: lunes a viernes 8:00–19:00, sábados 8:00–17:00 y domingos 9:00–15:00. Cierra en festivos. Cada actividad sigue su propia agenda.",
+      "en": "Public spaces: Monday–Saturday 8 am–9 pm and Sunday 8 am–5 pm. Library: Monday–Friday 8 am–7 pm, Saturday 8 am–5 pm and Sunday 9 am–3 pm. Closed on public holidays. Events follow their own schedules.",
+      "zh": "公共空间周一至周六 8:00–21:00、周日 8:00–17:00。图书馆周一至周五 8:00–19:00、周六 8:00–17:00、周日 9:00–15:00。公共假日关闭。各项活动另按对应日程开放。"
     }
   },
   "iglesia-san-ignacio-loyola": {
@@ -1389,7 +1389,13 @@
       "en": "Ask reception which rooms and works allow photography. Use the Calle 53 pavement for an exterior shot.",
       "zh": "先问接待处哪些展厅和作品可拍摄。拍外观可在 Calle 53 人行道取景。"
     },
-    "operator": "https://www.camaramedellin.com.co/"
+    "operator": "https://www.camaramedellin.com.co/",
+    "hours": {
+      "es": "La sede principal atiende de lunes a jueves 8:00–16:30 y viernes 8:00–16:00. Consulta los horarios de exposiciones y eventos en su agenda.",
+      "en": "Main office hours are Monday–Thursday 8 am–4:30 pm and Friday 8 am–4 pm. Check the calendar for exhibition and event hours.",
+      "zh": "商会总部门厅的服务时间为周一至周四 8:00–16:30、周五 8:00–16:00。展览与活动另按当期日程开放。"
+    },
+    "hoursSource": "https://www.camaramedellin.com.co/inicio/institucional/sedes-y-horarios-camara-de-comercio"
   },
   "casa-barrientos": {
     "kind": "library",
@@ -1406,7 +1412,13 @@
       "en": "The front garden gives a full view of the house. Keep children attending reading activities out of photographs.",
       "zh": "从前花园能看清房屋全貌，拍摄时避开参加阅读活动的儿童。"
     },
-    "operator": "https://www.medellin.gov.co/es/sala-de-prensa/noticias/conglo_proyectos_est/restauracion-de-la-casa-barrientos/"
+    "operator": "https://www.medellin.gov.co/es/sala-de-prensa/noticias/conglo_proyectos_est/restauracion-de-la-casa-barrientos/",
+    "hours": {
+      "es": "Lunes a viernes 9:00–19:00, sábados 9:00–17:00 y domingos 9:00–15:00. Consulta la agenda de las actividades familiares.",
+      "en": "Monday–Friday 9 am–7 pm, Saturday 9 am–5 pm and Sunday 9 am–3 pm. Check the program for family activities.",
+      "zh": "周一至周五 9:00–19:00，周六 9:00–17:00，周日 9:00–15:00。亲子活动按图书馆日程安排。"
+    },
+    "hoursSource": "https://bibliotecasmedellin.gov.co/casa-de-la-lectura-infantil/"
   },
   "iglesia-la-veracruz": {
     "kind": "church",
@@ -1495,6 +1507,11 @@
       "es": "Lunes a sábado 8:00–18:00. Domingos y festivos cerrado.",
       "en": "Monday–Saturday 8 am–6 pm. Closed Sundays and public holidays.",
       "zh": "周一至周六 8:00–18:00，周日及公共假日休息。"
+    },
+    "admission": {
+      "es": "Se paga lo que pidas en mostrador o a la mesa, según el menú de la sucursal Junín.",
+      "en": "Pay for what you order at the counter or at a table, at the prices on the Junín branch menu.",
+      "zh": "在柜台或入座后按胡宁街分店的菜单点单付费。"
     }
   },
   "solar-del-aguila": {
