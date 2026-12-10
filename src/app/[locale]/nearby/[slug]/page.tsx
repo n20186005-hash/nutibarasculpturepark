@@ -8,6 +8,7 @@ import {getBaseUrl} from '@/lib/env';
 import {guides, labels, locales, type GuideLocale} from '@/lib/city-guides';
 import {accessTypes, guidePractical, lodging} from '@/lib/guide-practical';
 import {formatGuideRating, guideRatings} from '@/lib/guide-ratings';
+import featuredGuideDetails from '@/lib/featured-guide-details.json';
 import {guideExperiences, visitLabels, visitDetails} from '@/lib/guide-visits';
 
 type Props = {params: Promise<{locale: GuideLocale; slug: string}>};
@@ -46,6 +47,12 @@ export default async function CityGuide({params}: Props) {
   const experience = guideExperiences[slug];
   const localExperience = experience?.[locale];
   const practical = guidePractical[slug];
+  const observation = featuredGuideDetails[slug as keyof typeof featuredGuideDetails]?.[locale];
+  const detailLabels = {
+    es: {observation: 'Qué observar', management: 'Fuente de gestión y visita', directions: 'Cómo llegar con Google Maps', orientation: '¿Dónde empiezo el recorrido?'},
+    en: {observation: 'What to look for', management: 'Management and visitor information', directions: 'Get directions in Google Maps', orientation: 'Where should I start my walk?'},
+    zh: {observation: '现场观察重点', management: '管理与参观资料', directions: '在 Google 地图规划路线', orientation: '从哪里开始步行游览？'},
+  }[locale];
   const accessType = accessTypes[practical.kind];
   const nearby = guides.find(guide => guide.slug === experience?.related);
   const next = guides[(index + 1) % guides.length];
@@ -59,6 +66,9 @@ export default async function CityGuide({params}: Props) {
   const rating = guideRatings[slug];
   const ratingText = rating && formatGuideRating(rating, locale);
   const mapParams = new URLSearchParams({api: '1', query: `${place.name}, ${visit.location}, Medellín, Colombia`});
+  const directionsParams = new URLSearchParams({api: '1', destination: `${place.name}, ${visit.location}, Medellín, Colombia`});
+  if (rating) directionsParams.set('destination_place_id', rating.placeId);
+  const directions = 'https://www.google.com/maps/dir/?' + directionsParams;
   if (rating) mapParams.set('query_place_id', rating.placeId);
   const map = 'https://www.google.com/maps/search/?' + mapParams;
   const previousAccess = localVisit?.access;
@@ -79,7 +89,7 @@ export default async function CityGuide({params}: Props) {
     localExperience?.faq ? [localExperience.faq[0], localExperience.faq[1]] : [text.question, text.answer],
     [v.timeQuestion, duration],
     [v.planQuestion, practical.tips[locale]],
-    [t.arrival, text.walk],
+    observation && localVisit?.route?.[0] ? [detailLabels.orientation, localVisit.route[0]] : [t.arrival, text.walk],
     [v.whereQuestion, location],
     [v.ticketQuestion, admission],
     [v.scheduleQuestion, <a className="underline" href={operator}>{v.visitInfo}</a>],
@@ -118,7 +128,8 @@ export default async function CityGuide({params}: Props) {
       <section id="about" className="mb-8 rounded-xl border p-5" style={{background:'var(--card-bg)', borderColor:'var(--border-color)'}}>
         <h2 className={headingClass}>{v.about(text.title)}</h2>
         <p className="leading-relaxed">{text.manager}</p>
-        <a className="mt-2 inline-block underline" href={operator}>{v.visitInfo}</a>
+        {observation && <p className="mt-3 leading-relaxed">{text.history}</p>}
+        <a className="mt-2 inline-block underline" href={operator}>{observation ? detailLabels.management : v.visitInfo}</a>
       </section>
 
       <figure className="mb-8">
@@ -126,8 +137,8 @@ export default async function CityGuide({params}: Props) {
         <figcaption className="mt-2 text-sm"><a href={place.source}>{photoCredit || (new URL(place.source).hostname === 'www.medellin.travel' ? t.source : v.photoInfo)}</a></figcaption>
       </figure>
       <section className="mb-8">
-        <h2 className={headingClass}>{v.explore}</h2>
-        <p className="leading-relaxed">{text.history}</p>
+        <h2 className={headingClass}>{observation ? detailLabels.observation : v.explore}</h2>
+        <p className="leading-relaxed">{observation || text.history}</p>
       </section>
       <section className="mb-8">
         <h2 className={headingClass}>{v.advice}</h2>
@@ -155,7 +166,7 @@ export default async function CityGuide({params}: Props) {
         <h2 className={headingClass}>{v.transport}</h2>
         <p className="font-medium mb-2">{practical.transit}</p>
         <p className="leading-relaxed">{text.walk}</p>
-        <a className="underline" href={map}>{t.map}</a>
+        <a className="underline" href={observation ? directions : map}>{observation ? detailLabels.directions : t.map}</a>
       </section>
       <section className="mb-8">
         <h2 className={headingClass}>{t.history}</h2>

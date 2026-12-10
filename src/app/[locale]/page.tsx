@@ -2,6 +2,7 @@ import { getMessages, setRequestLocale } from 'next-intl/server';
 import { getBaseUrl } from '@/lib/env';
 import { siteConfig } from '@/lib/site-config';
 import { buildTouristAttractionJsonLd, buildFaqJsonLd, buildPueblitoJsonLd } from '@/lib/seo';
+import featuredGuideDetails from '@/lib/featured-guide-details.json';
 import {guides, labels, type GuideLocale} from '@/lib/city-guides';
 import Header from '@/components/Header';
 import Hero from '@/components/Hero';
@@ -129,7 +130,7 @@ export default async function HomePage({
         <FaqSection />
         <section id="nearby" className="section-padding scroll-mt-16"><div className="max-w-6xl mx-auto">
           <h2 className="font-display text-3xl sm:text-4xl font-semibold mb-6">{labels[locale as GuideLocale].nearby}</h2>
-          <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">{guides.map(p => <li key={p.slug}>
+          <ul className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">{[...guides].sort((a, b) => Number(Object.hasOwn(featuredGuideDetails, b.slug)) - Number(Object.hasOwn(featuredGuideDetails, a.slug))).map(p => <li key={p.slug}>
             <a className="block rounded-xl border p-4 hover:underline" style={{background:'var(--card-bg)', borderColor:'var(--border-color)'}} href={'/'+locale+'/nearby/'+p.slug}>{p.locales[locale as GuideLocale].title}</a>
           </li>)}</ul>
         </div></section>
