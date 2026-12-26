@@ -506,7 +506,7 @@
   },
   "plans": {
     "title": "Visit Plans by Group & Suggested Routes",
-    "subtitle": "Pick the plan that fits your group and pace. As a non-commercial guide we only suggest ideas, timings and safety notes — never specific brands.",
+    "subtitle": "Pick the plan that fits your group and pace. As an independent guide we only suggest ideas, timings and safety notes — never specific brands.",
     "plansTitle": "Plans by group",
     "plans": [
       {
@@ -587,7 +587,7 @@
   "facilities": {
     "title": "Visitor Services & Facilities Around Cerro Nutibara",
     "subtitle": "A neutral, type-only overview to help you plan water, snacks, parking and accessibility before you climb.",
-    "note": "This is a non-commercial educational project: we describe types of facilities, never specific shops or brands. Availability changes often — please confirm on-site or on the map.",
+    "note": "This is an independent educational project: we describe types of facilities, never specific shops or brands. Availability changes often — please confirm on-site or on the map.",
     "items": [
       {
         "icon": "🚻",

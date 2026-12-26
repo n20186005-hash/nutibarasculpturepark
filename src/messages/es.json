@@ -506,7 +506,7 @@
   },
   "plans": {
     "title": "Planes por tipo de visitante y rutas sugeridas",
-    "subtitle": "Elige el plan que se ajuste a tu grupo y ritmo. Como guía no comercial solo proponemos ideas, horarios y notas de seguridad: nunca marcas concretas.",
+    "subtitle": "Elige el plan que se ajuste a tu grupo y ritmo. Como guía independiente solo proponemos ideas, horarios y notas de seguridad: nunca marcas concretas.",
     "plansTitle": "Según el grupo",
     "plans": [
       {
@@ -587,7 +587,7 @@
   "facilities": {
     "title": "Servicios al visitante y alrededores (resumen neutral por tipo)",
     "subtitle": "Un panorama neutral que solo menciona tipos de servicios para que planees agua, provisiones, estacionamiento y accesibilidad antes de subir.",
-    "note": "Este es un proyecto educativo no comercial: describimos tipos de instalaciones, nunca negocios o marcas concretas. La disponibilidad cambia a menudo: confirma en el sitio o en el mapa.",
+    "note": "Este es un proyecto educativo independiente: describimos tipos de instalaciones, nunca negocios o marcas concretas. La disponibilidad cambia a menudo: confirma en el sitio o en el mapa.",
     "items": [
       {
         "icon": "🚻",

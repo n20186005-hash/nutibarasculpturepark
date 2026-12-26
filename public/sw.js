@@ -1,5 +1,5 @@
 /* Cerro de Nutibara Sculpture Park - PWA service worker */
-const CACHE_NAME = 'nutibara-pwa-v2';
+const CACHE_NAME = 'nutibara-pwa-v3';
 const OFFLINE_PRECACHE = [
   '/es/',
   '/manifest.webmanifest',

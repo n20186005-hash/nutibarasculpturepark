@@ -3,7 +3,7 @@ import { getMessages, setRequestLocale } from 'next-intl/server';
 import { notFound } from 'next/navigation';
 import { routing } from '@/i18n/routing';
 import type { Metadata, Viewport } from 'next';
-import { getBaseUrl, getAdsenseClientId, getGa4Id } from '@/lib/env';
+import { getBaseUrl, getGa4Id } from '@/lib/env';
 import { siteConfig } from '@/lib/site-config';
 import PwaRegister from '@/components/PwaRegister';
 
@@ -120,14 +120,13 @@ export default async function LocaleLayout({
   };
 
   const ga4Id = getGa4Id();
-  const adsenseClientId = getAdsenseClientId();
 
   return (
     <html lang={langMap[locale] || 'zh-CN'} suppressHydrationWarning>
       <head>
+    <meta name="google-adsense-account" content="ca-pub-9279583389810634" />
+    <template data-adsense-disabled="" dangerouslySetInnerHTML={{ __html: "<script async src=\"https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-9279583389810634\" crossorigin=\"anonymous\"></script>" }} />
         {/* Google AdSense */}
-        <script async src={`https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=${adsenseClientId}`} crossOrigin="anonymous" />
-        <meta name="google-adsense-account" content={adsenseClientId} />
 
         {/* GA4 */}
         <script async src={`https://www.googletagmanager.com/gtag/js?id=${ga4Id}`} />
