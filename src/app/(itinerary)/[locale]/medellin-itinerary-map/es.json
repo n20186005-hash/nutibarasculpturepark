@@ -1,0 +1,192 @@
+{
+  "title": "Cerro Nutibara y Medellín en cinco rutas con mapa",
+  "seoTitle": "Cerro Nutibara y Medellín: mapa y 5 rutas de viaje",
+  "description": "Elige una ruta desde Cerro Nutibara o por Medellín: arte, senderos, río, ciencia en familia y Santa Elena. Consulta el mapa y planea tus paradas.",
+  "intro": "Escoge tu recorrido según la pendiente, el tiempo y las ganas de moverte. El cerro es el punto de partida para el arte y la naturaleza urbana. El paseo del río empieza en Guayaquil, el plan familiar se concentra en Universidad y la salida rural sube en cable a Santa Elena. Reserva medio día para una ruta urbana y un día para Arví.",
+  "home": "Guía de Cerro Nutibara",
+  "languages": "Idiomas",
+  "privacy": "Política de privacidad",
+  "cookies": "Configuración de cookies",
+  "mapTitle": "Mapa de las cinco rutas",
+  "mapSummary": "El río atraviesa el valle de sur a norte. Nutibara queda al suroccidente del Centro y Universidad al norte. La ampliación de Universidad y el recuadro de Arví separan puntos cercanos. El esquema no está a escala: usa el índice y los accesos de cada parada para orientarte.",
+  "index": "Índice de paradas",
+  "routeHeading": "Elige tu recorrido",
+  "tipsHeading": "Antes de salir",
+  "faqHeading": "Preguntas frecuentes",
+  "source": "Información oficial",
+  "routes": [
+    {
+      "name": "Arte e historia",
+      "duration": "3½–5 h · Nutibara → Centro",
+      "why": "Para enlazar la arquitectura paisa de la cima con el arte público y las salas de Botero.",
+      "advice": "Sube temprano y reserva el final de la mañana para el museo. Compra en la taquilla o verifica las opciones oficiales para tu fecha. Vuelve desde la estación Parque Berrío.",
+      "booking": "Horarios y tarifas del Museo de Antioquia",
+      "bookingKey": "museum",
+      "stops": [
+        [
+          "Pueblito Paisa",
+          "45–60 min, a primera hora. Desde Exposiciones camina unos 10 min por la avenida 33 hasta el desvío y calcula otros 20–35 min para la subida. Un taxi autorizado puede dejarte arriba. La plaza al aire libre es de acceso libre."
+        ],
+        [
+          "Plaza Botero",
+          "20–35 min, a media mañana. Baja al acceso de la 33 y toma la línea A desde Exposiciones hasta Parque Berrío. Calcula 35–55 min desde la cima, incluyendo la bajada y la espera. La plaza es pública."
+        ],
+        [
+          "Museo de Antioquia",
+          "90–120 min, desde media mañana. La entrada está frente a la plaza, a 2–5 min a pie. El museo publica tarifas y horarios diferenciados para domingos y festivos."
+        ]
+      ]
+    },
+    {
+      "name": "Ecología urbana",
+      "duration": "4½–6 h · Nutibara → El Volador → Universidad",
+      "why": "Para comparar dos cerros tutelares y observar la vegetación del valle en el Jardín Botánico.",
+      "advice": "El Volador también tiene pendiente. Si llueve o el sendero está resbaloso, ve del primer cerro directo al Jardín. La visita habitual a este último es gratuita y los eventos pueden cambiar el acceso.",
+      "booking": "Horarios y cierres del Jardín Botánico",
+      "bookingKey": "garden",
+      "stops": [
+        [
+          "Sendero de esculturas del Cerro Nutibara",
+          "45–75 min, al comienzo de la mañana. Entra por la avenida 33 y sigue los senderos señalizados del parque ecológico. El recorrido exterior no requiere reserva."
+        ],
+        [
+          "Cerro El Volador",
+          "60–90 min, a media mañana. Regresa al acceso vial de Nutibara y calcula 15–30 min en taxi hasta el ingreso por el sector de la Universidad Nacional, según tráfico. El acceso al parque es público. Confirma los senderos habilitados con el personal."
+        ],
+        [
+          "Jardín Botánico",
+          "60–90 min, al mediodía o temprano por la tarde. Desde el acceso de El Volador, estima 15–25 min en taxi. El Jardín cierra el primer día hábil de la semana. Sal por la entrada próxima a la estación Universidad."
+        ]
+      ]
+    },
+    {
+      "name": "Río y espacios públicos",
+      "duration": "2½–3½ h · Guayaquil → Alpujarra → Parques del Río",
+      "why": "Una ruta de ribera y espacios públicos en el valle interior de Medellín, con el puente patrimonial al sur y los paseos verdes al norte.",
+      "advice": "Hazla de día. Usa andenes y cruces señalizados. Si el tramo del río tiene cierres o tráfico pesado, enlaza el puente y Alpujarra en taxi. El paseo exterior se puede hacer por libre.",
+      "booking": "Accesos a Parques del Río",
+      "bookingKey": "river",
+      "stops": [
+        [
+          "Puente de Guayaquil",
+          "15–25 min, por la mañana. Acércate al acceso peatonal de la calle 32 para ver los arcos del puente histórico. Es espacio público."
+        ],
+        [
+          "Parque de los Pies Descalzos",
+          "30–45 min, al final de la mañana. Desde el puente, calcula unos 20–30 min por andenes habilitados o 8–15 min en taxi. El parque es público. Confirma allí qué zonas sensoriales funcionan."
+        ],
+        [
+          "Parques del Río",
+          "45–60 min, antes del mediodía o al comienzo de la tarde. Entra por el costado oriental, a unos 5–10 min a pie desde Pies Descalzos. Puedes cruzar por las pasarelas del propio parque. Los paseos son públicos."
+        ]
+      ]
+    },
+    {
+      "name": "Ciencia en familia",
+      "duration": "4–5 h · Circuito desde Universidad",
+      "why": "Un recorrido corto a pie entre ciencia interactiva, una pausa al aire libre y una función de domo.",
+      "advice": "Elige primero la función del Planetario y ajusta el resto del recorrido. Si el día se hace largo para los niños, quédate con Explora y una pausa en la plaza.",
+      "booking": "Boletas oficiales de Explora y Planetario",
+      "bookingKey": "tickets",
+      "stops": [
+        [
+          "Parque Explora",
+          "2½–3 h, al abrir. Está a 2–5 min a pie de la estación Universidad. Es de pago. Revisa los cierres de mantenimiento y horarios de festivos."
+        ],
+        [
+          "Parque de los Deseos",
+          "20–40 min, al mediodía. Camina 3–7 min por el entorno peatonal de Universidad. La plaza al aire libre es pública y la programación de la Casa de la Música es independiente."
+        ],
+        [
+          "Planetario de Medellín",
+          "60–90 min, por la tarde según la función. Está junto a la plaza, a 2–5 min a pie. Hay entrada de pago. Si compras por internet, el operador pide hacerlo con al menos 24 h de antelación."
+        ]
+      ]
+    },
+    {
+      "name": "Santa Elena rural",
+      "duration": "5–7 h con regreso · Centro → Arví por cable → Centro",
+      "why": "Dedica un día al mercado local y al bosque del sector El Tambo, en el corregimiento de Santa Elena.",
+      "advice": "Toma la línea A a Acevedo, la K a Santo Domingo y compra aparte el pasaje de la L. Prevé 45–75 min por trayecto desde el Centro, con transbordos y posibles filas. Comprueba la última cabina hacia Santo Domingo antes de salir. Si la L está suspendida, elige otro día o confirma con el parque el acceso terrestre y su regreso.",
+      "booking": "Recorridos guiados de la Corporación Parque Arví",
+      "bookingKey": "arviGuided",
+      "stops": [
+        [
+          "Mercado Arví",
+          "30–45 min, a media mañana. Busca los puestos cerca de la estación Arví. Consulta los días de mercado con el operador y lleva pesos para las compras pequeñas."
+        ],
+        [
+          "Centro Ambiental y Cultural Ignacio Vélez Escobar",
+          "15–30 min, antes de caminar. Está a unos minutos a pie de la estación y del mercado. Averigua qué servicios y senderos operan ese día. Consulta si la actividad que elijas tiene costo o cupo."
+        ],
+        [
+          "Sendero autoguiado de Arví",
+          "45–90 min, después de la orientación. Confirma el acceso señalizado y el tiempo de ida y vuelta antes de partir del sector El Tambo. El operador publica modalidad y tarifas. Reserva un recorrido guiado si quieres interpretar el bosque con acompañamiento."
+        ]
+      ]
+    }
+  ],
+  "tips": [
+    [
+      "Cuándo ir",
+      "Da prioridad a las horas de luz en los cerros y a un día con buena visibilidad. Entre semana puede haber menos espera, pero revisa los cierres por mantenimiento y los festivos. Lleva capa impermeable y cambia a museo o planetario si llueve fuerte."
+    ],
+    [
+      "Qué reservar",
+      "Consulta el museo, el domo y Arví en sus propias webs. El Planetario permite comprar en taquilla o por internet con al menos 24 h de antelación. Para los parques públicos basta comprobar el acceso.",
+      "planet"
+    ],
+    [
+      "Documentos y copias",
+      "Verifica la visa según tu pasaporte y guarda fuera de línea las reservas, el itinerario y el seguro de viaje. Conserva copias de los documentos en un lugar distinto de los originales.",
+      "visa"
+    ],
+    [
+      "Transporte, efectivo y conexión",
+      "Revisa la red del Metro y el cobro separado del cable a Arví. Lleva pesos colombianos para puestos pequeños y pregunta antes de pagar con tarjeta. Descarga los datos del recorrido antes de subir. Colombia usa enchufes A y B, 110 V.",
+      "cable",
+      "payment",
+      "electricity"
+    ],
+    [
+      "Seguridad y convivencia",
+      "En el Centro y junto al río, usa calles concurridas de día y guarda el teléfono entre consultas. En los cerros, permanece en senderos habilitados y evita atajos en lluvia. Pide permiso para fotografiar personas o puestos. En Medellín llama al 123 ante emergencias.",
+      "emergency",
+      "safety"
+    ]
+  ],
+  "faq": [
+    [
+      "¿Qué ruta elijo si solo tengo medio día?",
+      "Para combinar Nutibara y arte, sal temprano y sigue la ruta de la plaza y el museo. Para caminar menos y evitar la cuesta, elige el paseo de Alpujarra y Parques del Río."
+    ],
+    [
+      "¿Hace falta carro para subir a Cerro Nutibara?",
+      "La línea A llega a Exposiciones. Desde allí, la avenida 33 conduce al desvío y luego sigue una subida. Si la pendiente resulta difícil, pide un taxi hasta Pueblito Paisa."
+    ],
+    [
+      "¿Qué ruta funciona con niños y lluvia?",
+      "Prioriza Explora y una función del Planetario. Ambas visitas tienen espacios interiores y quedan cerca de Universidad. Deja la parada al aire libre para cuando escampe."
+    ],
+    [
+      "¿Puedo unir Arví y Nutibara en una mañana?",
+      "Reserva un día para Arví. La línea L tiene su propio boleto y horario y se conecta con la K en Santo Domingo. Deja el cerro para otro día si quieres caminar en Arví y volver con margen."
+    ]
+  ],
+  "sourceLabels": {
+    "planet": "Planetario",
+    "visa": "Cancillería de Colombia",
+    "cable": "Metro de Medellín",
+    "payment": "Pagos en Colombia",
+    "electricity": "Electricidad en Colombia",
+    "emergency": "Línea 123 de Medellín",
+    "safety": "Seguridad en Colombia"
+  },
+  "diagramLabels": [
+    "Río Medellín",
+    "Centro",
+    "Universidad",
+    "Santa Elena · Arví",
+    "N"
+  ]
+}

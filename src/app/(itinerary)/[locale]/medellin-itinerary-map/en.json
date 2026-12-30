@@ -1,0 +1,192 @@
+{
+  "title": "Cerro Nutibara and Medellín in five mapped routes",
+  "seoTitle": "Cerro Nutibara and Medellín: Map and 5 Itineraries",
+  "description": "Choose five routes around Cerro Nutibara and Medellín: art, urban trails, river parks, family science and Santa Elena. Use the map to plan your stops.",
+  "intro": "Choose a route for the time you have and the hills you want to climb. Start on Nutibara for art or urban nature. Start the river walk at Guayaquil, take the family to Universidad, or ride the cable to rural Santa Elena. Allow half a day for a city route and a full day for Arví.",
+  "home": "Cerro Nutibara guide",
+  "languages": "Languages",
+  "privacy": "Privacy policy",
+  "cookies": "Cookie settings",
+  "mapTitle": "Map of the five routes",
+  "mapSummary": "The river runs south to north through the valley. Nutibara is southwest of downtown and Universidad is to the north. Insets enlarge the Universidad cluster and show Arví separately. The map is schematic. Use the stop index and the listed entrances for directions.",
+  "index": "Stop index",
+  "routeHeading": "Choose a route",
+  "tipsHeading": "Before you go",
+  "faqHeading": "Frequently asked questions",
+  "source": "Official visitor information",
+  "routes": [
+    {
+      "name": "Art and history",
+      "duration": "3½–5 hours · Nutibara to downtown",
+      "why": "Start with hilltop Antioquian architecture, then see public art and Botero’s work indoors.",
+      "advice": "Go up early and leave late morning for the museum. Buy at the ticket desk or check official options for your date. Return via Parque Berrío station.",
+      "booking": "Museo de Antioquia hours and tickets",
+      "bookingKey": "museum",
+      "stops": [
+        [
+          "Pueblito Paisa",
+          "45–60 minutes, early morning. From Exposiciones walk about 10 minutes along Avenida 33 to the turnoff, then allow 20–35 minutes for the climb. A licensed taxi can take you to the top. The outdoor square is free."
+        ],
+        [
+          "Plaza Botero",
+          "20–35 minutes, midmorning. Descend to Avenida 33 and take Line A from Exposiciones to Parque Berrío. Allow 35–55 minutes from the hilltop, including the descent and wait. The square is public."
+        ],
+        [
+          "Museo de Antioquia",
+          "90–120 minutes, from late morning. The entrance is across the square, a 2–5 minute walk. Check the museum’s admission and separate Sunday and holiday hours."
+        ]
+      ]
+    },
+    {
+      "name": "Urban ecology",
+      "duration": "4½–6 hours · Nutibara to El Volador to Universidad",
+      "why": "Compare two of the valley’s landmark hills and look for native plants in the botanical garden.",
+      "advice": "El Volador has steep stretches too. In heavy rain, skip the second hill and continue straight to the garden. Regular garden admission is free, with exceptions during special events.",
+      "booking": "Botanical garden hours and closures",
+      "bookingKey": "garden",
+      "stops": [
+        [
+          "Cerro Nutibara sculpture trail",
+          "45–75 minutes, early morning. Enter from Avenida 33 and follow marked trails through the ecological park. The outdoor sculpture walk requires no reservation."
+        ],
+        [
+          "Cerro El Volador",
+          "60–90 minutes, midmorning. Return to Nutibara’s road entrance and take a taxi to the entrance near Universidad Nacional, about 15–30 minutes depending on traffic. The park is public. Ask staff which trails are open."
+        ],
+        [
+          "Medellín Botanical Garden",
+          "60–90 minutes, around noon or early afternoon. From El Volador’s entrance allow 15–25 minutes by taxi. The garden closes on the first working day of the week. Leave via the entrance near Universidad station."
+        ]
+      ]
+    },
+    {
+      "name": "River and public spaces",
+      "duration": "2½–3½ hours · Guayaquil to Alpujarra to Parques del Río",
+      "why": "An inland waterfront route from the historic bridge in the south to green river walks farther north.",
+      "advice": "Go in daylight and stick to sidewalks and marked crossings. If the riverside section is closed or traffic is heavy, take a taxi between the bridge and Alpujarra. The outdoor route is self-guided.",
+      "booking": "Parques del Río entrances",
+      "bookingKey": "river",
+      "stops": [
+        [
+          "Guayaquil Bridge",
+          "15–25 minutes, morning. Approach via the Calle 32 pedestrian access to see the historic arches. The bridge is public space."
+        ],
+        [
+          "Barefoot Park",
+          "30–45 minutes, late morning. Allow 20–30 minutes on open sidewalks from the bridge or 8–15 minutes by taxi. The park is public. Check on arrival which sensory areas are operating."
+        ],
+        [
+          "Parques del Río",
+          "45–60 minutes, late morning or early afternoon. Use the east entrance, about 5–10 minutes on foot from Barefoot Park. Cross the river on the park’s own footbridges. The paths are public."
+        ]
+      ]
+    },
+    {
+      "name": "Science with children",
+      "duration": "4–5 hours · Universidad station loop",
+      "why": "Walk between hands-on science, an outdoor break and a dome show in one compact district.",
+      "advice": "Choose your Planetarium showtime first and plan the other stops around it. If the children are tiring, stick with Explora and a break on the square.",
+      "booking": "Official Explora and Planetarium tickets",
+      "bookingKey": "tickets",
+      "stops": [
+        [
+          "Parque Explora",
+          "2½–3 hours, at opening. The entrance is a 2–5 minute walk from Universidad station. Admission is paid. Check maintenance closures and holiday hours."
+        ],
+        [
+          "Parque de los Deseos",
+          "20–40 minutes, around noon. Walk 3–7 minutes through the pedestrian area by Universidad station. The outdoor square is public. Casa de la Música programming has its own schedule."
+        ],
+        [
+          "Medellín Planetarium",
+          "60–90 minutes, in the afternoon according to the show schedule. The Planetarium is next to the square, 2–5 minutes on foot. Admission is paid. The operator requires online purchases at least 24 hours ahead."
+        ]
+      ]
+    },
+    {
+      "name": "Rural Santa Elena",
+      "duration": "5–7 hours round trip · Downtown to Arví by cable",
+      "why": "Spend a day at a local market and in the woods around El Tambo, in the rural district of Santa Elena.",
+      "advice": "Take Line A to Acevedo and Line K to Santo Domingo, then buy the separate Line L fare. From downtown allow 45–75 minutes each way including transfers and possible queues. Check the last cabin back toward Santo Domingo. If Line L is suspended, choose another day or confirm road access and the return trip with the park.",
+      "booking": "Guided walks from Corporación Parque Arví",
+      "bookingKey": "arviGuided",
+      "stops": [
+        [
+          "Mercado Arví",
+          "30–45 minutes, midmorning. Find the market near Arví station. Ask the operator which days stalls are running and carry pesos for small purchases."
+        ],
+        [
+          "Ignacio Vélez Escobar Environmental and Cultural Center",
+          "15–30 minutes, before the walk. It is a few minutes on foot from the station and market. Check which services and routes are operating and whether the activity you choose has a fee or capacity limit."
+        ],
+        [
+          "Arví self-guided trail",
+          "45–90 minutes after checking the route. Confirm the marked entrance and round-trip walking time before leaving El Tambo. The operator publishes access options and fees. Book a guided walk if you want help interpreting the forest."
+        ]
+      ]
+    }
+  ],
+  "tips": [
+    [
+      "When to go",
+      "Climb the hills in daylight and choose a day with good visibility. Weekdays can mean shorter waits, but check holiday hours and maintenance closures. Pack a rain layer and move indoors to a museum or the Planetarium in heavy rain."
+    ],
+    [
+      "What to book",
+      "Check official options for the museum, dome show and Arví. The Planetarium sells at the ticket desk or online at least 24 hours ahead. For public parks, check access before setting out.",
+      "planet"
+    ],
+    [
+      "Documents and backups",
+      "Check visa requirements for your passport and save copies of your bookings, itinerary and travel insurance offline. Keep copies of documents separate from the originals.",
+      "visa"
+    ],
+    [
+      "Transit, money and connection",
+      "Check Metro routes and the separate Arví cable fare. Carry Colombian pesos for small stalls and ask whether cards are accepted. Save the route offline before climbing. Colombia uses type A and B plugs and 110 V.",
+      "cable",
+      "payment",
+      "electricity"
+    ],
+    [
+      "Safety and etiquette",
+      "Stay on busy streets in daylight downtown and along the river, and put your phone away between checks. Stay on open hill trails and avoid shortcuts in rain. Ask before photographing people or market stalls. Call 123 for emergencies in Medellín.",
+      "emergency",
+      "safety"
+    ]
+  ],
+  "faq": [
+    [
+      "Which route works if I have half a day?",
+      "For Nutibara and art, start early and follow the square and museum route. To avoid the hill climb, choose the Alpujarra and Parques del Río walk."
+    ],
+    [
+      "Do I need a car to get up Cerro Nutibara?",
+      "Line A stops at Exposiciones. Walk along Avenida 33 to the turnoff, then expect an uphill walk. If the climb is difficult, take a taxi to Pueblito Paisa."
+    ],
+    [
+      "What can we do with children in the rain?",
+      "Start with Explora and a Planetarium show. Both have indoor spaces near Universidad station. Save the outdoor stop for a dry spell."
+    ],
+    [
+      "Can I visit Arví and Nutibara in one morning?",
+      "Give Arví a day. Line L has its own ticket and timetable and connects to Line K at Santo Domingo. Save Nutibara for another day if you want time to walk and return comfortably."
+    ]
+  ],
+  "sourceLabels": {
+    "planet": "Planetarium visitor information",
+    "visa": "Colombian visa requirements",
+    "cable": "Metro de Medellín",
+    "payment": "Payments in Colombia",
+    "electricity": "Electricity in Colombia",
+    "emergency": "Medellín 123 emergency line",
+    "safety": "Colombia safety advice"
+  },
+  "diagramLabels": [
+    "Medellín River",
+    "Downtown",
+    "Universidad",
+    "Santa Elena · Arví",
+    "N"
+  ]
+}

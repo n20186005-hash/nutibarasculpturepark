@@ -5,6 +5,7 @@ import {setRequestLocale} from 'next-intl/server';
 import Footer from '@/components/Footer';
 import Header from '@/components/Header';
 import {getBaseUrl} from '@/lib/env';
+import {medellinItineraryLabel, medellinItineraryPath} from '@/lib/medellin-itinerary-url';
 import {guides, labels, locales, type GuideLocale} from '@/lib/city-guides';
 import {accessTypes, guidePractical, lodging} from '@/lib/guide-practical';
 import {formatGuideRating, guideRatings} from '@/lib/guide-ratings';
@@ -142,6 +143,9 @@ export default async function CityGuide({params}: Props) {
     <main className="max-w-4xl mx-auto px-4 sm:px-6 pt-24 pb-16" style={{color:'var(--text-primary)'}}>
       <nav className="mb-5 flex flex-wrap gap-4 text-sm">
         <a href={`/${locale}/#nearby`}>← {t.nearby}</a>
+        {slug === 'pueblito-paisa-cerro-nutibara' && (
+          <a className="underline" href={`/${locale}${medellinItineraryPath}`}>{medellinItineraryLabel[locale]}</a>
+        )}
         {locales.map((language, i) => <a key={language} href={`/${language}/nearby/${slug}`} hrefLang={language} aria-current={locale === language ? 'page' : undefined}>{['Español', 'English', '中文'][i]}</a>)}
       </nav>
       <script type="application/ld+json" dangerouslySetInnerHTML={{__html: JSON.stringify(structured).replace(/</g, '\\u003c')}} />

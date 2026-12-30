@@ -33,6 +33,14 @@ self.addEventListener('fetch', (event) => {
   // Only handle same-origin GET requests
   if (request.method !== 'GET' || !request.url.startsWith(self.location.origin)) return;
 
+  const url = new URL(request.url);
+  const itineraryPath = /^\/(?:es|en|zh)\/medellin-itinerary-map(?:\/|\.html|\/index\.html)?$/;
+  if (url.origin === self.location.origin && itineraryPath.test(url.pathname)) {
+    // Keep itinerary requests out of the legacy homepage cache and offline fallback.
+    event.respondWith(fetch(request, { cache: 'no-store' }));
+    return;
+  }
+
   // Never cache the Google Analytics / AdSense beacons via this handler
   if (request.url.includes('googletagmanager.com') || request.url.includes('google-analytics.com')) return;
 

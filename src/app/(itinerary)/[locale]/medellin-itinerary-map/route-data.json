@@ -1,0 +1,123 @@
+{
+  "sources": {
+    "hill": "https://www.medellin.travel/pueblito-paisa-cerro-nutibara/",
+    "sculptures": "https://www.medellin.gov.co/es/sala-de-prensa/noticias/con-90-especies-de-flora-y-150-de-fauna-identificadas-el-cerro-nutibara-se-consolida-como-pulmon-verde-de-medellin/",
+    "museum": "https://museodeantioquia.co/visita-tarifas/",
+    "volador": "https://www.medellin.gov.co/es/secretaria-medio-ambiente/medellin-biodiversa/cerro-el-volador/",
+    "garden": "https://www.botanicomedellin.org/vivenos/planea-tu-visita/horarios-y-fechas-de-cierre-de-puertas/",
+    "bridge": "https://www.medellin.gov.co/es/?p=239165",
+    "river": "https://www.medellin.travel/parques-del-rio-4/",
+    "feet": "https://www.medellin.travel/parque-de-los-pies-descalzos/",
+    "explora": "https://www.parqueexplora.org/visitanos/horarios-y-tarifas",
+    "tickets": "https://www.parqueexplora.org/tienda/boleteria",
+    "wishes": "https://www.medellin.travel/parque-de-los-deseos-y-casa-de-la-musica/",
+    "planet": "https://www.planetariomedellin.org/visitanos/horarios-y-tarifas",
+    "arvi": "https://parquearvi.org/",
+    "arviCenter": "https://parquearvi.org/corporacion/publicaciones/22/comercializacion-integral/",
+    "arviTrail": "https://parquearvi.org/publicaciones/427/25/",
+    "arviGuided": "https://parquearvi.org/publicaciones/426/24/",
+    "cable": "https://www.metrodemedellin.gov.co/usuarios/sistema-integrado/linea-l",
+    "emergency": "https://www.medellin.gov.co/es/dagrd/linea-123/",
+    "safety": "https://www.gov.uk/foreign-travel-advice/colombia/safety-and-security",
+    "visa": "https://www.cancilleria.gov.co/atencion-y-servicio-al-ciudadano/tramites-y-servicios/visa/necesito-un-visa",
+    "electricity": "https://colombia.travel/es/informacion-practica/acerca-de-colombia",
+    "payment": "https://colombia.travel/es/informacion-practica/convertidor-de-moneda"
+  },
+  "axes": [
+    {
+      "id": "culture",
+      "color": "#833245",
+      "dashes": "15 7",
+      "stops": [
+        [
+          "pueblito-paisa-cerro-nutibara",
+          "hill"
+        ],
+        [
+          "plaza-botero",
+          "museum"
+        ],
+        [
+          "museo-de-antioquia",
+          "museum"
+        ]
+      ]
+    },
+    {
+      "id": "ecology",
+      "color": "#22563c",
+      "dashes": "4 6",
+      "stops": [
+        [
+          "@home",
+          "sculptures"
+        ],
+        [
+          "parque-natural-cerro-el-volador",
+          "volador"
+        ],
+        [
+          "jardin-botanico",
+          "garden"
+        ]
+      ]
+    },
+    {
+      "id": "river",
+      "color": "#135681",
+      "dashes": "15 5 4 5",
+      "stops": [
+        [
+          "puente-de-guayaquil",
+          "bridge"
+        ],
+        [
+          "parque-de-los-pies-descalzos",
+          "feet"
+        ],
+        [
+          "parques-del-rio",
+          "river"
+        ]
+      ]
+    },
+    {
+      "id": "family",
+      "color": "#824520",
+      "dashes": "3 5 11 5",
+      "stops": [
+        [
+          "parque-explora-2",
+          "explora"
+        ],
+        [
+          "parque-de-los-deseos-y-casa-de-la-musica",
+          "wishes"
+        ],
+        [
+          "planetario",
+          "planet"
+        ]
+      ]
+    },
+    {
+      "id": "rural",
+      "color": "#553c79",
+      "dashes": "10 5 3 5",
+      "stops": [
+        [
+          "parque-arvi",
+          "arvi"
+        ],
+        [
+          "",
+          "arviCenter"
+        ],
+        [
+          "",
+          "arviTrail"
+        ]
+      ]
+    }
+  ]
+}

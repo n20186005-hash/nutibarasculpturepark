@@ -1,6 +1,7 @@
 import { MetadataRoute } from 'next';
 import {guides} from '@/lib/city-guides';
 import { getBaseUrl } from '@/lib/env';
+import { medellinItineraryPath } from '@/lib/medellin-itinerary-url';
 
 export const dynamic = 'force-static';
 
@@ -23,6 +24,16 @@ export default function sitemap(): MetadataRoute.Sitemap {
       },
     },
   }));
+
+  const itineraryLanguages = Object.fromEntries(
+    locales.map((locale) => [locale, `${baseUrl}/${locale}${medellinItineraryPath}`]),
+  );
+  for (const locale of locales) {
+    sitemap.push({
+      url: itineraryLanguages[locale],
+      alternates: { languages: { ...itineraryLanguages, 'x-default': itineraryLanguages.es } },
+    });
+  }
 
   for (const {slug} of guides) {
     const path = '/nearby/' + slug;
