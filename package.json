@@ -11,19 +11,34 @@
     "preview": "npm run build && wrangler dev"
   },
   "dependencies": {
-    "next": "^15.1.0",
-    "next-intl": "^4.1.0",
+    "next": "15.5.31",
+    "next-intl": "4.9.2",
     "react": "^19.0.0",
-    "react-dom": "^19.0.0"
+    "react-dom": "^19.0.0",
+    "@swc/helpers": "0.5.24"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4.0.0",
     "@types/node": "^22.0.0",
     "@types/react": "^19.0.0",
     "@types/react-dom": "^19.0.0",
-    "sharp": "^0.35.4",
+    "sharp": "0.35.5",
     "tailwindcss": "^4.0.0",
     "typescript": "^5.7.0",
     "wrangler": "^4.130.0"
+  },
+  "overrides": {
+    "miniflare@5.20260908.0-alpha": {
+      "ws": "8.23.4",
+      "undici": "7.30.5",
+      "sharp": "$sharp"
+    },
+    "postcss": "8.5.23",
+    "nanoid": "3.3.18",
+    "source-map-js": "1.2.2",
+    "semver": "7.8.6",
+    "icu-minify": "4.9.2",
+    "use-intl": "4.9.2",
+    "next-intl-swc-plugin-extractor": "4.9.2"
   }
 }
